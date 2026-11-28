@@ -8,7 +8,7 @@ import { couponsApi, dealsApi, heroSlidesApi, seasonalOffersApi, storesApi, trac
 import { SeasonalBanner } from '@/components/features/SeasonalBanner';
 import { TopTrendingCarousel } from '@/components/features/TopTrendingCarousel';
 import { MaterialStoreCarousel } from '@/components/features/MaterialStoreCarousel';
-import { getStorePath } from '@/lib/routes';
+import { getCategoryPath, getStorePath } from '@/lib/routes';
 import { festival2026 } from '@/data/amazon-festival-2026';
 import { getHeroImage, heroMainSizes } from '@/lib/hero-images';
 import { compareCouponsByNewest } from '@/lib/coupon-order';
@@ -34,6 +34,65 @@ const storeSections: Array<{ key: StoreKey; slug: string; fallbackName: string; 
 ];
 
 const mediaBase = (process.env.NEXT_PUBLIC_MEDIA_URL || 'https://media.couponpush.com').replace(/\/$/, '');
+
+const DEAL_POOL_SIZE = 40;
+const DEAL_SLOTS = 4;
+const DEAL_ROTATE_MS = 12000;
+
+function seededRandom(seed: number) {
+    let t = seed >>> 0;
+    return () => {
+        t = (t + 0x6D2B79F5) >>> 0;
+        let r = Math.imul(t ^ (t >>> 15), 1 | t);
+        r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r;
+        return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+    };
+}
+
+function shuffled<T>(items: T[], random: () => number): T[] {
+    const copy = [...items];
+    for (let i = copy.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+}
+
+type StoreTagged = { id: number; store_slug?: string | null; store_name?: string | null; store_id?: number | null };
+
+// Round-robins items across stores so no single store crowds a strip. Seed 0 keeps API
+// order so the server render and first client render match; other seeds shuffle.
+function interleaveByStore<T extends StoreTagged>(items: T[], count: number, seed = 0): T[] {
+    const random = seededRandom(seed);
+    const groups = new Map<string, T[]>();
+    items.forEach((item) => {
+        const key = item.store_slug || item.store_name || String(item.store_id || item.id);
+        groups.set(key, [...(groups.get(key) || []), item]);
+    });
+    let queues = [...groups.values()];
+    if (seed) queues = shuffled(queues, random).map((queue) => shuffled(queue, random));
+    const picked: T[] = [];
+    while (picked.length < count && queues.some((queue) => queue.length)) {
+        for (const queue of queues) {
+            const next = queue.shift();
+            if (next && picked.length < count) picked.push(next);
+        }
+    }
+    return picked;
+}
+
+const pickDiverseDeals = (deals: Deal[], count: number, seed: number) => interleaveByStore(deals, count, seed);
+
+// Category carousels on the homepage. Each mixes coupons from several stores in that category.
+const categorySections = [
+    { slug: 'power-banks', title: 'Power bank & charger deals', fetchLimit: 150 },
+    { slug: 'electronics', title: 'Electronics & gadgets offers', fetchLimit: 300 },
+    { slug: 'beauty-health', title: 'Beauty & health coupons', fetchLimit: 80 },
+    { slug: 'bus-tickets', title: 'Bus & travel offers', fetchLimit: 40 },
+    { slug: 'server-and-hosting', title: 'Web hosting & server deals', fetchLimit: 40 },
+] as const;
+const CATEGORY_CAROUSEL_SIZE = 12;
+const CATEGORY_MIN_COUPONS = 3;
 
 function imageUrl(value?: string | null): string | null {
     if (!value) return null;
@@ -159,6 +218,9 @@ export default function HomePageClient(props: HomePageClientProps) {
     const [latestCoupons, setLatestCoupons] = useState(props.initialLatestCoupons);
     const [stores, setStores] = useState(props.initialFeaturedStores);
     const [deals, setDeals] = useState(props.initialFeaturedDeals);
+    const [dealSeed, setDealSeed] = useState(0);
+    const [categoryCoupons, setCategoryCoupons] = useState<Record<string, Coupon[]>>({});
+    const [categorySeed, setCategorySeed] = useState(0);
     const [storeCoupons, setStoreCoupons] = useState<Record<StoreKey, Coupon[]>>({ amazon: props.initialAmazonCoupons, flipkart: props.initialFlipkartCoupons, ajio: props.initialAjioCoupons });
     const [heroSlides, setHeroSlides] = useState(props.initialHeroSlides);
     const [seasonalOffers, setSeasonalOffers] = useState(props.initialSeasonalOffers);
@@ -190,7 +252,7 @@ export default function HomePageClient(props: HomePageClientProps) {
         });
         seasonalOffersApi.getActiveFresh().then((data) => active && setSeasonalOffers(data)).catch((error) => console.error('Failed to refresh seasonal offers:', error));
         Promise.allSettled([
-            couponsApi.getFeaturedFresh(16), storesApi.getAllFresh(), dealsApi.getFeaturedFresh(4),
+            couponsApi.getFeaturedFresh(16), storesApi.getAllFresh(), dealsApi.getFeaturedFresh(DEAL_POOL_SIZE),
             storesApi.getBySlugFresh('amazon'), storesApi.getBySlugFresh('flipkart'), storesApi.getBySlugFresh('ajio'),
         ]).then(([featured, allStores, featuredDeals, amazon, flipkart, ajio]) => {
             if (!active) return;
@@ -203,8 +265,32 @@ export default function HomePageClient(props: HomePageClientProps) {
                 ajio: ajio.status === 'fulfilled' ? ajio.value.coupons : current.ajio,
             }));
         });
+        categorySections.forEach(({ slug, fetchLimit }) => {
+            couponsApi.getByCategoryFresh(slug, fetchLimit).then((data) => {
+                if (active) setCategoryCoupons((current) => ({ ...current, [slug]: data }));
+            }).catch((error) => console.error(`Failed to load ${slug} coupons:`, error));
+        });
         return () => { active = false; window.removeEventListener('focus', refreshLatest); };
     }, []);
+
+    // Reshuffle the deal strip on load and every few seconds so one store never fills it.
+    useEffect(() => {
+        setDealSeed(Date.now() % 2147483647 || 1);
+        setCategorySeed((Date.now() % 997) + 1);
+        const timer = window.setInterval(() => {
+            if (document.visibilityState === 'visible') setDealSeed((seed) => (seed * 48271) % 2147483647 || 1);
+        }, DEAL_ROTATE_MS);
+        return () => window.clearInterval(timer);
+    }, []);
+    const categoryStrips = useMemo(() => categorySections
+        .map((section) => ({ ...section, coupons: interleaveByStore(uniqueCoupons(categoryCoupons[section.slug] || []), CATEGORY_CAROUSEL_SIZE, categorySeed) }))
+        .filter((section) => section.coupons.length >= CATEGORY_MIN_COUPONS), [categoryCoupons, categorySeed]);
+    const renderCategoryStrip = (index: number) => {
+        const section = categoryStrips[index];
+        if (!section) return null;
+        return <MaterialStoreCarousel key={section.slug} title={section.title} coupons={section.coupons} viewAllUrl={getCategoryPath(section.slug)} />;
+    };
+    const visibleDeals = useMemo(() => pickDiverseDeals(deals, DEAL_SLOTS, dealSeed), [deals, dealSeed]);
 
     const recentlyAddedCoupons = useMemo(() => uniqueCoupons(latestCoupons).sort(compareCouponsByNewest).slice(0, 18), [latestCoupons]);
     const recentlyAddedIds = useMemo(() => new Set(recentlyAddedCoupons.map((coupon) => coupon.id)), [recentlyAddedCoupons]);
@@ -308,19 +394,9 @@ export default function HomePageClient(props: HomePageClientProps) {
             />
         )}
 
-        <section className="cp-section cp-shell cp-amazon-festival" aria-labelledby="cp-amazon-festival-title">
-            <div className="cp-amazon-festival-panel">
-                <div className="cp-amazon-festival-copy">
-                    <div className="cp-amazon-festival-topline"><span className="cp-amazon-festival-merchant"><img src="/assets/home-ui/amazon-round.png" alt="" width="28" height="28" />Amazon India</span><span className="cp-amazon-festival-date"><i className="far fa-calendar" aria-hidden="true" />Started <time dateTime={festival2026.startDate}>8 October</time></span></div>
-                    <p className="cp-amazon-festival-eyebrow">YOUR FESTIVE SHOPPING STARTS HERE</p>
-                    <h2 id="cp-amazon-festival-title">Amazon Great Indian Festival <span>2026</span></h2>
-                    <p className="cp-amazon-festival-intro">A bigger wishlist. A little more saving. Explore festival deals, coupon offers and the details that make a difference at checkout.</p>
-                    <div className="cp-amazon-festival-categories" aria-label="Festival shopping categories"><span>Mobiles &amp; tech</span><span>Home essentials</span><span>Beauty &amp; more</span></div>
-                    <div className="cp-amazon-festival-actions"><Link href={festival2026.path} className="cp-amazon-festival-cta">Explore festival offers <i className="fas fa-arrow-right" aria-hidden="true" /></Link><Link href={`${festival2026.path}#store-ui-faqs`} className="cp-amazon-festival-details">Dates &amp; offer details <i className="fas fa-arrow-up-right-from-square" aria-hidden="true" /></Link></div>
-                </div>
-                <Link href={festival2026.path} className="cp-amazon-festival-art" aria-label="Browse Amazon Great Indian Festival 2026 offers"><img src={festival2026.banner} alt="Amazon Great Indian Festival — early deals revealed" width="2000" height="1125" loading="lazy" decoding="async" /></Link>
-            </div>
-        </section>
+        {/* Category-wise carousels */}
+        {renderCategoryStrip(0)}
+        {renderCategoryStrip(1)}
 
         {/* Amazon Promo Codes Carousel */}
         {storeCoupons.amazon.length > 0 && (
@@ -361,11 +437,13 @@ export default function HomePageClient(props: HomePageClientProps) {
             />
         )}
 
+        {renderCategoryStrip(2)}
+
         {/* Best Deals Today */}
         {deals.length > 0 && (
             <section className="cp-section cp-shell cp-best-deals">
                 <div className="cp-section-head cp-section-head-inline"><h2>Best Deals Today</h2><Link href="/deals" className="cp-text-link">View all deals <i className="fas fa-arrow-right" aria-hidden="true" /></Link></div>
-                <div className="cp-deal-strip">{deals.slice(0, 4).map((deal) => <BestDealCard key={deal.id} deal={deal} />)}</div>
+                <div className="cp-deal-strip">{visibleDeals.map((deal) => <BestDealCard key={deal.id} deal={deal} />)}</div>
             </section>
         )}
 
@@ -379,6 +457,8 @@ export default function HomePageClient(props: HomePageClientProps) {
                 storeLogo={storeCoupons.ajio[0]?.store_logo}
             />
         )}
+
+        {categoryStrips.slice(3).map((_, offset) => renderCategoryStrip(3 + offset))}
 
         {/* Shopping guides: crawlable hub linking homepage authority into /blog/. */}
         <section className="cp-section cp-shell" aria-label="CouponPush shopping guides">

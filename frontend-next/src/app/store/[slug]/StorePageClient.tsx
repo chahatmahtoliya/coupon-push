@@ -14,6 +14,13 @@ import { storesApi } from '@/services/api';
 import type { Coupon, Store, StorePageData } from '@/types';
 import { getCouponCtaLabel, isCodeCoupon } from '@/utils/coupon';
 
+// Stable per-store accent hue so every store hero gets its own tinted background.
+function heroHue(slug: string): number {
+    let hash = 0;
+    for (let i = 0; i < slug.length; i += 1) hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
+    return hash % 360;
+}
+
 type Filter = 'all' | 'codes' | 'deals';
 type Sort = 'popular' | 'newest' | 'discount';
 type ContentPanel = { id: string; icon: string; title: string; html: string };
@@ -175,7 +182,7 @@ export default function StorePageClient({ initialData, slug }: { initialData: St
     return <section className="store-ui-page" data-partner-store-slug={store.slug} data-partner-revision={store.partner_revision ?? undefined}>
         <nav className="store-ui-breadcrumb store-ui-shell" aria-label="Breadcrumb"><Link href="/">Home</Link><i className="fa-solid fa-chevron-right" aria-hidden="true" /><Link href={categoryHref}>{categoryName}</Link><i className="fa-solid fa-chevron-right" aria-hidden="true" /><span>{displayName} Coupons</span></nav>
         <div className="store-ui-shell store-ui-header-row">
-            <section className="store-ui-hero">
+            <section className="store-ui-hero" style={{ '--hero-hue': heroHue(store.slug || displayName) } as React.CSSProperties}>
                 <div className="store-ui-hero-content">
                     <div className="store-ui-hero-mobile-logo" aria-hidden="true"><StoreLogo store={store} displayName={displayName} /></div>
                     <div className="store-ui-hero-copy">
