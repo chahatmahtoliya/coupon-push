@@ -18,6 +18,13 @@ import '@/styles/store-ticket.css';
 // Stores that use the boarding-pass theme. Add a slug to roll it out.
 const TICKET_THEME_SLUGS = new Set(['redbus']);
 
+// Stable per-store accent hue so every store hero gets its own tinted background.
+function heroHue(slug: string): number {
+    let hash = 0;
+    for (let i = 0; i < slug.length; i += 1) hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
+    return hash % 360;
+}
+
 type Filter = 'all' | 'codes' | 'deals';
 type Sort = 'popular' | 'newest' | 'discount';
 type ContentPanel = { id: string; icon: string; title: string; html: string };
@@ -199,7 +206,7 @@ export default function StorePageClient({ initialData, slug }: { initialData: St
             </section>
         </div> : <>
         <div className="store-ui-shell store-ui-header-row">
-            <section className="store-ui-hero">
+            <section className="store-ui-hero" style={{ '--hero-hue': heroHue(store.slug || displayName) } as React.CSSProperties}>
                 <div className="store-ui-hero-content">
                     <div className="store-ui-hero-mobile-logo" aria-hidden="true"><StoreLogo store={store} displayName={displayName} /></div>
                     <div className="store-ui-hero-copy">

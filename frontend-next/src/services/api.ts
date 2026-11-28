@@ -181,8 +181,8 @@ export const couponsApi = {
         fetchApi<Coupon[]>(`/coupons.php?store_slug=${encodeURIComponent(slug)}&limit=${limit}${latest ? '&latest=1' : ''}`, true),
     getByCategory: (categorySlug: string) =>
         fetchApi<Coupon[]>(`/coupons.php?category=${encodeURIComponent(categorySlug)}&limit=500`),
-    getByCategoryFresh: (categorySlug: string) =>
-        fetchApi<Coupon[]>(`/coupons.php?category=${encodeURIComponent(categorySlug)}&limit=500`, true),
+    getByCategoryFresh: (categorySlug: string, limit = 500) =>
+        fetchApi<Coupon[]>(`/coupons.php?category=${encodeURIComponent(categorySlug)}&limit=${limit}`, true),
 };
 
 export const categoriesApi = {
