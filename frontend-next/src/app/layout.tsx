@@ -54,6 +54,8 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
                 />
                 <meta name="mitgo-verification" content="baeeba74-8ae3-4835-8306-bbec73818051" />
                 <meta name="impact-site-verification" {...{ value: 'bf4a5f51-71b4-42eb-902b-42d06ad4bbcf' }} />
+                {/* Google AdSense. A plain tag (not next/script) so it ships in every page's static HTML. */}
+                <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6305487706909409" crossOrigin="anonymous" />
             </head>
             <body>
                 <div className="app">
