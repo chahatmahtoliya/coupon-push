@@ -99,11 +99,11 @@ export function TopTrendingCarousel({
                         <Typography
                             variant="h2"
                             sx={{
-                                fontSize: { xs: '1.25rem', sm: '1.45rem', md: '1.65rem' },
-                                fontWeight: 800,
+                                fontFamily: 'var(--font-headline), var(--font-primary)',
+                                fontSize: { xs: '1.3rem', sm: '1.5rem', md: '1.7rem' },
+                                fontWeight: 700,
                                 color: '#111827',
-                                letterSpacing: '-0.3px',
-                                textTransform: 'capitalize',
+                                letterSpacing: '-0.02em',
                                 lineHeight: 1.2,
                             }}
                         >

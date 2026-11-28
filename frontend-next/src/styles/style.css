@@ -29,3 +29,32 @@
 .cp-footer-social a { display: inline-flex; align-items: center; gap: 8px; width: fit-content; min-height: 44px; margin: 0; }
 
 .cp-footer-social a:focus-visible { outline: 2px solid #c4491b; outline-offset: 4px; }
+
+/* Typography. Satoshi carries all body and UI text (Bootstrap would otherwise
+   fall back to system-ui); Bricolage Grotesque, loaded by next/font as
+   --font-headline, sets page and section headings. Prices use tabular figures
+   so amounts line up in rows of cards. */
+:root {
+    --bs-body-font-family: var(--font-primary);
+    --font-heading: var(--font-headline, "Bricolage Grotesque"), var(--font-primary);
+}
+
+/* html body outranks Bootstrap's body rule, which loads after this file. */
+html body {
+    font-family: var(--font-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+:where(h1, h2) {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.cp-section-head h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}

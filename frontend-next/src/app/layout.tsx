@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
+import { Bricolage_Grotesque } from 'next/font/google';
 import '@/styles/style.css';
 import '@/styles/homepage.css';
 import '@/styles/store-hero.css';
@@ -34,9 +35,13 @@ export const metadata: Metadata = {
     },
 };
 
+// Display face for headings and large numbers; body text stays in Satoshi.
+// next/font self-hosts it at build time, so visitors never request Google.
+const headline = Bricolage_Grotesque({ subsets: ['latin'], display: 'swap', variable: '--font-headline' });
+
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
     return (
-        <html lang="en" data-scroll-behavior="smooth">
+        <html lang="en" data-scroll-behavior="smooth" className={headline.variable}>
             <head>
                 <link rel="describedby" href="/llms.txt" type="text/plain" />
                 <link rel="dns-prefetch" href="https://api.fontshare.com" />

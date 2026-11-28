@@ -172,6 +172,8 @@ export const couponsApi = {
     getByIdFresh: (id: number) => fetchApi<Coupon>(`/coupon.php?id=${id}`, true),
     getFeatured: (limit = 8) => fetchApi<Coupon[]>(`/coupons.php?featured=1&limit=${limit}`),
     getFeaturedFresh: (limit = 8) => fetchApi<Coupon[]>(`/coupons.php?featured=1&limit=${limit}`, true),
+    // Default API order: featured first, then most clicked. Used for the homepage deal pool.
+    getPopularFresh: (limit = 500) => fetchApi<Coupon[]>(`/coupons.php?limit=${limit}`, true),
     getLatest: (limit = 12) => fetchApi<Coupon[]>(`/coupons.php?latest=1&limit=${limit}`),
     getLatestFresh: (limit = 12) => fetchApi<Coupon[]>(`/coupons.php?latest=1&limit=${limit}`, true),
     getByStore: (storeId: number) => fetchApi<Coupon[]>(`/coupons.php?store_id=${storeId}`),

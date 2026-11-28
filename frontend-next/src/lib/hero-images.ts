@@ -30,4 +30,4 @@ export function getHeroImage(url: string) {
     };
 }
 
-export const heroMainSizes = '(max-width: 620px) calc(88vw - 25px), (max-width: 1000px) calc(46vw - 12px), (max-width: 2000px) calc(30.667vw - 16px), calc(33.333vw - 70px)';
+export const heroMainSizes = '(max-width: 1000px) 88vw, min(640px, 50vw)';
