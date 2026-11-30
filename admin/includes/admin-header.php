@@ -9,6 +9,7 @@ ob_start();
 
 require_once dirname(dirname(__DIR__)) . '/includes/functions.php';
 requireLogin();
+adminRequestGuard();
 require_once __DIR__ . '/page-health.php';
 
 $currentUser = getCurrentUser();
@@ -20,6 +21,8 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="csrf-token" content="<?php echo htmlspecialchars(generateCSRFToken(), ENT_QUOTES, 'UTF-8'); ?>">
     <title><?php echo htmlspecialchars($pageTitle ?? 'Admin Panel', ENT_QUOTES, 'UTF-8'); ?> - <?php echo SITE_NAME; ?></title>
 
     <!-- Google Fonts -->

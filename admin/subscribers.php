@@ -7,7 +7,7 @@ $pageTitle = 'Newsletter Subscribers';
 require_once 'includes/admin-header.php';
 
 // Handle delete
-if (isset($_GET['delete'])) {
+if (isset($_GET['delete']) && $_SERVER['REQUEST_METHOD'] === 'POST') {
     $id = intval($_GET['delete']);
     db()->delete("DELETE FROM subscribers WHERE id = ?", [$id]);
     setFlash('success', 'Subscriber deleted successfully!');
@@ -61,10 +61,7 @@ $subscribers = db()->fetchAll("
                             </span>
                         </td>
                         <td>
-                            <a href="?delete=<?php echo $sub['id']; ?>" class="btn btn-sm btn-outline-danger" 
-                               onclick="return confirm('Delete this subscriber?');">
-                                <i class="fas fa-trash"></i>
-                            </a>
+                            <?php echo adminDeleteButton('?delete=' . (int) $sub['id'], 'Delete this subscriber?'); ?>
                         </td>
                     </tr>
                     <?php endforeach; ?>

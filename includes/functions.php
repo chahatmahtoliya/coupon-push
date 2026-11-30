@@ -110,6 +110,90 @@ function csrfField()
 }
 
 /**
+ * Small POST form that replaces destructive GET links (delete buttons).
+ * The page handles it through its existing `?action=delete&id=` branch.
+ */
+function adminDeleteButton($url, $confirmMessage, $label = 'Delete')
+{
+    return '<form method="post" action="' . htmlspecialchars($url, ENT_QUOTES, 'UTF-8') . '" class="d-inline admin-inline-form"'
+        . ' onsubmit="return confirm(' . htmlspecialchars(json_encode($confirmMessage), ENT_QUOTES, 'UTF-8') . ');">'
+        . csrfField()
+        . '<button type="submit" class="btn btn-sm btn-outline-danger" title="' . htmlspecialchars($label, ENT_QUOTES, 'UTF-8') . '" aria-label="' . htmlspecialchars($label, ENT_QUOTES, 'UTF-8') . '">'
+        . '<i class="fas fa-trash" aria-hidden="true"></i></button></form>';
+}
+
+/**
+ * Request guard for every authenticated admin page.
+ * - Every POST must carry a valid CSRF token.
+ * - Deletes must arrive as POST, so a crafted link or image cannot remove data.
+ */
+function adminRequestGuard()
+{
+    $self = strtok($_SERVER['REQUEST_URI'] ?? (SITE_URL . '/admin/'), '?');
+    $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+
+    if ($method === 'POST') {
+        $token = $_POST[CSRF_TOKEN_NAME] ?? '';
+        if (!is_string($token) || !verifyCSRFToken($token)) {
+            // An oversized upload empties $_POST entirely; say so instead of blaming the session.
+            $tooLarge = empty($_POST) && (int) ($_SERVER['CONTENT_LENGTH'] ?? 0) > 0;
+            setFlash('error', $tooLarge
+                ? 'The upload was larger than the server allows (' . ini_get('post_max_size') . '). Nothing was saved. Use a smaller file.'
+                : 'Your session expired before the form was sent. Nothing was saved. Please try again.');
+            redirect($self);
+        }
+        return;
+    }
+
+    $isDelete = ($_GET['action'] ?? '') === 'delete' || isset($_GET['delete']);
+    if ($isDelete) {
+        setFlash('error', 'Delete requests must come from the delete button. Nothing was deleted.');
+        redirect($self);
+    }
+}
+
+/**
+ * Login throttling: after LOGIN_MAX_ATTEMPTS failures from one IP within
+ * LOGIN_LOCKOUT_SECONDS, further attempts are refused until the window passes.
+ * Stored in the system temp dir so it needs no schema change.
+ */
+const LOGIN_MAX_ATTEMPTS = 5;
+const LOGIN_LOCKOUT_SECONDS = 900;
+
+function loginThrottleFile()
+{
+    $ip = $_SERVER['REMOTE_ADDR'] ?? 'unknown';
+    return rtrim(sys_get_temp_dir(), '/\\') . '/cp_login_' . hash('sha256', $ip . '|' . __DIR__) . '.json';
+}
+
+function loginAttempts()
+{
+    $file = loginThrottleFile();
+    $data = is_file($file) ? json_decode((string) @file_get_contents($file), true) : null;
+    $cutoff = time() - LOGIN_LOCKOUT_SECONDS;
+    return array_values(array_filter(is_array($data) ? $data : [], fn($t) => is_int($t) && $t > $cutoff));
+}
+
+function loginLockedSeconds()
+{
+    $attempts = loginAttempts();
+    if (count($attempts) < LOGIN_MAX_ATTEMPTS) return 0;
+    return max(0, min($attempts) + LOGIN_LOCKOUT_SECONDS - time());
+}
+
+function recordLoginFailure()
+{
+    $attempts = loginAttempts();
+    $attempts[] = time();
+    @file_put_contents(loginThrottleFile(), json_encode($attempts), LOCK_EX);
+}
+
+function clearLoginFailures()
+{
+    @unlink(loginThrottleFile());
+}
+
+/**
  * Flash message management
  */
 function setFlash($type, $message)
@@ -135,7 +219,8 @@ function displayFlash()
     $flash = getFlash();
     if ($flash) {
         $type = $flash['type'];
-        $message = $flash['message'];
+        // Flash text can include user-supplied values (names, CSV cells), so escape it.
+        $message = htmlspecialchars((string) $flash['message'], ENT_QUOTES, 'UTF-8');
         $alertClass = $type === 'success' ? 'alert-success' : ($type === 'error' ? 'alert-danger' : 'alert-info');
         return "<div class='alert {$alertClass} alert-dismissible fade show' role='alert'>
                     {$message}

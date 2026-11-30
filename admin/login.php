@@ -13,26 +13,37 @@ if (isLoggedIn()) {
 $error = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $username = sanitize($_POST['username'] ?? '');
-    $password = $_POST['password'] ?? '';
-    
-    if (empty($username) || empty($password)) {
-        $error = 'Please enter both username and password';
+    $username = trim((string) ($_POST['username'] ?? ''));
+    $password = (string) ($_POST['password'] ?? '');
+    $lockedFor = loginLockedSeconds();
+
+    if (!verifyCSRFToken((string) ($_POST[CSRF_TOKEN_NAME] ?? ''))) {
+        $error = 'This sign-in form expired. Enter your details again.';
+    } elseif ($lockedFor > 0) {
+        $error = 'Too many failed sign-in attempts. Try again in ' . max(1, (int) ceil($lockedFor / 60)) . ' minute(s).';
+    } elseif ($username === '' || $password === '') {
+        $error = 'Enter both your username or email and your password.';
     } else {
         // Check credentials
         $user = db()->fetch("SELECT * FROM users WHERE (username = ? OR email = ?) AND status = 1", [$username, $username]);
-        
+
         if ($user && password_verify($password, $user['password'])) {
-            // Login successful
+            clearLoginFailures();
+            // New session ID on privilege change prevents session fixation.
+            session_regenerate_id(true);
             $_SESSION['admin_id'] = $user['id'];
-            
-            // Update last login
+            unset($_SESSION[CSRF_TOKEN_NAME]);
+
+            if (password_needs_rehash($user['password'], PASSWORD_DEFAULT)) {
+                db()->update("UPDATE users SET password = ? WHERE id = ?", [password_hash($password, PASSWORD_DEFAULT), $user['id']]);
+            }
             db()->update("UPDATE users SET last_login = NOW() WHERE id = ?", [$user['id']]);
-            
+
             setFlash('success', 'Welcome back, ' . $user['full_name'] . '!');
             redirect(SITE_URL . '/admin/');
         } else {
-            $error = 'Invalid username or password';
+            recordLoginFailure();
+            $error = 'That username or password is not correct.';
         }
     }
 }
@@ -177,11 +188,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <?php if ($error): ?>
         <div class="alert alert-danger">
             <i class="fas fa-exclamation-circle me-2"></i>
-            <?php echo $error; ?>
+            <?php echo htmlspecialchars($error, ENT_QUOTES, 'UTF-8'); ?>
         </div>
         <?php endif; ?>
-        
+
         <form method="POST" action="">
+            <?php echo csrfField(); ?>
             <div class="mb-3">
                 <label class="form-label">Username or Email</label>
                 <div class="input-group">

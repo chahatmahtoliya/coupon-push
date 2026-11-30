@@ -28,7 +28,7 @@ $icons = [
 ];
 
 // Handle form submissions
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && $action !== 'delete') {
     $data = [
         'name' => sanitize($_POST['name'] ?? ''),
         'slug' => createSlug($_POST['name'] ?? ''),
@@ -70,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 // Handle delete
-if ($action === 'delete' && $id > 0) {
+if ($action === 'delete' && $id > 0 && $_SERVER['REQUEST_METHOD'] === 'POST') {
     db()->delete("DELETE FROM categories WHERE id = ?", [$id]);
     setFlash('success', 'Category deleted successfully!');
     redirect(SITE_URL . '/admin/categories.php');
@@ -139,10 +139,7 @@ if ($action === 'edit' && $id > 0) {
                             <a href="?action=edit&id=<?php echo $c['id']; ?>" class="btn btn-sm btn-outline-primary">
                                 <i class="fas fa-edit"></i>
                             </a>
-                            <a href="?action=delete&id=<?php echo $c['id']; ?>" class="btn btn-sm btn-outline-danger" 
-                               onclick="return confirm('Delete this category?');">
-                                <i class="fas fa-trash"></i>
-                            </a>
+                            <?php echo adminDeleteButton('?action=delete&id=' . (int) $c['id'], 'Delete this category?'); ?>
                         </td>
                     </tr>
                     <?php endforeach; ?>
@@ -163,7 +160,7 @@ if ($action === 'edit' && $id > 0) {
 
 <div class="card">
     <div class="card-body">
-        <form method="POST" action="">
+        <form method="POST" action=""><?php echo csrfField(); ?>
             <div class="row g-4">
                 <div class="col-md-8">
                     <div class="mb-3">

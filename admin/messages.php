@@ -14,7 +14,7 @@ if (isset($_GET['read'])) {
 }
 
 // Handle delete
-if (isset($_GET['delete'])) {
+if (isset($_GET['delete']) && $_SERVER['REQUEST_METHOD'] === 'POST') {
     $id = intval($_GET['delete']);
     db()->delete("DELETE FROM contact_messages WHERE id = ?", [$id]);
     setFlash('success', 'Message deleted successfully!');
@@ -76,10 +76,7 @@ $unreadCount = db()->count('contact_messages', 'is_read = 0');
                                 <i class="fas fa-check"></i>
                             </a>
                             <?php endif; ?>
-                            <a href="?delete=<?php echo $msg['id']; ?>" class="btn btn-sm btn-outline-danger" 
-                               onclick="return confirm('Delete this message?');">
-                                <i class="fas fa-trash"></i>
-                            </a>
+                            <?php echo adminDeleteButton('?delete=' . (int) $msg['id'], 'Delete this message?'); ?>
                         </td>
                     </tr>
                     

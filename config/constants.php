@@ -4,12 +4,25 @@
  * Site Constants and Configuration
  */
 
-// Error reporting (set to 0 in production)
-error_reporting(0);
+// Never show errors to visitors, but keep logging them so failures can be diagnosed
+// from the server's PHP error log instead of disappearing silently.
+error_reporting(E_ALL & ~E_DEPRECATED & ~E_NOTICE);
 ini_set('display_errors', 0);
+ini_set('log_errors', 1);
 
-// Start session if not already started
+// Start session if not already started, with hardened cookie settings.
 if (session_status() === PHP_SESSION_NONE) {
+    $secureCookie = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+        || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+    ini_set('session.use_strict_mode', 1);
+    ini_set('session.use_only_cookies', 1);
+    session_set_cookie_params([
+        'lifetime' => 0,
+        'path' => '/',
+        'secure' => $secureCookie,
+        'httponly' => true,
+        'samesite' => 'Lax',
+    ]);
     session_start();
 }
 

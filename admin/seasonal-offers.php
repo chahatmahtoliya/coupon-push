@@ -21,7 +21,7 @@ $allCoupons = db()->fetchAll("
 ");
 
 // Handle form submissions
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && $action !== 'delete') {
     // Handle banner image upload
     $bannerImage = '';
     if (!empty($_FILES['banner_image_file']['name'])) {
@@ -119,7 +119,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 // Handle delete
-if ($action === 'delete' && $id > 0) {
+if ($action === 'delete' && $id > 0 && $_SERVER['REQUEST_METHOD'] === 'POST') {
     db()->delete("DELETE FROM seasonal_offers WHERE id = ?", [$id]);
     setFlash('success', 'Seasonal offer deleted successfully!');
     redirect(SITE_URL . '/admin/seasonal-offers.php');
@@ -212,10 +212,7 @@ if ($action === 'edit' && $id > 0) {
                                     <a href="?action=edit&id=<?php echo $o['id']; ?>" class="btn btn-sm btn-outline-primary" title="Edit">
                                         <i class="fas fa-edit"></i>
                                     </a>
-                                    <a href="?action=delete&id=<?php echo $o['id']; ?>" class="btn btn-sm btn-outline-danger"
-                                        onclick="return confirm('Are you sure you want to delete this offer?');" title="Delete">
-                                        <i class="fas fa-trash"></i>
-                                    </a>
+                                    <?php echo adminDeleteButton('?action=delete&id=' . (int) $o['id'], 'Are you sure you want to delete this offer?'); ?>
                                 </td>
                             </tr>
                         <?php endforeach; ?>
@@ -243,7 +240,7 @@ if ($action === 'edit' && $id > 0) {
 
     <div class="card">
         <div class="card-body">
-            <form method="POST" action="" enctype="multipart/form-data">
+            <form method="POST" action="" enctype="multipart/form-data"><?php echo csrfField(); ?>
                 <div class="row g-4">
                     <div class="col-md-8">
                         <div class="mb-3">

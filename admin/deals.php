@@ -14,7 +14,7 @@ $stores = db()->fetchAll("SELECT id, name FROM stores WHERE status = 1 ORDER BY 
 $categories = db()->fetchAll("SELECT id, name FROM categories WHERE status = 1 ORDER BY name");
 
 // Handle form submissions
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && $action !== 'delete') {
     $data = [
         'title' => sanitize($_POST['title'] ?? ''),
         'description' => sanitize($_POST['description'] ?? ''),
@@ -69,7 +69,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 // Handle delete
-if ($action === 'delete' && $id > 0) {
+if ($action === 'delete' && $id > 0 && $_SERVER['REQUEST_METHOD'] === 'POST') {
     db()->delete("DELETE FROM deals WHERE id = ?", [$id]);
     setFlash('success', 'Deal deleted successfully!');
     redirect(SITE_URL . '/admin/deals.php');
@@ -152,10 +152,7 @@ if ($action === 'edit' && $id > 0) {
                             <a href="?action=edit&id=<?php echo $d['id']; ?>" class="btn btn-sm btn-outline-primary">
                                 <i class="fas fa-edit"></i>
                             </a>
-                            <a href="?action=delete&id=<?php echo $d['id']; ?>" class="btn btn-sm btn-outline-danger" 
-                               onclick="return confirm('Delete this deal?');">
-                                <i class="fas fa-trash"></i>
-                            </a>
+                            <?php echo adminDeleteButton('?action=delete&id=' . (int) $d['id'], 'Delete this deal?'); ?>
                         </td>
                     </tr>
                     <?php endforeach; ?>
@@ -173,7 +170,7 @@ if ($action === 'edit' && $id > 0) {
 
 <div class="card">
     <div class="card-body">
-        <form method="POST" action="" enctype="multipart/form-data">
+        <form method="POST" action="" enctype="multipart/form-data"><?php echo csrfField(); ?>
             <div class="row g-4">
                 <div class="col-md-8">
                     <div class="mb-3">

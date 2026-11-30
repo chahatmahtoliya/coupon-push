@@ -16,7 +16,7 @@ $stores = db()->fetchAll("SELECT id, name FROM stores WHERE status = 1 ORDER BY 
 $categories = db()->fetchAll("SELECT id, name FROM categories WHERE status = 1 ORDER BY name");
 
 // Handle form submissions
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && $action !== 'delete') {
     if (!verifyCSRFToken($_POST[CSRF_TOKEN_NAME] ?? '')) { setFlash('error', 'Your session token expired. Please try again.'); redirect(SITE_URL . '/admin/coupons.php'); }
     try { $festivalData = festivalFields($_POST, 'coupons'); } catch (InvalidArgumentException $error) { setFlash('error', $error->getMessage()); redirect(SITE_URL . '/admin/coupons.php'); }
     // Handle image upload
@@ -102,7 +102,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 // Handle delete
-if ($action === 'delete' && $id > 0) {
+if ($action === 'delete' && $id > 0 && $_SERVER['REQUEST_METHOD'] === 'POST') {
     db()->delete("DELETE FROM coupons WHERE id = ?", [$id]);
     setFlash('success', 'Coupon deleted successfully!');
     redirect(SITE_URL . '/admin/coupons.php');
@@ -206,10 +206,7 @@ if ($action === 'edit' && $id > 0) {
                                     <a href="?action=edit&id=<?php echo $c['id']; ?>" class="btn btn-sm btn-outline-primary" title="Edit">
                                         <i class="fas fa-edit"></i>
                                     </a>
-                                    <a href="?action=delete&id=<?php echo $c['id']; ?>" class="btn btn-sm btn-outline-danger"
-                                        onclick="return confirm('Are you sure you want to delete this coupon?');" title="Delete">
-                                        <i class="fas fa-trash"></i>
-                                    </a>
+                                    <?php echo adminDeleteButton('?action=delete&id=' . (int) $c['id'], 'Are you sure you want to delete this coupon?'); ?>
                                 </td>
                             </tr>
                         <?php endforeach; ?>

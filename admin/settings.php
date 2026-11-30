@@ -49,7 +49,7 @@ foreach ($result as $row) {
     <p class="page-subtitle">Configure your website settings</p>
 </div>
 
-<form method="POST" action="">
+<form method="POST" action=""><?php echo csrfField(); ?>
     <div class="row g-4">
         <!-- General Settings -->
         <div class="col-lg-6">

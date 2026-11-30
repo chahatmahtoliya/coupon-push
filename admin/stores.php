@@ -16,7 +16,7 @@ $error = '';
 $categories = db()->fetchAll("SELECT id, name FROM categories WHERE status = 1 ORDER BY name");
 
 // Handle form submissions
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && $action !== 'delete') {
     if (empty($_POST) && (int) ($_SERVER['CONTENT_LENGTH'] ?? 0) > 0) {
         setFlash('error', 'The upload exceeds the server request limit (' . ini_get('post_max_size') . '). Choose a smaller logo.');
         redirect(SITE_URL . '/admin/stores.php?action=' . ($action === 'add' ? 'add' : 'edit&id=' . $id));
@@ -96,7 +96,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 // Handle delete
-if ($action === 'delete' && $id > 0) {
+if ($action === 'delete' && $id > 0 && $_SERVER['REQUEST_METHOD'] === 'POST') {
     db()->delete("DELETE FROM stores WHERE id = ?", [$id]);
     setFlash('success', 'Store deleted successfully!');
     redirect(SITE_URL . '/admin/stores.php');
@@ -186,10 +186,7 @@ if ($error !== '' && isset($data)) {
                                     <a href="?action=edit&id=<?php echo $s['id']; ?>" class="btn btn-sm btn-outline-primary">
                                         <i class="fas fa-edit"></i>
                                     </a>
-                                    <a href="?action=delete&id=<?php echo $s['id']; ?>" class="btn btn-sm btn-outline-danger"
-                                        onclick="return confirm('Delete this store and all its coupons?');">
-                                        <i class="fas fa-trash"></i>
-                                    </a>
+                                    <?php echo adminDeleteButton('?action=delete&id=' . (int) $s['id'], 'Delete this store and all its coupons?'); ?>
                                 </td>
                             </tr>
                         <?php endforeach; ?>
