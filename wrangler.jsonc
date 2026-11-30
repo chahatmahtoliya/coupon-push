@@ -1,0 +1,15 @@
+{
+  // Root-level config for Cloudflare builds that run from the repository root
+  // (e.g. non-production branch preview builds). Mirrors frontend-next/out/wrangler.jsonc.
+  "name": "coupon-push",
+  "compatibility_date": "2026-10-07",
+  "keep_vars": true,
+  "main": "./frontend-next/out/canonical-origin.mjs",
+  "assets": {
+    "directory": "./frontend-next/out",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

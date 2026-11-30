@@ -30,4 +30,33 @@
 
 .cp-site-chrome .cp-footer-social a:focus-visible { outline: 2px solid #c4491b; outline-offset: 4px; }
 
+/* Typography. Satoshi carries all body and UI text (Bootstrap would otherwise
+   fall back to system-ui); Bricolage Grotesque, loaded by next/font as
+   --font-headline, sets page and section headings. Prices use tabular figures
+   so amounts line up in rows of cards. */
+.cp-site-chrome {
+    --bs-body-font-family: var(--font-primary);
+    --font-heading: var(--font-headline, "Bricolage Grotesque"), var(--font-primary);
+}
+
+/* html body outranks Bootstrap's body rule, which loads after this file. */
+.cp-site-chrome .cp-site-chrome {
+    font-family: var(--font-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+.cp-site-chrome :where(h1, h2) {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.cp-site-chrome .cp-section-head h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
 .cp-site-chrome a,.cp-site-chrome a:hover,.cp-site-chrome a:focus-visible{text-decoration:none}.cp-site-chrome :focus-visible{outline:2px solid #e85a2a;outline-offset:3px}.cp-site-chrome .nav-dropdown:focus-within .dropdown-menu-v2{opacity:1;visibility:visible;transform:translateY(0)}.cp-site-chrome [hidden]{display:none!important}.calculator-embed .cp-site-chrome,.emi-embed .cp-site-chrome{display:none}

@@ -53,7 +53,7 @@ https://couponpush.com/site-map/,indexable,indexable,"Site Map — Stores, Categ
 https://couponpush.com/stores/,indexable,indexable,All Coupon Stores | CouponPush
 https://couponpush.com/terms/,indexable,indexable,Terms of Service | CouponPush
 https://couponpush.com/stores/view/,noindex,insufficient active inventory or merchant copy/URL; editorial review required,Store Offers | CouponPush
-https://couponpush.com/store/abhibus/,indexable,indexable,AbhiBus Coupon Codes & Offers | CouponPush
+https://couponpush.com/store/abhibus/,noindex,all offers expired; refresh inventory,AbhiBus Offers & Deals | CouponPush
 https://couponpush.com/store/ajio/,indexable,indexable,Ajio Coupon Codes & Offers | CouponPush
 https://couponpush.com/store/amazon/,indexable,indexable,Amazon Offers & Deals in India | CouponPush
 https://couponpush.com/store/amazon-great-indian-festival-2026/,indexable,indexable,Amazon Great Indian Festival 2026 Deals & Offers | CouponPush
@@ -63,39 +63,39 @@ https://couponpush.com/store/blinkit/,indexable,indexable,Blinkit Coupon Codes &
 https://couponpush.com/store/boat-lifestyle/,indexable,indexable,boAt Lifestyle Coupon Codes & Offers | CouponPush
 https://couponpush.com/store/cetaphil-coupon-code/,indexable,indexable,Cetaphil Offers & Deals in India | CouponPush
 https://couponpush.com/store/decathlon-coupon-code/,noindex,small inventory without sufficient merchant-specific copy,decathlon first order coupon​ | CouponPush
-https://couponpush.com/store/deconstruct/,indexable,indexable,Deconstruct Offers & Deals in India | CouponPush
+https://couponpush.com/store/deconstruct/,noindex,all offers expired; refresh inventory,Deconstruct Offers & Deals in India | CouponPush
 https://couponpush.com/store/dominos/,noindex,empty inventory; add supported offers before indexing,Domino's Coupon Code & Pizza Offers | CouponPush
-https://couponpush.com/store/dot-key/,indexable,indexable,Dot & Key Coupon Codes & Offers | CouponPush
+https://couponpush.com/store/dot-key/,noindex,all offers expired; refresh inventory,Dot & Key Offers & Deals | CouponPush
 https://couponpush.com/store/flipkart/,indexable,indexable,Flipkart Offers & Deals in India | CouponPush
-https://couponpush.com/store/foxtale/,indexable,indexable,Foxtale Coupon Codes & Offers in India | CouponPush
-https://couponpush.com/store/hostinger/,indexable,indexable,Hostinger Coupon Code: Up to 95% Off
-https://couponpush.com/store/hyphen/,indexable,indexable,Hyphen Coupon Codes & Offers | CouponPush
+https://couponpush.com/store/foxtale/,noindex,all offers expired; refresh inventory,Foxtale Offers & Deals in India | CouponPush
+https://couponpush.com/store/hostinger/,indexable,indexable,Hostinger Coupon Code: Up to 81% Off
+https://couponpush.com/store/hyphen/,noindex,all offers expired; refresh inventory,Hyphen Offers & Deals | CouponPush
 https://couponpush.com/store/intex/,noindex,empty inventory; add supported offers before indexing,Intex Offers & Deals | CouponPush
 https://couponpush.com/store/kapiva-coupon-code/,indexable,indexable,Kapiva Offers & Deals in India | CouponPush
 https://couponpush.com/store/lapcare/,indexable,indexable,Lapcare Offers & Deals | CouponPush
 https://couponpush.com/store/lenovo/,noindex,empty inventory; add supported offers before indexing,Lenovo Offers & Deals | CouponPush
-https://couponpush.com/store/makemytrip/,indexable,indexable,MakeMyTrip Coupon Codes & Offers | CouponPush
-https://couponpush.com/store/minimalist/,indexable,indexable,Minimalist Coupon Codes & Offers | CouponPush
-https://couponpush.com/store/myntra/,indexable,indexable,Myntra Coupon Code - Up to 80% Off + Extra Discounts | May 2026 | CouponPush
-https://couponpush.com/store/newme/,indexable,indexable,NEWME Coupon Codes & Offers in India | CouponPush
+https://couponpush.com/store/makemytrip/,noindex,all offers expired; refresh inventory,MakeMyTrip Offers & Deals | CouponPush
+https://couponpush.com/store/minimalist/,noindex,all offers expired; refresh inventory,Minimalist Offers & Deals | CouponPush
+https://couponpush.com/store/myntra/,noindex,all offers expired; refresh inventory,Myntra Coupon Code - Up to 80% Off + Extra Discounts | May 2026 | CouponPush
+https://couponpush.com/store/newme/,noindex,all offers expired; refresh inventory,NEWME Offers & Deals in India | CouponPush
 https://couponpush.com/store/nu-republic/,indexable,indexable,Nu Republic Offers & Deals | CouponPush
-https://couponpush.com/store/nykaa/,indexable,indexable,Nykaa Coupon Codes & Offers | CouponPush
+https://couponpush.com/store/nykaa/,noindex,all offers expired; refresh inventory,Nykaa Offers & Deals | CouponPush
 https://couponpush.com/store/pebble/,indexable,indexable,Pebble Offers & Deals | CouponPush
-https://couponpush.com/store/pilgrim/,indexable,indexable,Pilgrim Coupon Codes & Offers in India | CouponPush
-https://couponpush.com/store/plum/,indexable,indexable,Plum Coupon Codes & Offers | CouponPush
+https://couponpush.com/store/pilgrim/,noindex,all offers expired; refresh inventory,Pilgrim Offers & Deals in India | CouponPush
+https://couponpush.com/store/plum/,noindex,all offers expired; refresh inventory,Plum Offers & Deals | CouponPush
 https://couponpush.com/store/porter/,noindex,empty inventory; add supported offers before indexing,Porter Coupon Codes & App Offers | CouponPush
 https://couponpush.com/store/portronics/,indexable,indexable,Portronics Offers & Deals | CouponPush
 https://couponpush.com/store/ptron/,indexable,indexable,pTron Offers & Deals | CouponPush
 https://couponpush.com/store/redbus/,indexable,indexable,redBus Coupon Codes & Offers | CouponPush
-https://couponpush.com/store/snitch/,indexable,indexable,Snitch Coupon Codes & Offers in India | CouponPush
+https://couponpush.com/store/snitch/,noindex,all offers expired; refresh inventory,Snitch Offers & Deals in India | CouponPush
 https://couponpush.com/store/spigen/,indexable,indexable,Spigen Offers & Deals | CouponPush
 https://couponpush.com/store/stuffcool/,indexable,indexable,Stuffcool Offers & Deals | CouponPush
-https://couponpush.com/store/swiggy/,indexable,indexable,Swiggy Coupon Codes & Offers | CouponPush
-https://couponpush.com/store/the-derma-co/,indexable,indexable,The Derma Co Coupon Codes & Offers in India | CouponPush
+https://couponpush.com/store/swiggy/,noindex,all offers expired; refresh inventory,Swiggy Offers & Deals | CouponPush
+https://couponpush.com/store/the-derma-co/,noindex,all offers expired; refresh inventory,The Derma Co Offers & Deals in India | CouponPush
 https://couponpush.com/store/ugreen/,indexable,indexable,UGREEN Offers & Deals | CouponPush
 https://couponpush.com/store/urbn/,indexable,indexable,URBN Offers & Deals | CouponPush
 https://couponpush.com/store/zebronics/,indexable,indexable,Zebronics Offers & Deals | CouponPush
-https://couponpush.com/store/zomato/,indexable,indexable,Zomato Coupon Codes & Offers | CouponPush
+https://couponpush.com/store/zomato/,noindex,all offers expired; refresh inventory,Zomato Offers & Deals | CouponPush
 https://couponpush.com/offers/free-gifts/,noindex,insufficient active inventory or merchant copy/URL; editorial review required,Free Gift Offers with Online Shopping in India
 https://couponpush.com/offers/skincare/,noindex,insufficient active inventory or merchant copy/URL; editorial review required,Skincare Offers & Coupon Codes in India
 https://couponpush.com/coupon/1000/,noindex,intentional coupon detail/search exclusion,Get Flat Rs 175 OFF On Rs 399+ Food Orders | CouponPush
@@ -1885,9 +1885,9 @@ https://couponpush.com/category/beauty-health/,indexable,indexable,Best Beauty &
 https://couponpush.com/category/bus-tickets/,indexable,indexable,Best Bus Tickets Coupons & Offers | CouponPush
 https://couponpush.com/category/electronics/,indexable,indexable,Best Electronics Coupons & Offers | CouponPush
 https://couponpush.com/category/fashion-lifestyle/,indexable,indexable,Best Fashion & Lifestyle Coupons & Offers | CouponPush
-https://couponpush.com/category/food-dining/,indexable,indexable,Best Food & Dining Coupons & Offers | CouponPush
-https://couponpush.com/category/grocery/,indexable,indexable,Best Grocery Coupons & Offers | CouponPush
-https://couponpush.com/category/travel-hotels/,indexable,indexable,Best Travel & Hotels Coupons & Offers | CouponPush
+https://couponpush.com/category/food-dining/,noindex,fewer than three active offers; intentionally excluded,Best Food & Dining Coupons & Offers | CouponPush
+https://couponpush.com/category/grocery/,noindex,fewer than three active offers; intentionally excluded,Best Grocery Coupons & Offers | CouponPush
+https://couponpush.com/category/travel-hotels/,noindex,fewer than three active offers; intentionally excluded,Best Travel & Hotels Coupons & Offers | CouponPush
 https://couponpush.com/categories/view/,noindex,insufficient active inventory or merchant copy/URL; editorial review required,Browse Category Offers | CouponPush
 https://couponpush.com/blog/embed/,noindex,insufficient active inventory or merchant copy/URL; editorial review required,Share CouponPush | CouponPush Blog
 https://couponpush.com/blog/research/india-coupon-report-2026,indexable,indexable,India Coupon Report 2026: How Discounts Work | CouponPush
