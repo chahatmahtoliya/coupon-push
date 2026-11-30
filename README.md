@@ -175,6 +175,8 @@ Release workflow:
 
 The Cloudflare configuration lives in `frontend-next/public/wrangler.jsonc` and is copied into `out/` during export. Its asset directory is `.` because deployment runs inside `out/`. The accompanying `.assetsignore` excludes the deployment configuration from public assets. Keep both files in the exported release.
 
+Branch preview builds run `npx wrangler versions upload` from the repository root instead of `frontend-next/out/`. The root `wrangler.jsonc` mirrors the export configuration with paths pointing at `frontend-next/out/`, so those builds find the Worker entry point and assets. Keep it in sync with `frontend-next/public/wrangler.jsonc` when the deployment settings change.
+
 The `canonical-origin.mjs` Worker runs before asset lookup and permanently redirects HTTP and `www` requests on the public domain to `https://couponpush.com`, preserving the path and query string. Canonical requests delegate to the `ASSETS` binding, which serves the export and its existing legacy redirects. The Worker source is excluded from public assets. This requires deploying the rebuilt export and its updated Wrangler configuration; Apache `.htaccess` rules do not affect Cloudflare hosting. The `www` hostname also needs DNS and a Cloudflare domain route before its redirect can receive requests. All requests invoke the Worker, so Worker request usage applies alongside static asset hosting.
 
 Frontend deployment does not publish the PHP API or admin dashboard. Those are hosted separately; see [API deployment instructions](api/API-DEPLOY.md).
