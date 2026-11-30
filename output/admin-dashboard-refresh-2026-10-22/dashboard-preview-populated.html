@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CouponPush</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- One shared stylesheet for every admin section. -->
+    <link rel="stylesheet" href="../../assets/css/admin.css?v=1792670322">
+        <link rel="stylesheet" href="../../assets/css/admin-dashboard.css?v=1792670322">
+    </head>
+
+<body>
+    <a class="admin-skip-link" href="#adminContent">Skip to content</a>
+    <div class="admin-wrapper">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar" id="adminSidebar" aria-label="Admin navigation">
+            <div class="sidebar-header">
+                <a href="http://127.0.0.1:8008/admin/" class="sidebar-brand" aria-label="CouponPush dashboard">
+                    <i class="fas fa-percentage"></i>
+                    <span>CouponPush</span>
+                </a>
+                <button type="button" class="sidebar-close d-lg-none" id="sidebarClose" aria-label="Close navigation"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+            </div>
+
+            <div class="sidebar-search-slot d-lg-none" id="sidebarSearchSlot"></div>
+            <nav class="sidebar-nav" aria-label="Admin sections">
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="http://127.0.0.1:8008/admin/">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-section">Manage</li>
+
+                                        <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/partners.php">
+                            <i class="fas fa-store" aria-hidden="true"></i>
+                            <span>Brand Submissions</span>
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/coupons.php">
+                            <i class="fas fa-ticket-alt"></i>
+                            <span>Coupons</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/bulk-import.php">
+                            <i class="fas fa-file-import"></i>
+                            <span>Bulk Import</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/bulk-import-stores.php">
+                            <i class="fas fa-file-import"></i>
+                            <span>Import Stores</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/stores.php">
+                            <i class="fas fa-store"></i>
+                            <span>Stores</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/categories.php">
+                            <i class="fas fa-folder"></i>
+                            <span>Categories</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/deals.php">
+                            <i class="fas fa-fire"></i>
+                            <span>Deals</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/seasonal-offers.php">
+                            <i class="fas fa-gift"></i>
+                            <span>Seasonal Offers</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/hero-slides.php">
+                            <i class="fas fa-images"></i>
+                            <span>Hero Slider</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-section">Communication</li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/subscribers.php">
+                            <i class="fas fa-users"></i>
+                            <span>Subscribers</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/messages.php">
+                            <i class="fas fa-envelope"></i>
+                            <span>Messages</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-section">Settings</li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/search-console.php">
+                            <i class="fab fa-google"></i>
+                            <span>Search Console</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="http://127.0.0.1:8008/admin/settings.php">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                </ul>
+                <p class="nav-empty" id="adminNavigationEmpty" role="status" hidden>No matching sections.</p>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="https://couponpush.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm w-100">
+                    <i class="fas fa-external-link-alt me-2"></i> View Site
+                </a>
+            </div>
+        </aside>
+        <button type="button" class="sidebar-backdrop" id="sidebarBackdrop" aria-label="Close navigation" tabindex="-1" hidden></button>
+
+        <!-- Main Content -->
+        <div class="admin-main">
+            <!-- Top Bar -->
+            <header class="admin-header">
+                <button type="button" class="sidebar-toggle" id="sidebarToggle" aria-controls="adminSidebar" aria-expanded="true" aria-label="Collapse navigation">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+                <span class="admin-location d-lg-none">Dashboard</span>
+
+                <div class="header-search" role="search">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <label class="visually-hidden" for="adminNavigationSearch">Find an admin section</label>
+                    <input type="search" id="adminNavigationSearch" placeholder="Find a section..." class="form-control" autocomplete="off" aria-controls="adminSidebar" aria-describedby="adminNavigationEmpty">
+                    <kbd aria-hidden="true">/</kbd>
+                </div>
+
+                <div class="header-actions">
+                    <div class="dropdown">
+                        <button class="btn btn-link dropdown-toggle account-button" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account menu">
+                            <span class="avatar">
+                                <i class="fas fa-user"></i>
+                            </span>
+                            <span class="d-none d-md-inline ms-2">Preview Admin</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li>
+                                <a class="dropdown-item" href="http://127.0.0.1:8008/admin/settings.php">
+                                    <i class="fas fa-cog me-2" aria-hidden="true"></i> Settings
+                                </a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                                <a class="dropdown-item text-danger" href="http://127.0.0.1:8008/admin/logout.php">
+                                    <i class="fas fa-sign-out-alt me-2"></i> Logout
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <main class="admin-content" id="adminContent" tabindex="-1">
+                                
+<div class="dashboard-page"><div class="alert alert-info" role="status">Design preview: illustrative sample data. This is not connected to the live database.</div>
+    <header class="dashboard-intro">
+        <div>
+            <div class="dashboard-heading"><h1 class="page-title">Dashboard</h1><span class="dashboard-date"><i class="far fa-calendar" aria-hidden="true"></i>22 Oct 2026</span></div>
+            <p class="page-subtitle">Manage your catalog, review offers and keep everything up to date.</p>
+        </div>
+        <div class="dashboard-actions">
+            <a href="http://127.0.0.1:8008/admin/bulk-import.php" class="btn btn-outline-secondary"><i class="fas fa-arrow-up-from-bracket" aria-hidden="true"></i> Import CSV</a>
+            <a href="http://127.0.0.1:8008/admin/coupons.php?action=add" class="btn btn-primary"><i class="fas fa-plus" aria-hidden="true"></i> Add coupon</a>
+        </div>
+    </header>
+
+    <section class="dashboard-summary" aria-label="Catalog overview">
+                <a class="dashboard-stat" href="http://127.0.0.1:8008/admin/coupons.php">
+            <span class="dashboard-stat-label"><i class="fas fa-ticket-alt" aria-hidden="true"></i>Active coupons</span>
+            <strong class="dashboard-stat-value">1,248</strong>
+            <span class="dashboard-stat-link">Manage coupons<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+                <a class="dashboard-stat" href="http://127.0.0.1:8008/admin/stores.php">
+            <span class="dashboard-stat-label"><i class="fas fa-store" aria-hidden="true"></i>Active stores</span>
+            <strong class="dashboard-stat-value">86</strong>
+            <span class="dashboard-stat-link">Manage stores<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+                <a class="dashboard-stat" href="#dashboardActivity">
+            <span class="dashboard-stat-label"><i class="fas fa-arrow-pointer" aria-hidden="true"></i>Clicks today</span>
+            <strong class="dashboard-stat-value">147</strong>
+            <span class="dashboard-stat-link">See recent activity<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+                <a class="dashboard-stat" href="http://127.0.0.1:8008/admin/subscribers.php">
+            <span class="dashboard-stat-label"><i class="fas fa-users" aria-hidden="true"></i>Subscribers</span>
+            <strong class="dashboard-stat-value">5,270</strong>
+            <span class="dashboard-stat-link">View subscribers<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+                <a class="dashboard-stat" href="http://127.0.0.1:8008/admin/categories.php">
+            <span class="dashboard-stat-label"><i class="fas fa-layer-group" aria-hidden="true"></i>Categories</span>
+            <strong class="dashboard-stat-value">12</strong>
+            <span class="dashboard-stat-link">Manage categories<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+                <a class="dashboard-stat is-attention" href="http://127.0.0.1:8008/admin/messages.php">
+            <span class="dashboard-stat-label"><i class="fas fa-envelope" aria-hidden="true"></i>Unread messages</span>
+            <strong class="dashboard-stat-value">3</strong>
+            <span class="dashboard-stat-link">Open inbox<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+            </section>
+
+    <div class="dashboard-columns">
+        <div class="dashboard-main-stack">
+            <section class="dashboard-panel" aria-labelledby="dashboardRecentTitle">
+                <header class="dashboard-panel-head">
+                    <div><h2 id="dashboardRecentTitle">Recent coupons</h2><p>The latest additions to your catalog.</p></div>
+                    <a class="dashboard-text-link" href="http://127.0.0.1:8008/admin/coupons.php">View all<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </header>
+                                <div class="table-responsive">
+                    <table class="table table-hover" aria-label="Five most recent coupons">
+                        <thead><tr><th scope="col">Coupon</th><th scope="col">Code</th><th scope="col">Status</th><th scope="col"><span class="visually-hidden">Edit</span></th></tr></thead>
+                        <tbody>
+                                                    <tr>
+                                <td><div class="dashboard-offer-cell"><span class="dashboard-offer-icon"><i class="fas fa-ticket-alt" aria-hidden="true"></i></span><div class="dashboard-offer-copy"><a class="dashboard-offer-title" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=11" title="Power bank offer &amp; accessories">Power bank offer &amp; accessories</a><span class="dashboard-offer-store">Amazon</span></div></div></td>
+                                <td><code class="dashboard-code">POWER10</code></td>
+                                <td><span class="dashboard-status is-active">Active</span></td>
+                                <td><a class="dashboard-edit" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=11" aria-label="Edit Power bank offer &amp; accessories"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></td>
+                            </tr>
+                                                    <tr>
+                                <td><div class="dashboard-offer-cell"><span class="dashboard-offer-icon"><i class="fas fa-ticket-alt" aria-hidden="true"></i></span><div class="dashboard-offer-copy"><a class="dashboard-offer-title" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=12" title="Long coupon title &lt;script&gt;PRIVATE_TEST&lt;/script&gt; Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail">Long coupon title &lt;script&gt;PRIVATE_TEST&lt;/script&gt; Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail</a><span class="dashboard-offer-store">Flipkart</span></div></div></td>
+                                <td><code class="dashboard-code">&lt;img src=x onerror=alert(1)&gt;</code></td>
+                                <td><span class="dashboard-status">Inactive</span></td>
+                                <td><a class="dashboard-edit" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=12" aria-label="Edit Long coupon title &lt;script&gt;PRIVATE_TEST&lt;/script&gt; Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail Extra detail"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></td>
+                            </tr>
+                                                    <tr>
+                                <td><div class="dashboard-offer-cell"><span class="dashboard-offer-icon"><i class="fas fa-ticket-alt" aria-hidden="true"></i></span><div class="dashboard-offer-copy"><a class="dashboard-offer-title" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=13" title="An automatic-price deal">An automatic-price deal</a><span class="dashboard-offer-store">Store not available</span></div></div></td>
+                                <td><span class="dashboard-no-code">No code</span></td>
+                                <td><span class="dashboard-status is-active">Active</span></td>
+                                <td><a class="dashboard-edit" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=13" aria-label="Edit An automatic-price deal"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></td>
+                            </tr>
+                                                </tbody>
+                    </table>
+                </div>
+                <footer class="dashboard-panel-foot"><span>Latest 3 catalog entries</span><span>Sorted by date added</span></footer>
+                            </section>
+
+            <section class="dashboard-panel" id="dashboardActivity" aria-labelledby="dashboardActivityTitle">
+                <header class="dashboard-panel-head"><div><h2 id="dashboardActivityTitle">Recent activity</h2><p>Latest recorded coupon, store and deal clicks.</p></div><span class="dashboard-period">Click log</span></header>
+                                <ol class="dashboard-activity">
+                                        <li><span class="dashboard-activity-icon"><i class="fas fa-arrow-pointer" aria-hidden="true"></i></span><div class="dashboard-activity-copy"><strong><a href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=11">Coupon &amp; offer</a></strong><span>Coupon click</span></div><time datetime="2026-10-22T13:40:00">22 Oct, 13:40</time></li>
+                                        <li><span class="dashboard-activity-icon"><i class="fas fa-arrow-pointer" aria-hidden="true"></i></span><div class="dashboard-activity-copy"><strong><a href="http://127.0.0.1:8008/admin/stores.php?action=edit&amp;id=4">Amazon</a></strong><span>Store click</span></div><time datetime="2026-10-22T13:30:00">22 Oct, 13:30</time></li>
+                                        <li><span class="dashboard-activity-icon"><i class="fas fa-arrow-pointer" aria-hidden="true"></i></span><div class="dashboard-activity-copy"><strong>Recorded interaction</strong><span>Deal click</span></div></li>
+                                    </ol>
+                <footer class="dashboard-panel-foot"><span>Latest 3 recorded clicks</span><span>Recorded timestamps</span></footer>
+                            </section>
+        </div>
+
+        <aside class="dashboard-side-stack" aria-label="Catalog maintenance">
+            <section class="dashboard-panel" aria-labelledby="dashboardExpiryTitle">
+                <header class="dashboard-panel-head"><div><h2 id="dashboardExpiryTitle">Expiring soon</h2><p>Offers to check before they end.</p></div><span class="dashboard-period">Next 7 days</span></header>
+                                <ul class="dashboard-expiry-list">
+                                        <li><a class="dashboard-expiry-item" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=21"><span class="dashboard-offer-copy"><span class="dashboard-offer-title">Offer expiring in 0 days</span><span class="dashboard-offer-store">Example Store</span></span><span class="dashboard-expiry-badge is-urgent">Today</span></a></li>
+                                        <li><a class="dashboard-expiry-item" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=22"><span class="dashboard-offer-copy"><span class="dashboard-offer-title">Offer expiring in 1 days</span><span class="dashboard-offer-store">Example Store</span></span><span class="dashboard-expiry-badge is-urgent">Tomorrow</span></a></li>
+                                        <li><a class="dashboard-expiry-item" href="http://127.0.0.1:8008/admin/coupons.php?action=edit&amp;id=23"><span class="dashboard-offer-copy"><span class="dashboard-offer-title">Offer expiring in 7 days</span><span class="dashboard-offer-store">Example Store</span></span><span class="dashboard-expiry-badge">In 7 days</span></a></li>
+                                    </ul>
+                <footer class="dashboard-panel-foot"><span>Next 3 expiring offers</span><a class="dashboard-text-link" href="http://127.0.0.1:8008/admin/coupons.php">Manage<i class="fas fa-arrow-right" aria-hidden="true"></i></a></footer>
+                            </section>
+
+            <section class="dashboard-panel" aria-labelledby="dashboardToolsTitle">
+                <header class="dashboard-panel-head"><div><h2 id="dashboardToolsTitle">Catalog tools</h2><p>A shortcut to your next task.</p></div></header>
+                <ul class="dashboard-tools">
+                    <li><a class="dashboard-tool" href="http://127.0.0.1:8008/admin/stores.php?action=add"><i class="fas fa-store" aria-hidden="true"></i><span><strong>Add a store</strong><small>Create a new merchant listing</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                    <li><a class="dashboard-tool" href="http://127.0.0.1:8008/admin/categories.php?action=add"><i class="fas fa-layer-group" aria-hidden="true"></i><span><strong>Add a category</strong><small>Organize your catalog</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                    <li><a class="dashboard-tool" href="http://127.0.0.1:8008/admin/deals.php?action=add"><i class="fas fa-tag" aria-hidden="true"></i><span><strong>Add a deal</strong><small>List a product or store offer</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                </ul>
+            </section>
+
+            <section class="dashboard-panel dashboard-inbox-panel" aria-label="Message inbox">
+                <div class="dashboard-inbox"><i class="far fa-envelope" aria-hidden="true"></i><div><strong>3 unread messages</strong><p>Review your latest customer messages.</p></div><a href="http://127.0.0.1:8008/admin/messages.php" aria-label="Open message inbox"><i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
+            </section>
+        </aside>
+    </div>
+</div>
+
+            </main>
+        </div>
+    </div>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Admin JS -->
+    <script src="../../assets/js/admin.js?v=1792670322"></script>
+    
+    </body>
+</html>

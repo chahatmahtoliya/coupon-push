@@ -1,0 +1,44 @@
+{
+  "commit": "e6884f9cc",
+  "results": [
+    {
+      "url": "https://couponpush.com/",
+      "status": 200,
+      "social_links": [
+        "https://x.com/couponpush",
+        "https://t.me/deal_push"
+      ],
+      "homepage_link": true
+    },
+    {
+      "url": "https://couponpush.com/Power-Bank-Deals/",
+      "status": 200,
+      "social_links": [
+        "https://x.com/couponpush",
+        "https://t.me/deal_push"
+      ],
+      "initial_html_brands": [
+        "Ambrane",
+        "Pebble",
+        "Lapcare",
+        "Nu Republic",
+        "Portronics",
+        "pTron",
+        "Spigen",
+        "Stuffcool",
+        "UGREEN",
+        "URBN",
+        "Zebronics",
+        "Ambrane"
+      ]
+    },
+    {
+      "url": "https://couponpush.com/blog/power-bank-deals-under-1000",
+      "status": 200,
+      "social_links": [
+        "https://x.com/couponpush",
+        "https://t.me/deal_push"
+      ]
+    }
+  ]
+}

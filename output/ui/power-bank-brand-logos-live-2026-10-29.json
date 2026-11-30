@@ -1,0 +1,60 @@
+{
+  "commit": "0e80500cd",
+  "assets": [
+    {
+      "brand": "ambrane",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "urbn",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "portronics",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "ptron",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "lapcare",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "spigen",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "stuffcool",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "ugreen",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "zebronics",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "pebble",
+      "status": 200,
+      "matches_download": true
+    },
+    {
+      "brand": "nu-republic",
+      "status": 200,
+      "matches_download": true
+    }
+  ]
+}

@@ -34,15 +34,18 @@ try {
     $coupons = db()->fetchAll("
         SELECT 
             cp.*,
+            cc.name as coupon_category_name,
+            cc.slug as coupon_category_slug,
             s.name as store_name,
             s.slug as store_slug,
             s.logo as store_logo,
             s.website_url as store_website_url
         FROM coupons cp
         JOIN stores s ON cp.store_id = s.id
+        LEFT JOIN categories cc ON cp.category_id = cc.id
         WHERE cp.store_id = ? 
         AND cp.status = 1
-        AND (cp.start_date IS NULL OR cp.start_date <= CURDATE())
+        AND (cp.start_date IS NULL OR cp.start_date <= CURDATE()) 
         AND (cp.expiry_date IS NULL OR cp.expiry_date >= CURDATE())
         ORDER BY cp.is_featured DESC, cp.created_at DESC
     ", [$store['id']]);
@@ -66,7 +69,14 @@ try {
         'partner_revision' => isset($store['partner_revision']) ? (int)$store['partner_revision'] : null,
         'name' => $store['name'],
         'slug' => $store['slug'],
+        'page_template' => $store['page_template'] ?? 'standard',
         'short_description' => $store['short_description'] ?? '',
+        'banner_image' => $store['banner_image'] ?? null,
+        'campaign_start_date' => $store['campaign_start_date'] ?? null,
+        'merchant_name' => $store['merchant_name'] ?? null,
+        'campaign_bank_offer' => $store['campaign_bank_offer'] ?? null,
+        'campaign_member_offer' => $store['campaign_member_offer'] ?? null,
+        'campaign_source_url' => $store['campaign_source_url'] ?? null,
         'h1_suffix' => $store['h1_suffix'] ?? null,
         'logo' => getStoreLogoUrl($store['logo']),
         'website_url' => $store['website_url'],
@@ -96,9 +106,14 @@ try {
             'title' => $coupon['title'],
             'description' => $coupon['description'],
             'code' => $coupon['code'],
+            'brand' => $coupon['brand'] ?? null,
+            'coupon_label' => $coupon['coupon_label'] ?? null,
+            'includes_bank_offer' => $coupon['includes_bank_offer'] ?? null,
             'source_url' => $coupon['source_url'] ?? null,
             'checked_at' => $coupon['checked_at'] ?? null,
             'verification_method' => $coupon['verification_method'] ?? null,
+            'category_name' => $coupon['coupon_category_name'] ?? '',
+            'category_slug' => $coupon['coupon_category_slug'] ?? '',
             'start_date' => $coupon['start_date'] ?? null,
             'status' => (bool)$coupon['status'],
             'coupon_type' => $coupon['coupon_type'] ?? null,

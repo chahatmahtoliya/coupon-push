@@ -1,0 +1,34 @@
+{
+  "result": "passed",
+  "store_rows": 1,
+  "offer_rows": 22,
+  "source_scope": "www.hostinger.com/in/ only for all offer URLs",
+  "checked_at": "2026-10-23",
+  "categories": {
+    "Web Hosting": 3,
+    "Cloud Hosting": 1,
+    "VPS Hosting": 4,
+    "Business Email": 3,
+    "Agency Hosting": 1,
+    "eCommerce Hosting": 1,
+    "Hosting": 2,
+    "Email Marketing": 1,
+    "Domain Registration": 6
+  },
+  "checks": [
+    "repository PHP constant headers",
+    "CSV parse and column counts",
+    "legacy/extended equality",
+    "unique titles",
+    "required SEO fields and length limits",
+    "existing store slug and rating",
+    "existing category names",
+    "types, flags and enums",
+    "dates and domain campaign scope",
+    "no formula prefixes",
+    "independent introductory term totals",
+    "official India source links on every row"
+  ],
+  "native_php_importer": "not run: PHP unavailable; use deployed Validate mode before import",
+  "publication": "not imported or published"
+}

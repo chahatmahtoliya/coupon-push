@@ -48,207 +48,115 @@ $expiringCoupons = db()->fetchAll("
 ");
 ?>
 
-<div class="page-header">
-    <h1 class="page-title">Dashboard</h1>
-    <p class="page-subtitle">Welcome back! Here's what's happening with your coupons.</p>
-</div>
+<?php
+$dashboardMetrics = [
+    ['label'=>'Active coupons','value'=>$stats['coupons'],'icon'=>'fa-ticket-alt','url'=>SITE_URL.'/admin/coupons.php','action'=>'Manage coupons'],
+    ['label'=>'Active stores','value'=>$stats['stores'],'icon'=>'fa-store','url'=>SITE_URL.'/admin/stores.php','action'=>'Manage stores'],
+    ['label'=>'Clicks today','value'=>$stats['clicks_today'],'icon'=>'fa-arrow-pointer','url'=>'#dashboardActivity','action'=>'See recent activity'],
+    ['label'=>'Subscribers','value'=>$stats['subscribers'],'icon'=>'fa-users','url'=>SITE_URL.'/admin/subscribers.php','action'=>'View subscribers'],
+    ['label'=>'Categories','value'=>$stats['categories'],'icon'=>'fa-layer-group','url'=>SITE_URL.'/admin/categories.php','action'=>'Manage categories'],
+    ['label'=>'Unread messages','value'=>$stats['messages_unread'],'icon'=>'fa-envelope','url'=>SITE_URL.'/admin/messages.php','action'=>'Open inbox'],
+];
+?>
+<div class="dashboard-page">
+    <header class="dashboard-intro">
+        <div>
+            <div class="dashboard-heading"><h1 class="page-title">Dashboard</h1><span class="dashboard-date"><i class="far fa-calendar" aria-hidden="true"></i><?php echo date('d M Y'); ?></span></div>
+            <p class="page-subtitle">Manage your catalog, review offers and keep everything up to date.</p>
+        </div>
+        <div class="dashboard-actions">
+            <a href="<?php echo SITE_URL; ?>/admin/bulk-import.php" class="btn btn-outline-secondary"><i class="fas fa-arrow-up-from-bracket" aria-hidden="true"></i> Import CSV</a>
+            <a href="<?php echo SITE_URL; ?>/admin/coupons.php?action=add" class="btn btn-primary"><i class="fas fa-plus" aria-hidden="true"></i> Add coupon</a>
+        </div>
+    </header>
 
-<!-- Stats Cards -->
-<div class="row g-4 mb-4">
-    <div class="col-md-4 col-lg-2">
-        <div class="stat-card">
-            <div class="stat-icon bg-primary">
-                <i class="fas fa-ticket-alt"></i>
-            </div>
-            <div class="stat-content">
-                <h3><?php echo number_format($stats['coupons']); ?></h3>
-                <p>Active Coupons</p>
-            </div>
-        </div>
-    </div>
-    
-    <div class="col-md-4 col-lg-2">
-        <div class="stat-card">
-            <div class="stat-icon bg-success">
-                <i class="fas fa-store"></i>
-            </div>
-            <div class="stat-content">
-                <h3><?php echo number_format($stats['stores']); ?></h3>
-                <p>Stores</p>
-            </div>
-        </div>
-    </div>
-    
-    <div class="col-md-4 col-lg-2">
-        <div class="stat-card">
-            <div class="stat-icon bg-info">
-                <i class="fas fa-folder"></i>
-            </div>
-            <div class="stat-content">
-                <h3><?php echo number_format($stats['categories']); ?></h3>
-                <p>Categories</p>
-            </div>
-        </div>
-    </div>
-    
-    <div class="col-md-4 col-lg-2">
-        <div class="stat-card">
-            <div class="stat-icon bg-warning">
-                <i class="fas fa-users"></i>
-            </div>
-            <div class="stat-content">
-                <h3><?php echo number_format($stats['subscribers']); ?></h3>
-                <p>Subscribers</p>
-            </div>
-        </div>
-    </div>
-    
-    <div class="col-md-4 col-lg-2">
-        <div class="stat-card">
-            <div class="stat-icon bg-danger">
-                <i class="fas fa-mouse-pointer"></i>
-            </div>
-            <div class="stat-content">
-                <h3><?php echo number_format($stats['clicks_today']); ?></h3>
-                <p>Clicks Today</p>
-            </div>
-        </div>
-    </div>
-    
-    <div class="col-md-4 col-lg-2">
-        <div class="stat-card">
-            <div class="stat-icon bg-secondary">
-                <i class="fas fa-envelope"></i>
-            </div>
-            <div class="stat-content">
-                <h3><?php echo number_format($stats['messages_unread']); ?></h3>
-                <p>Unread Messages</p>
-            </div>
-        </div>
-    </div>
-</div>
+    <section class="dashboard-summary" aria-label="Catalog overview">
+        <?php foreach ($dashboardMetrics as $metric): ?>
+        <a class="dashboard-stat<?php echo $metric['label']==='Unread messages' && $metric['value']>0 ? ' is-attention' : ''; ?>" href="<?php echo sanitize($metric['url']); ?>">
+            <span class="dashboard-stat-label"><i class="fas <?php echo $metric['icon']; ?>" aria-hidden="true"></i><?php echo $metric['label']; ?></span>
+            <strong class="dashboard-stat-value"><?php echo number_format($metric['value']); ?></strong>
+            <span class="dashboard-stat-link"><?php echo $metric['action']; ?><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+        <?php endforeach; ?>
+    </section>
 
-<!-- Quick Actions -->
-<div class="row g-4 mb-4">
-    <div class="col-12">
-        <div class="card">
-            <div class="card-header">
-                <h5 class="card-title mb-0">Quick Actions</h5>
-            </div>
-            <div class="card-body">
-                <div class="d-flex flex-wrap gap-2">
-                    <a href="<?php echo SITE_URL; ?>/admin/coupons.php?action=add" class="btn btn-primary">
-                        <i class="fas fa-plus me-2"></i> Add Coupon
-                    </a>
-                    <a href="<?php echo SITE_URL; ?>/admin/stores.php?action=add" class="btn btn-success">
-                        <i class="fas fa-plus me-2"></i> Add Store
-                    </a>
-                    <a href="<?php echo SITE_URL; ?>/admin/categories.php?action=add" class="btn btn-info">
-                        <i class="fas fa-plus me-2"></i> Add Category
-                    </a>
-                    <a href="<?php echo SITE_URL; ?>/admin/deals.php?action=add" class="btn btn-warning">
-                        <i class="fas fa-plus me-2"></i> Add Deal
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="row g-4">
-    <!-- Recent Coupons -->
-    <div class="col-lg-6">
-        <div class="card">
-            <div class="card-header d-flex justify-content-between align-items-center">
-                <h5 class="card-title mb-0">Recent Coupons</h5>
-                <a href="<?php echo SITE_URL; ?>/admin/coupons.php" class="btn btn-sm btn-outline-primary">View All</a>
-            </div>
-            <div class="card-body p-0">
-                <div class="table-responsive">
-                    <table class="table table-hover mb-0">
-                        <thead>
-                            <tr>
-                                <th>Title</th>
-                                <th>Store</th>
-                                <th>Code</th>
-                                <th>Status</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <?php foreach ($recentCoupons as $coupon): ?>
-                            <tr>
-                                <td>
-                                    <a href="<?php echo SITE_URL; ?>/admin/coupons.php?action=edit&id=<?php echo $coupon['id']; ?>">
-                                        <?php echo sanitize(truncate($coupon['title'], 40)); ?>
-                                    </a>
-                                </td>
-                                <td><?php echo sanitize($coupon['store_name']); ?></td>
-                                <td><code><?php echo $coupon['code'] ?: '-'; ?></code></td>
-                                <td>
-                                    <span class="badge bg-<?php echo $coupon['status'] ? 'success' : 'secondary'; ?>">
-                                        <?php echo $coupon['status'] ? 'Active' : 'Inactive'; ?>
-                                    </span>
-                                </td>
-                            </tr>
-                            <?php endforeach; ?>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <!-- Expiring Soon -->
-    <div class="col-lg-6">
-        <div class="card">
-            <div class="card-header">
-                <h5 class="card-title mb-0">
-                    <i class="fas fa-exclamation-triangle text-warning me-2"></i>
-                    Expiring Soon
-                </h5>
-            </div>
-            <div class="card-body p-0">
-                <?php if (empty($expiringCoupons)): ?>
-                <div class="text-center py-4 text-muted">
-                    <i class="fas fa-check-circle fa-2x mb-2"></i>
-                    <p class="mb-0">No coupons expiring in the next 7 days</p>
-                </div>
+    <div class="dashboard-columns">
+        <div class="dashboard-main-stack">
+            <section class="dashboard-panel" aria-labelledby="dashboardRecentTitle">
+                <header class="dashboard-panel-head">
+                    <div><h2 id="dashboardRecentTitle">Recent coupons</h2><p>The latest additions to your catalog.</p></div>
+                    <a class="dashboard-text-link" href="<?php echo SITE_URL; ?>/admin/coupons.php">View all<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </header>
+                <?php if (!$recentCoupons): ?>
+                <div class="dashboard-empty"><i class="fas fa-ticket-alt" aria-hidden="true"></i><strong>Your next offer starts here</strong><p>Add your first coupon or import your existing catalog from a CSV.</p><a class="dashboard-text-link" href="<?php echo SITE_URL; ?>/admin/coupons.php?action=add">Add a coupon<i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
                 <?php else: ?>
                 <div class="table-responsive">
-                    <table class="table table-hover mb-0">
-                        <thead>
-                            <tr>
-                                <th>Coupon</th>
-                                <th>Store</th>
-                                <th>Expires</th>
-                            </tr>
-                        </thead>
+                    <table class="table table-hover" aria-label="Five most recent coupons">
+                        <thead><tr><th scope="col">Coupon</th><th scope="col">Code</th><th scope="col">Status</th><th scope="col"><span class="visually-hidden">Edit</span></th></tr></thead>
                         <tbody>
-                            <?php foreach ($expiringCoupons as $coupon): ?>
+                        <?php foreach ($recentCoupons as $coupon): ?>
                             <tr>
-                                <td>
-                                    <a href="<?php echo SITE_URL; ?>/admin/coupons.php?action=edit&id=<?php echo $coupon['id']; ?>">
-                                        <?php echo sanitize(truncate($coupon['title'], 30)); ?>
-                                    </a>
-                                </td>
-                                <td><?php echo sanitize($coupon['store_name']); ?></td>
-                                <td>
-                                    <?php 
-                                    $days = daysUntilExpiry($coupon['expiry_date']);
-                                    $class = $days <= 2 ? 'text-danger' : 'text-warning';
-                                    ?>
-                                    <span class="<?php echo $class; ?> fw-medium">
-                                        <?php echo $days === 0 ? 'Today' : ($days === 1 ? 'Tomorrow' : $days . ' days'); ?>
-                                    </span>
-                                </td>
+                                <td><div class="dashboard-offer-cell"><span class="dashboard-offer-icon"><i class="fas fa-ticket-alt" aria-hidden="true"></i></span><div class="dashboard-offer-copy"><a class="dashboard-offer-title" href="<?php echo SITE_URL; ?>/admin/coupons.php?action=edit&amp;id=<?php echo (int)$coupon['id']; ?>" title="<?php echo sanitize($coupon['title']); ?>"><?php echo sanitize($coupon['title']); ?></a><span class="dashboard-offer-store"><?php echo sanitize($coupon['store_name'] ?? 'Store not available'); ?></span></div></div></td>
+                                <td><?php if (!empty($coupon['code'])): ?><code class="dashboard-code"><?php echo sanitize($coupon['code']); ?></code><?php else: ?><span class="dashboard-no-code">No code</span><?php endif; ?></td>
+                                <td><span class="dashboard-status<?php echo $coupon['status'] ? ' is-active' : ''; ?>"><?php echo $coupon['status'] ? 'Active' : 'Inactive'; ?></span></td>
+                                <td><a class="dashboard-edit" href="<?php echo SITE_URL; ?>/admin/coupons.php?action=edit&amp;id=<?php echo (int)$coupon['id']; ?>" aria-label="Edit <?php echo sanitize($coupon['title']); ?>"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></td>
                             </tr>
-                            <?php endforeach; ?>
+                        <?php endforeach; ?>
                         </tbody>
                     </table>
                 </div>
+                <footer class="dashboard-panel-foot"><span>Latest <?php echo count($recentCoupons); ?> catalog entries</span><span>Sorted by date added</span></footer>
                 <?php endif; ?>
-            </div>
+            </section>
+
+            <section class="dashboard-panel" id="dashboardActivity" aria-labelledby="dashboardActivityTitle">
+                <header class="dashboard-panel-head"><div><h2 id="dashboardActivityTitle">Recent activity</h2><p>Latest recorded coupon, store and deal clicks.</p></div><span class="dashboard-period">Click log</span></header>
+                <?php if (!$recentClicks): ?>
+                <div class="dashboard-empty"><i class="fas fa-arrow-pointer" aria-hidden="true"></i><strong>No clicks recorded yet</strong><p>Tracked interactions will appear here as visitors explore your offers.</p></div>
+                <?php else: ?>
+                <ol class="dashboard-activity">
+                    <?php foreach ($recentClicks as $click):
+                        $activityName = $click['coupon_title'] ?: ($click['store_name'] ?: 'Recorded interaction');
+                        $activityType = !empty($click['coupon_id']) ? 'Coupon click' : (!empty($click['store_id']) ? 'Store click' : (!empty($click['deal_id']) ? 'Deal click' : 'Recorded click'));
+                        $activityUrl = !empty($click['coupon_id']) && !empty($click['coupon_title']) ? SITE_URL.'/admin/coupons.php?action=edit&id='.(int)$click['coupon_id'] : (!empty($click['store_id']) && !empty($click['store_name']) ? SITE_URL.'/admin/stores.php?action=edit&id='.(int)$click['store_id'] : '');
+                        $activityTime = !empty($click['clicked_at']) ? strtotime($click['clicked_at']) : false;
+                    ?>
+                    <li><span class="dashboard-activity-icon"><i class="fas fa-arrow-pointer" aria-hidden="true"></i></span><div class="dashboard-activity-copy"><strong><?php if ($activityUrl): ?><a href="<?php echo sanitize($activityUrl); ?>"><?php echo sanitize($activityName); ?></a><?php else: ?><?php echo sanitize($activityName); ?><?php endif; ?></strong><span><?php echo $activityType; ?></span></div><?php if ($activityTime !== false): ?><time datetime="<?php echo date('Y-m-d\TH:i:s', $activityTime); ?>"><?php echo date('d M, H:i', $activityTime); ?></time><?php endif; ?></li>
+                    <?php endforeach; ?>
+                </ol>
+                <footer class="dashboard-panel-foot"><span>Latest <?php echo count($recentClicks); ?> recorded clicks</span><span>Recorded timestamps</span></footer>
+                <?php endif; ?>
+            </section>
         </div>
+
+        <aside class="dashboard-side-stack" aria-label="Catalog maintenance">
+            <section class="dashboard-panel" aria-labelledby="dashboardExpiryTitle">
+                <header class="dashboard-panel-head"><div><h2 id="dashboardExpiryTitle">Expiring soon</h2><p>Offers to check before they end.</p></div><span class="dashboard-period">Next 7 days</span></header>
+                <?php if (!$expiringCoupons): ?>
+                <div class="dashboard-empty"><i class="far fa-circle-check" aria-hidden="true"></i><strong>Nothing expiring this week</strong><p>No active coupons are scheduled to expire in the next seven days.</p></div>
+                <?php else: ?>
+                <ul class="dashboard-expiry-list">
+                    <?php foreach ($expiringCoupons as $coupon): $days=(int)daysUntilExpiry($coupon['expiry_date']); ?>
+                    <li><a class="dashboard-expiry-item" href="<?php echo SITE_URL; ?>/admin/coupons.php?action=edit&amp;id=<?php echo (int)$coupon['id']; ?>"><span class="dashboard-offer-copy"><span class="dashboard-offer-title"><?php echo sanitize($coupon['title']); ?></span><span class="dashboard-offer-store"><?php echo sanitize($coupon['store_name'] ?? 'Store not available'); ?></span></span><span class="dashboard-expiry-badge<?php echo $days<=2 ? ' is-urgent' : ''; ?>"><?php echo $days===0 ? 'Today' : ($days===1 ? 'Tomorrow' : 'In '.$days.' days'); ?></span></a></li>
+                    <?php endforeach; ?>
+                </ul>
+                <footer class="dashboard-panel-foot"><span>Next <?php echo count($expiringCoupons); ?> expiring offers</span><a class="dashboard-text-link" href="<?php echo SITE_URL; ?>/admin/coupons.php">Manage<i class="fas fa-arrow-right" aria-hidden="true"></i></a></footer>
+                <?php endif; ?>
+            </section>
+
+            <section class="dashboard-panel" aria-labelledby="dashboardToolsTitle">
+                <header class="dashboard-panel-head"><div><h2 id="dashboardToolsTitle">Catalog tools</h2><p>A shortcut to your next task.</p></div></header>
+                <ul class="dashboard-tools">
+                    <li><a class="dashboard-tool" href="<?php echo SITE_URL; ?>/admin/stores.php?action=add"><i class="fas fa-store" aria-hidden="true"></i><span><strong>Add a store</strong><small>Create a new merchant listing</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                    <li><a class="dashboard-tool" href="<?php echo SITE_URL; ?>/admin/categories.php?action=add"><i class="fas fa-layer-group" aria-hidden="true"></i><span><strong>Add a category</strong><small>Organize your catalog</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                    <li><a class="dashboard-tool" href="<?php echo SITE_URL; ?>/admin/deals.php?action=add"><i class="fas fa-tag" aria-hidden="true"></i><span><strong>Add a deal</strong><small>List a product or store offer</small></span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                </ul>
+            </section>
+
+            <section class="dashboard-panel dashboard-inbox-panel" aria-label="Message inbox">
+                <div class="dashboard-inbox"><i class="far fa-envelope" aria-hidden="true"></i><div><strong><?php echo $stats['messages_unread'] ? number_format($stats['messages_unread']).' unread '.($stats['messages_unread']==1 ? 'message' : 'messages') : 'Your inbox is up to date'; ?></strong><p><?php echo $stats['messages_unread'] ? 'Review your latest customer messages.' : 'No unread customer messages.'; ?></p></div><a href="<?php echo SITE_URL; ?>/admin/messages.php" aria-label="Open message inbox"><i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
+            </section>
+        </aside>
     </div>
 </div>
 

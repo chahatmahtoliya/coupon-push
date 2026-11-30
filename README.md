@@ -62,6 +62,10 @@ npm run dev -- --hostname 127.0.0.1 --port 3100
 
 Open http://127.0.0.1:3100/.
 
+The Amazon Great Indian Festival 2026 page in the local workspace can be previewed at:
+
+http://127.0.0.1:3100/store/amazon-great-indian-festival-2026/
+
 A local preview does not indicate that the page has been committed or deployed. Production includes the files in the published static export.
 
 ### Frontend configuration
@@ -196,4 +200,5 @@ Keep database credentials private. When deploying backend changes, preserve the 
 - [PHP API deployment](api/API-DEPLOY.md)
 - [Frontend styling](frontend-next/src/styles/README.md)
 - [Blog authoring](frontend-next/blog/README.md)
+- [Festival store imports](imports/festival-stores/README.md)
 - [Scraping tools](c-scrapper/README.md)

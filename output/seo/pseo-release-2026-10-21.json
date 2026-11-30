@@ -1,0 +1,61 @@
+{
+  "initialCommit": "1cca9f66a49ec7d54ff04ea3185afa9160b1250d",
+  "automatedCommit": "8f6360b9c3693e97fe83998a69553acd1a45841c",
+  "status": "deployed",
+  "automaticRun": {
+    "id": 39579748286,
+    "conclusion": "success",
+    "url": "https://github.com/chahatmahtoliya/coupon-push/actions/runs/39579748286"
+  },
+  "sourceMatchedOffers": 9,
+  "indexableExportPages": 81,
+  "verifiedAt": "2026-10-21T09:52:30.493Z",
+  "liveChecks": [
+    {
+      "path": "/savings/",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "indexable": true
+    },
+    {
+      "path": "/offers/skincare/",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "indexable": true
+    },
+    {
+      "path": "/offers/free-gifts/",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "indexable": true
+    },
+    {
+      "path": "/store/dot-key/",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "indexable": true
+    },
+    {
+      "path": "/store/the-derma-co/",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "indexable": true
+    },
+    {
+      "path": "/store/plum/",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "indexable": true
+    }
+  ],
+  "limitations": [
+    "Google indexing and actual traffic require authenticated Search Console reporting.",
+    "Browser screenshot QA was unavailable."
+  ]
+}

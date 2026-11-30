@@ -1,0 +1,96 @@
+{
+  "commit": "2ade120998c5956921468b984882030b7685b780",
+  "cloudflare_build": "success",
+  "priority_pages": [
+    {
+      "url": "https://couponpush.com/store/amazon/",
+      "status": 200,
+      "title": "Amazon Offers & Deals in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 4
+    },
+    {
+      "url": "https://couponpush.com/store/flipkart/",
+      "status": 200,
+      "title": "Flipkart Offers & Deals in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 4
+    },
+    {
+      "url": "https://couponpush.com/store/blinkit/",
+      "status": 200,
+      "title": "Blinkit Coupon Codes & Offers in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 3
+    },
+    {
+      "url": "https://couponpush.com/store/the-derma-co/",
+      "status": 200,
+      "title": "The Derma Co Coupon Codes & Offers in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 3
+    },
+    {
+      "url": "https://couponpush.com/store/deconstruct/",
+      "status": 200,
+      "title": "Deconstruct Offers & Deals in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 4
+    },
+    {
+      "url": "https://couponpush.com/store/snitch/",
+      "status": 200,
+      "title": "Snitch Coupon Codes & Offers in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 4
+    },
+    {
+      "url": "https://couponpush.com/store/foxtale/",
+      "status": 200,
+      "title": "Foxtale Coupon Codes & Offers in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 5
+    },
+    {
+      "url": "https://couponpush.com/store/pilgrim/",
+      "status": 200,
+      "title": "Pilgrim Coupon Codes & Offers in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 2
+    },
+    {
+      "url": "https://couponpush.com/store/newme/",
+      "status": 200,
+      "title": "NEWME Coupon Codes & Offers in India | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 2
+    },
+    {
+      "url": "https://couponpush.com/store/plum/",
+      "status": 200,
+      "title": "Plum Coupon Codes & Offers | CouponPush",
+      "indexable": true,
+      "self_canonical": true,
+      "h1_count": 1,
+      "faq_count": 4
+    }
+  ]
+}

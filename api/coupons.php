@@ -54,7 +54,7 @@ try {
     }
 
     if ($latest) {
-        $sql .= " ORDER BY cp.created_at DESC";
+        $sql .= " ORDER BY cp.created_at DESC, cp.id DESC";
     } else {
         $sql .= " ORDER BY cp.is_featured DESC, cp.click_count DESC";
     }

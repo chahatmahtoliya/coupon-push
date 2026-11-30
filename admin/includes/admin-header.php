@@ -9,6 +9,7 @@ ob_start();
 
 require_once dirname(dirname(__DIR__)) . '/includes/functions.php';
 requireLogin();
+require_once __DIR__ . '/page-health.php';
 
 $currentUser = getCurrentUser();
 $currentPage = basename($_SERVER['PHP_SELF'], '.php');
@@ -19,7 +20,7 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $pageTitle ?? 'Admin Panel'; ?> - <?php echo SITE_NAME; ?></title>
+    <title><?php echo htmlspecialchars($pageTitle ?? 'Admin Panel', ENT_QUOTES, 'UTF-8'); ?> - <?php echo SITE_NAME; ?></title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,226 +32,28 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Admin CSS (Embedded) -->
-    <style>
-        :root {
-            --primary: #6366f1;
-            --primary-dark: #4f46e5;
-            --sidebar-width: 260px;
-            --header-height: 64px;
-            --gray-100: #f1f5f9;
-            --gray-200: #e2e8f0;
-            --gray-300: #cbd5e1;
-            --gray-400: #94a3b8;
-            --gray-500: #64748b;
-            --gray-600: #475569;
-            --gray-700: #334155;
-            --gray-800: #1e293b;
-            --gray-900: #0f172a;
-            --white: #ffffff;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--gray-100);
-            margin: 0;
-        }
-
-        .admin-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        .admin-sidebar {
-            width: var(--sidebar-width);
-            background: linear-gradient(180deg, var(--gray-900) 0%, var(--gray-800) 100%);
-            color: var(--white);
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 100vh;
-            overflow-y: auto;
-            z-index: 1000;
-            display: flex;
-            flex-direction: column;
-            transition: all 0.3s;
-        }
-
-        .sidebar-header {
-            padding: 1.25rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .sidebar-brand {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            color: var(--white);
-            text-decoration: none;
-            font-size: 1.25rem;
-            font-weight: 700;
-        }
-
-        .sidebar-brand i {
-            width: 40px;
-            height: 40px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--primary);
-            border-radius: 10px;
-            font-size: 1.125rem;
-        }
-
-        .sidebar-nav {
-            flex: 1;
-            padding: 1rem 0;
-        }
-
-        .sidebar-nav .nav {
-            gap: 0.25rem;
-            padding: 0 0.75rem;
-        }
-
-        .sidebar-nav .nav-item {
-            list-style: none;
-        }
-
-        .sidebar-nav .nav-link {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            padding: 0.75rem 1rem;
-            color: var(--gray-400);
-            text-decoration: none;
-            border-radius: 8px;
-            transition: all 0.2s;
-            font-size: 0.9375rem;
-        }
-
-        .sidebar-nav .nav-link:hover {
-            color: var(--white);
-            background: rgba(255, 255, 255, 0.08);
-        }
-
-        .sidebar-nav .nav-link.active {
-            color: var(--white);
-            background: var(--primary);
-        }
-
-        .sidebar-nav .nav-link i {
-            width: 20px;
-            text-align: center;
-            font-size: 1rem;
-        }
-
-        .nav-section {
-            font-size: 0.6875rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--gray-500);
-            padding: 1.25rem 1rem 0.5rem;
-            font-weight: 600;
-            list-style: none;
-        }
-
-        .sidebar-footer {
-            padding: 1rem 1.25rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .admin-main {
-            flex: 1;
-            margin-left: var(--sidebar-width);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .admin-header {
-            height: var(--header-height);
-            background: var(--white);
-            border-bottom: 1px solid var(--gray-200);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 1.5rem;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        .header-search input {
-            width: 300px;
-            background: var(--gray-100);
-            border: 1px solid var(--gray-200);
-            border-radius: 8px;
-            padding: 0.5rem 1rem;
-        }
-
-        .admin-content {
-            flex: 1;
-            padding: 1.5rem;
-        }
-
-        .page-header {
-            margin-bottom: 1.5rem;
-        }
-
-        .page-title {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--gray-900);
-            margin: 0 0 0.25rem;
-        }
-
-        .page-subtitle {
-            color: var(--gray-500);
-            margin: 0;
-        }
-
-        .avatar {
-            width: 36px;
-            height: 36px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--gray-200);
-            border-radius: 50%;
-            color: var(--gray-600);
-        }
-
-        @media (max-width: 991.98px) {
-            .admin-sidebar {
-                transform: translateX(-100%);
-            }
-
-            .admin-sidebar.show {
-                transform: translateX(0);
-            }
-
-            .admin-main {
-                margin-left: 0;
-            }
-        }
-    </style>
+    <!-- One shared stylesheet for every admin section. -->
+    <link rel="stylesheet" href="<?php echo ASSETS_URL; ?>css/admin.css?v=<?php echo adminAssetVersion(dirname(__DIR__, 2) . '/assets/css/admin.css'); ?>">
+    <?php if ($currentPage === 'index'): ?>
+    <link rel="stylesheet" href="<?php echo ASSETS_URL; ?>css/admin-dashboard.css?v=<?php echo adminAssetVersion(dirname(__DIR__, 2) . '/assets/css/admin-dashboard.css'); ?>">
+    <?php endif; ?>
 </head>
 
 <body>
+    <a class="admin-skip-link" href="#adminContent">Skip to content</a>
     <div class="admin-wrapper">
         <!-- Sidebar -->
-        <aside class="admin-sidebar">
+        <aside class="admin-sidebar" id="adminSidebar" aria-label="Admin navigation">
             <div class="sidebar-header">
-                <a href="<?php echo SITE_URL; ?>/admin/" class="sidebar-brand">
+                <a href="<?php echo SITE_URL; ?>/admin/" class="sidebar-brand" aria-label="<?php echo htmlspecialchars(SITE_NAME, ENT_QUOTES, 'UTF-8'); ?> dashboard">
                     <i class="fas fa-percentage"></i>
                     <span><?php echo SITE_NAME; ?></span>
                 </a>
+                <button type="button" class="sidebar-close d-lg-none" id="sidebarClose" aria-label="Close navigation"><i class="fas fa-xmark" aria-hidden="true"></i></button>
             </div>
 
-            <nav class="sidebar-nav">
+            <div class="sidebar-search-slot d-lg-none" id="sidebarSearchSlot"></div>
+            <nav class="sidebar-nav" aria-label="Admin sections">
                 <ul class="nav flex-column">
                     <li class="nav-item">
                         <a class="nav-link <?php echo $currentPage === 'index' ? 'active' : ''; ?>" href="<?php echo SITE_URL; ?>/admin/">
@@ -284,6 +87,12 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                         </a>
                     </li>
 
+                    <li class="nav-item">
+                        <a class="nav-link <?php echo $currentPage === 'bulk-import-stores' ? 'active' : ''; ?>" href="<?php echo SITE_URL; ?>/admin/bulk-import-stores.php">
+                            <i class="fas fa-file-import"></i>
+                            <span>Import Stores</span>
+                        </a>
+                    </li>
 
                     <li class="nav-item">
                         <a class="nav-link <?php echo $currentPage === 'stores' ? 'active' : ''; ?>" href="<?php echo SITE_URL; ?>/admin/stores.php">
@@ -352,6 +161,7 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                         </a>
                     </li>
                 </ul>
+                <p class="nav-empty" id="adminNavigationEmpty" role="status" hidden>No matching sections.</p>
             </nav>
 
             <div class="sidebar-footer">
@@ -360,24 +170,27 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                 </a>
             </div>
         </aside>
+        <button type="button" class="sidebar-backdrop" id="sidebarBackdrop" aria-label="Close navigation" tabindex="-1" hidden></button>
 
         <!-- Main Content -->
         <div class="admin-main">
             <!-- Top Bar -->
             <header class="admin-header">
-                <button class="sidebar-toggle d-lg-none" id="sidebarToggle">
-                    <i class="fas fa-bars"></i>
+                <button type="button" class="sidebar-toggle" id="sidebarToggle" aria-controls="adminSidebar" aria-expanded="true" aria-label="Collapse navigation">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
                 </button>
+                <span class="admin-location d-lg-none"><?php echo htmlspecialchars($pageTitle ?? 'Dashboard', ENT_QUOTES, 'UTF-8'); ?></span>
 
-                <div class="header-search d-none d-md-block">
-                    <form action="<?php echo SITE_URL; ?>/admin/search.php" method="GET">
-                        <input type="text" name="q" placeholder="Search..." class="form-control">
-                    </form>
+                <div class="header-search" role="search">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <label class="visually-hidden" for="adminNavigationSearch">Find an admin section</label>
+                    <input type="search" id="adminNavigationSearch" placeholder="Find a section..." class="form-control" autocomplete="off" aria-controls="adminSidebar" aria-describedby="adminNavigationEmpty">
+                    <kbd aria-hidden="true">/</kbd>
                 </div>
 
                 <div class="header-actions">
                     <div class="dropdown">
-                        <button class="btn btn-link dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <button class="btn btn-link dropdown-toggle account-button" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account menu">
                             <span class="avatar">
                                 <i class="fas fa-user"></i>
                             </span>
@@ -385,8 +198,8 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                         </button>
                         <ul class="dropdown-menu dropdown-menu-end">
                             <li>
-                                <a class="dropdown-item" href="<?php echo SITE_URL; ?>/admin/profile.php">
-                                    <i class="fas fa-user me-2"></i> Profile
+                                <a class="dropdown-item" href="<?php echo SITE_URL; ?>/admin/settings.php">
+                                    <i class="fas fa-cog me-2" aria-hidden="true"></i> Settings
                                 </a>
                             </li>
                             <li>
@@ -403,5 +216,26 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
             </header>
 
             <!-- Page Content -->
-            <main class="admin-content">
+            <main class="admin-content" id="adminContent" tabindex="-1">
                 <?php echo displayFlash(); ?>
+                <?php
+                $missingAdminFiles = adminPageMissingFiles($currentPage, dirname(__DIR__, 2));
+                if ($missingAdminFiles) {
+                    http_response_code(503);
+                    error_log('Admin dependency missing for ' . $currentPage . ': ' . implode(', ', $missingAdminFiles));
+                    adminRenderPageError($missingAdminFiles);
+                    require __DIR__ . '/admin-footer.php';
+                    exit;
+                }
+                // Keep the shell usable if a section fails after authentication.
+                $adminContentBufferLevel = ob_get_level();
+                ob_start();
+                set_exception_handler(function (Throwable $error) use ($adminContentBufferLevel) {
+                    while (ob_get_level() > $adminContentBufferLevel) ob_end_clean();
+                    http_response_code(500);
+                    error_log('Admin section failed: ' . (string) $error);
+                    adminRenderPageError();
+                    require __DIR__ . '/admin-footer.php';
+                });
+                $adminPageErrorHandlerRegistered = true;
+                ?>

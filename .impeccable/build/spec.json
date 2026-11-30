@@ -1,0 +1,4395 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-10-16T05:27:49.755Z",
+  "comp": "D:/Cpush/new store ui.png",
+  "warnings": [
+    "region offer-image-3: the artwork runs off the box on the left (its ink reaches the edge over 35% of that side). Widen the region so the box holds the whole shape with a margin; a plate placed with object-fit: cover on this box would be cut there.",
+    "region category-image-3: the artwork runs off the box on the top (its ink reaches the edge over 35% of that side). Widen the region so the box holds the whole shape with a margin; a plate placed with object-fit: cover on this box would be cut there.",
+    "region category-image-6: the artwork runs off the box on the top (its ink reaches the edge over 35% of that side). Widen the region so the box holds the whole shape with a margin; a plate placed with object-fit: cover on this box would be cut there."
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 811,
+    "height": 1940
+  },
+  "aspect": 0.418,
+  "orientation": "portrait",
+  "palette": [
+    {
+      "hex": "#f8f8f8",
+      "coverage": 0.9465
+    },
+    {
+      "hex": "#b2b4b9",
+      "coverage": 0.0223
+    },
+    {
+      "hex": "#f88708",
+      "coverage": 0.0129
+    },
+    {
+      "hex": "#0c0c0e",
+      "coverage": 0.0112
+    },
+    {
+      "hex": "#39393c",
+      "coverage": 0.0072
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0131,
+      "strength": 0.3979
+    },
+    {
+      "y": 0.0686,
+      "strength": 0.2792
+    },
+    {
+      "y": 0.1046,
+      "strength": 0.3129
+    },
+    {
+      "y": 0.134,
+      "strength": 0.2671
+    },
+    {
+      "y": 0.1601,
+      "strength": 0.3621
+    },
+    {
+      "y": 0.2059,
+      "strength": 0.3247
+    },
+    {
+      "y": 0.2516,
+      "strength": 0.3181
+    },
+    {
+      "y": 0.3072,
+      "strength": 0.2253
+    },
+    {
+      "y": 0.3301,
+      "strength": 0.2358
+    },
+    {
+      "y": 0.3922,
+      "strength": 0.3817
+    },
+    {
+      "y": 0.4379,
+      "strength": 0.2385
+    },
+    {
+      "y": 0.4804,
+      "strength": 0.3993
+    },
+    {
+      "y": 0.5033,
+      "strength": 0.5101
+    },
+    {
+      "y": 0.5621,
+      "strength": 0.6713
+    },
+    {
+      "y": 0.5948,
+      "strength": 1
+    },
+    {
+      "y": 0.6373,
+      "strength": 0.2539
+    },
+    {
+      "y": 0.6601,
+      "strength": 0.216
+    },
+    {
+      "y": 0.6928,
+      "strength": 0.4811
+    },
+    {
+      "y": 0.7451,
+      "strength": 0.5153
+    },
+    {
+      "y": 0.8072,
+      "strength": 0.4388
+    },
+    {
+      "y": 0.8627,
+      "strength": 0.4472
+    },
+    {
+      "y": 0.8954,
+      "strength": 0.407
+    },
+    {
+      "y": 0.9346,
+      "strength": 0.408
+    }
+  ],
+  "regions": [
+    {
+      "id": "site-header",
+      "kind": "chrome",
+      "note": "Reference header; incumbent CouponPush navigation is retained in this route trial.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0,
+        "w": 0.9051,
+        "h": 0.0222
+      },
+      "px": {
+        "x": 40,
+        "y": 0,
+        "w": 734,
+        "h": 43
+      },
+      "aspect": 17.0698,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9342
+        },
+        {
+          "hex": "#919397",
+          "coverage": 0.0254
+        },
+        {
+          "hex": "#c6c8cb",
+          "coverage": 0.0246
+        },
+        {
+          "hex": "#0f0f10",
+          "coverage": 0.0087
+        },
+        {
+          "hex": "#595b5f",
+          "coverage": 0.0071
+        }
+      ],
+      "detail": {
+        "energy": 19.1942
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "merchant-mark",
+      "kind": "image",
+      "note": "Amazon a and orange smile; sourced vector used in implementation.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.0495,
+        "w": 0.1233,
+        "h": 0.0521
+      },
+      "px": {
+        "x": 40,
+        "y": 96,
+        "w": 100,
+        "h": 101
+      },
+      "aspect": 0.9901,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.822
+        },
+        {
+          "hex": "#0a0a0a",
+          "coverage": 0.1269
+        },
+        {
+          "hex": "#f88f0e",
+          "coverage": 0.0326
+        },
+        {
+          "hex": "#f8b047",
+          "coverage": 0.0106
+        },
+        {
+          "hex": "#c8c8c8",
+          "coverage": 0.0079
+        }
+      ],
+      "detail": {
+        "energy": 9.0161
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\merchant-mark.png",
+      "text": null
+    },
+    {
+      "id": "merchant-title",
+      "kind": "text",
+      "note": "Amazon merchant title; implementation uses full festival campaign identity.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.1948,
+        "y": 0.0505,
+        "w": 0.3132,
+        "h": 0.0149
+      },
+      "px": {
+        "x": 158,
+        "y": 98,
+        "w": 254,
+        "h": 29
+      },
+      "aspect": 8.7586,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8913
+        },
+        {
+          "hex": "#0e0f11",
+          "coverage": 0.0652
+        },
+        {
+          "hex": "#818488",
+          "coverage": 0.0157
+        },
+        {
+          "hex": "#0c74f8",
+          "coverage": 0.0145
+        },
+        {
+          "hex": "#c5c8c9",
+          "coverage": 0.0133
+        }
+      ],
+      "detail": {
+        "energy": 36.4414
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 7,
+          "capHeightPx": 16.6,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7519,
+          "advTall": 0.9174,
+          "advX": 0.7219,
+          "gap": 0.0902,
+          "xRatio": 0.7412,
+          "stemW": 0.2343,
+          "contrast": 1.2701,
+          "serif": 0.4303,
+          "densTall": 0.5506,
+          "densX": 0.6605,
+          "weight": 0.5506
+        },
+        "widthClass": "wide",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "merchant-description",
+      "kind": "text",
+      "note": "Merchant subtitle and supporting description; actual campaign text retained.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.1961,
+        "y": 0.068,
+        "w": 0.4365,
+        "h": 0.0335
+      },
+      "px": {
+        "x": 159,
+        "y": 132,
+        "w": 354,
+        "h": 65
+      },
+      "aspect": 5.4462,
+      "palette": [
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.8441
+        },
+        {
+          "hex": "#b4b7bd",
+          "coverage": 0.1022
+        },
+        {
+          "hex": "#838691",
+          "coverage": 0.0521
+        },
+        {
+          "hex": "#585868",
+          "coverage": 0.0015
+        }
+      ],
+      "detail": {
+        "energy": 35.3043
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "merchant-facts",
+      "kind": "text",
+      "note": "Illustrative reviews and counts replaced with actual inventory counts and start date.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.1961,
+        "y": 0.1067,
+        "w": 0.4686,
+        "h": 0.0144
+      },
+      "px": {
+        "x": 159,
+        "y": 207,
+        "w": 380,
+        "h": 28
+      },
+      "aspect": 13.5714,
+      "palette": [
+        {
+          "hex": "#f8f7f8",
+          "coverage": 0.8846
+        },
+        {
+          "hex": "#737479",
+          "coverage": 0.0446
+        },
+        {
+          "hex": "#afafb4",
+          "coverage": 0.043
+        },
+        {
+          "hex": "#484854",
+          "coverage": 0.0143
+        },
+        {
+          "hex": "#2a2f33",
+          "coverage": 0.0135
+        }
+      ],
+      "detail": {
+        "energy": 32.4242
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "merchant-visit",
+      "kind": "control",
+      "note": "Black Visit Amazon button.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.8212,
+        "y": 0.0902,
+        "w": 0.1344,
+        "h": 0.016
+      },
+      "px": {
+        "x": 666,
+        "y": 175,
+        "w": 109,
+        "h": 31
+      },
+      "aspect": 3.5161,
+      "palette": [
+        {
+          "hex": "#09090c",
+          "coverage": 0.6807
+        },
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.1881
+        },
+        {
+          "hex": "#78787a",
+          "coverage": 0.0866
+        },
+        {
+          "hex": "#aeadb2",
+          "coverage": 0.0248
+        },
+        {
+          "hex": "#50565a",
+          "coverage": 0.0198
+        }
+      ],
+      "detail": {
+        "energy": 26.7969
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-tabs",
+      "kind": "control",
+      "note": "Orange-underlined offer navigation; unavailable student offers omitted.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.1268,
+        "w": 0.9063,
+        "h": 0.018
+      },
+      "px": {
+        "x": 40,
+        "y": 246,
+        "w": 735,
+        "h": 35
+      },
+      "aspect": 21,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9617
+        },
+        {
+          "hex": "#b3b3b6",
+          "coverage": 0.0212
+        },
+        {
+          "hex": "#8a8a96",
+          "coverage": 0.0082
+        },
+        {
+          "hex": "#f8ad4f",
+          "coverage": 0.0072
+        },
+        {
+          "hex": "#2e2e2e",
+          "coverage": 0.0017
+        }
+      ],
+      "detail": {
+        "energy": 12.5039
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "coupons-heading",
+      "kind": "text",
+      "note": "Top coupon heading with short supporting copy; factual festival heading in build.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.1464,
+        "w": 0.5364,
+        "h": 0.0335
+      },
+      "px": {
+        "x": 40,
+        "y": 284,
+        "w": 435,
+        "h": 65
+      },
+      "aspect": 6.6923,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9112
+        },
+        {
+          "hex": "#9a9da5",
+          "coverage": 0.0315
+        },
+        {
+          "hex": "#c2c3ca",
+          "coverage": 0.0236
+        },
+        {
+          "hex": "#121214",
+          "coverage": 0.0185
+        },
+        {
+          "hex": "#797b80",
+          "coverage": 0.0153
+        }
+      ],
+      "detail": {
+        "energy": 33.8501
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-sort",
+      "kind": "control",
+      "note": "Sort select.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.799,
+        "y": 0.1593,
+        "w": 0.1566,
+        "h": 0.0165
+      },
+      "px": {
+        "x": 648,
+        "y": 309,
+        "w": 127,
+        "h": 32
+      },
+      "aspect": 3.9688,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9408
+        },
+        {
+          "hex": "#b6b6b7",
+          "coverage": 0.0275
+        },
+        {
+          "hex": "#8d8d9a",
+          "coverage": 0.0211
+        },
+        {
+          "hex": "#656568",
+          "coverage": 0.0106
+        }
+      ],
+      "detail": {
+        "energy": 9.7662
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-row-1",
+      "kind": "chrome",
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.1825,
+        "w": 0.9051,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 40,
+        "y": 354,
+        "w": 734,
+        "h": 82
+      },
+      "aspect": 8.9512,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.9409
+        },
+        {
+          "hex": "#f88908",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#c6c8ce",
+          "coverage": 0.0178
+        },
+        {
+          "hex": "#f8e6c1",
+          "coverage": 0.0135
+        },
+        {
+          "hex": "#96989c",
+          "coverage": 0.0092
+        }
+      ],
+      "detail": {
+        "energy": 19.3896
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-headline-1",
+      "kind": "text",
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0666,
+        "y": 0.1974,
+        "w": 0.2651,
+        "h": 0.018
+      },
+      "px": {
+        "x": 54,
+        "y": 383,
+        "w": 215,
+        "h": 35
+      },
+      "aspect": 6.1429,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8942
+        },
+        {
+          "hex": "#75767f",
+          "coverage": 0.0288
+        },
+        {
+          "hex": "#0f0f11",
+          "coverage": 0.0264
+        },
+        {
+          "hex": "#c6c9cb",
+          "coverage": 0.0252
+        },
+        {
+          "hex": "#959a9d",
+          "coverage": 0.0252
+        }
+      ],
+      "detail": {
+        "energy": 38.3899
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-image-1",
+      "kind": "image",
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.3391,
+        "y": 0.1892,
+        "w": 0.0592,
+        "h": 0.0278
+      },
+      "px": {
+        "x": 275,
+        "y": 367,
+        "w": 48,
+        "h": 54
+      },
+      "aspect": 0.8889,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.8736
+        },
+        {
+          "hex": "#283768",
+          "coverage": 0.046
+        },
+        {
+          "hex": "#f3121b",
+          "coverage": 0.0383
+        },
+        {
+          "hex": "#7893bd",
+          "coverage": 0.023
+        },
+        {
+          "hex": "#28629e",
+          "coverage": 0.0192
+        }
+      ],
+      "detail": {
+        "energy": 7.3915
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\offer-image-1.png",
+      "text": null
+    },
+    {
+      "id": "offer-conditions-1",
+      "kind": "text",
+      "note": "Merchant and eligibility copy; factual conditions preserved.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4069,
+        "y": 0.1907,
+        "w": 0.201,
+        "h": 0.0247
+      },
+      "px": {
+        "x": 330,
+        "y": 370,
+        "w": 163,
+        "h": 48
+      },
+      "aspect": 3.3958,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8975
+        },
+        {
+          "hex": "#c1c5cd",
+          "coverage": 0.0524
+        },
+        {
+          "hex": "#9ca0a8",
+          "coverage": 0.0399
+        },
+        {
+          "hex": "#82828e",
+          "coverage": 0.0057
+        },
+        {
+          "hex": "#545454",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 19.4423
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-action-1",
+      "kind": "control",
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6178,
+        "y": 0.1907,
+        "w": 0.2269,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 501,
+        "y": 370,
+        "w": 184,
+        "h": 49
+      },
+      "aspect": 3.7551,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.7669
+        },
+        {
+          "hex": "#f88708",
+          "coverage": 0.1469
+        },
+        {
+          "hex": "#f8e8c8",
+          "coverage": 0.0548
+        },
+        {
+          "hex": "#74797d",
+          "coverage": 0.0167
+        },
+        {
+          "hex": "#c9cacb",
+          "coverage": 0.0147
+        }
+      ],
+      "detail": {
+        "energy": 16.2478
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-row-2",
+      "kind": "chrome",
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.2289,
+        "w": 0.9051,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 40,
+        "y": 444,
+        "w": 734,
+        "h": 82
+      },
+      "aspect": 8.9512,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.9313
+        },
+        {
+          "hex": "#f88909",
+          "coverage": 0.0195
+        },
+        {
+          "hex": "#9e9fa4",
+          "coverage": 0.0195
+        },
+        {
+          "hex": "#f8e4be",
+          "coverage": 0.0151
+        },
+        {
+          "hex": "#131315",
+          "coverage": 0.0146
+        }
+      ],
+      "detail": {
+        "energy": 21.0641
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-headline-2",
+      "kind": "text",
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0666,
+        "y": 0.2438,
+        "w": 0.2651,
+        "h": 0.018
+      },
+      "px": {
+        "x": 54,
+        "y": 473,
+        "w": 215,
+        "h": 35
+      },
+      "aspect": 6.1429,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8715
+        },
+        {
+          "hex": "#0e0f11",
+          "coverage": 0.0463
+        },
+        {
+          "hex": "#afb2b6",
+          "coverage": 0.037
+        },
+        {
+          "hex": "#73767e",
+          "coverage": 0.0255
+        },
+        {
+          "hex": "#48494d",
+          "coverage": 0.0197
+        }
+      ],
+      "detail": {
+        "energy": 36.5839
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-image-2",
+      "kind": "image",
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.3391,
+        "y": 0.2356,
+        "w": 0.0592,
+        "h": 0.0278
+      },
+      "px": {
+        "x": 275,
+        "y": 457,
+        "w": 48,
+        "h": 54
+      },
+      "aspect": 0.8889,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.5789
+        },
+        {
+          "hex": "#101010",
+          "coverage": 0.2143
+        },
+        {
+          "hex": "#323333",
+          "coverage": 0.0827
+        },
+        {
+          "hex": "#9e9e9f",
+          "coverage": 0.0752
+        },
+        {
+          "hex": "#c8c9ce",
+          "coverage": 0.0489
+        }
+      ],
+      "detail": {
+        "energy": 11.1872
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\offer-image-2.png",
+      "text": null
+    },
+    {
+      "id": "offer-conditions-2",
+      "kind": "text",
+      "note": "Merchant and eligibility copy; factual conditions preserved.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4069,
+        "y": 0.2371,
+        "w": 0.201,
+        "h": 0.0247
+      },
+      "px": {
+        "x": 330,
+        "y": 460,
+        "w": 163,
+        "h": 48
+      },
+      "aspect": 3.3958,
+      "palette": [
+        {
+          "hex": "#f6f6f7",
+          "coverage": 0.8773
+        },
+        {
+          "hex": "#c0c3c9",
+          "coverage": 0.0636
+        },
+        {
+          "hex": "#92969d",
+          "coverage": 0.0466
+        },
+        {
+          "hex": "#6f727c",
+          "coverage": 0.0125
+        }
+      ],
+      "detail": {
+        "energy": 18.4943
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-action-2",
+      "kind": "control",
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6178,
+        "y": 0.2371,
+        "w": 0.2269,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 501,
+        "y": 460,
+        "w": 184,
+        "h": 49
+      },
+      "aspect": 3.7551,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.7751
+        },
+        {
+          "hex": "#f88709",
+          "coverage": 0.147
+        },
+        {
+          "hex": "#f8e4c8",
+          "coverage": 0.0487
+        },
+        {
+          "hex": "#53545b",
+          "coverage": 0.0166
+        },
+        {
+          "hex": "#b3b4b9",
+          "coverage": 0.0127
+        }
+      ],
+      "detail": {
+        "energy": 16.9233
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-row-3",
+      "kind": "chrome",
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.2753,
+        "w": 0.9051,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 40,
+        "y": 534,
+        "w": 734,
+        "h": 82
+      },
+      "aspect": 8.9512,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.9361
+        },
+        {
+          "hex": "#f88809",
+          "coverage": 0.0218
+        },
+        {
+          "hex": "#b5b6bc",
+          "coverage": 0.0176
+        },
+        {
+          "hex": "#131520",
+          "coverage": 0.0163
+        },
+        {
+          "hex": "#77787c",
+          "coverage": 0.0082
+        }
+      ],
+      "detail": {
+        "energy": 20.1055
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-headline-3",
+      "kind": "text",
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0666,
+        "y": 0.2902,
+        "w": 0.2651,
+        "h": 0.018
+      },
+      "px": {
+        "x": 54,
+        "y": 563,
+        "w": 215,
+        "h": 35
+      },
+      "aspect": 6.1429,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8711
+        },
+        {
+          "hex": "#7a7d80",
+          "coverage": 0.0465
+        },
+        {
+          "hex": "#bbbbbf",
+          "coverage": 0.0337
+        },
+        {
+          "hex": "#100f13",
+          "coverage": 0.0244
+        },
+        {
+          "hex": "#47494f",
+          "coverage": 0.0244
+        }
+      ],
+      "detail": {
+        "energy": 35.8817
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-image-3",
+      "kind": "image",
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.3391,
+        "y": 0.282,
+        "w": 0.0592,
+        "h": 0.0278
+      },
+      "px": {
+        "x": 275,
+        "y": 547,
+        "w": 48,
+        "h": 54
+      },
+      "aspect": 0.8889,
+      "palette": [
+        {
+          "hex": "#f4f4f3",
+          "coverage": 0.4654
+        },
+        {
+          "hex": "#151828",
+          "coverage": 0.2615
+        },
+        {
+          "hex": "#151d1d",
+          "coverage": 0.1808
+        },
+        {
+          "hex": "#cb9b72",
+          "coverage": 0.0615
+        },
+        {
+          "hex": "#3c3028",
+          "coverage": 0.0308
+        }
+      ],
+      "detail": {
+        "energy": 9.8454
+      },
+      "medium": "raster",
+      "clipped": [
+        "left"
+      ],
+      "plate": "assets\\plates\\offer-image-3.png",
+      "text": null
+    },
+    {
+      "id": "offer-conditions-3",
+      "kind": "text",
+      "note": "Merchant and eligibility copy; factual conditions preserved.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4069,
+        "y": 0.2835,
+        "w": 0.201,
+        "h": 0.0247
+      },
+      "px": {
+        "x": 330,
+        "y": 550,
+        "w": 163,
+        "h": 48
+      },
+      "aspect": 3.3958,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9239
+        },
+        {
+          "hex": "#b1b3be",
+          "coverage": 0.0636
+        },
+        {
+          "hex": "#8c8d98",
+          "coverage": 0.0102
+        },
+        {
+          "hex": "#687078",
+          "coverage": 0.0023
+        }
+      ],
+      "detail": {
+        "energy": 12.2906
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-action-3",
+      "kind": "control",
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6178,
+        "y": 0.2835,
+        "w": 0.2269,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 501,
+        "y": 550,
+        "w": 184,
+        "h": 49
+      },
+      "aspect": 3.7551,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.7524
+        },
+        {
+          "hex": "#f8890c",
+          "coverage": 0.1438
+        },
+        {
+          "hex": "#f8e2ba",
+          "coverage": 0.0734
+        },
+        {
+          "hex": "#c5c6c9",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#9999a3",
+          "coverage": 0.0117
+        }
+      ],
+      "detail": {
+        "energy": 16.8816
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-row-4",
+      "kind": "chrome",
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.3216,
+        "w": 0.9051,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 40,
+        "y": 624,
+        "w": 734,
+        "h": 82
+      },
+      "aspect": 8.9512,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9331
+        },
+        {
+          "hex": "#f88709",
+          "coverage": 0.022
+        },
+        {
+          "hex": "#bec0c4",
+          "coverage": 0.0199
+        },
+        {
+          "hex": "#111112",
+          "coverage": 0.0146
+        },
+        {
+          "hex": "#707174",
+          "coverage": 0.0103
+        }
+      ],
+      "detail": {
+        "energy": 19.8725
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-headline-4",
+      "kind": "text",
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0666,
+        "y": 0.3366,
+        "w": 0.2651,
+        "h": 0.018
+      },
+      "px": {
+        "x": 54,
+        "y": 653,
+        "w": 215,
+        "h": 35
+      },
+      "aspect": 6.1429,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8678
+        },
+        {
+          "hex": "#5f6167",
+          "coverage": 0.0538
+        },
+        {
+          "hex": "#97989d",
+          "coverage": 0.0409
+        },
+        {
+          "hex": "#0c0c0c",
+          "coverage": 0.0257
+        },
+        {
+          "hex": "#2d3035",
+          "coverage": 0.0117
+        }
+      ],
+      "detail": {
+        "energy": 38.2545
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-image-4",
+      "kind": "image",
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.3391,
+        "y": 0.3284,
+        "w": 0.0592,
+        "h": 0.0278
+      },
+      "px": {
+        "x": 275,
+        "y": 637,
+        "w": 48,
+        "h": 54
+      },
+      "aspect": 0.8889,
+      "palette": [
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.4903
+        },
+        {
+          "hex": "#121113",
+          "coverage": 0.2062
+        },
+        {
+          "hex": "#4d4c4f",
+          "coverage": 0.1401
+        },
+        {
+          "hex": "#cac9c8",
+          "coverage": 0.1362
+        },
+        {
+          "hex": "#868686",
+          "coverage": 0.0272
+        }
+      ],
+      "detail": {
+        "energy": 10.1839
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\offer-image-4.png",
+      "text": null
+    },
+    {
+      "id": "offer-conditions-4",
+      "kind": "text",
+      "note": "Merchant and eligibility copy; factual conditions preserved.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4069,
+        "y": 0.3299,
+        "w": 0.201,
+        "h": 0.0247
+      },
+      "px": {
+        "x": 330,
+        "y": 640,
+        "w": 163,
+        "h": 48
+      },
+      "aspect": 3.3958,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9227
+        },
+        {
+          "hex": "#c7cccf",
+          "coverage": 0.042
+        },
+        {
+          "hex": "#a1a3b0",
+          "coverage": 0.0352
+        }
+      ],
+      "detail": {
+        "energy": 10.0253
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-action-4",
+      "kind": "control",
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6178,
+        "y": 0.3299,
+        "w": 0.2269,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 501,
+        "y": 640,
+        "w": 184,
+        "h": 49
+      },
+      "aspect": 3.7551,
+      "palette": [
+        {
+          "hex": "#f8f7f6",
+          "coverage": 0.7466
+        },
+        {
+          "hex": "#f88709",
+          "coverage": 0.1301
+        },
+        {
+          "hex": "#f8e5bf",
+          "coverage": 0.0646
+        },
+        {
+          "hex": "#f8c075",
+          "coverage": 0.0333
+        },
+        {
+          "hex": "#bebfc2",
+          "coverage": 0.0254
+        }
+      ],
+      "detail": {
+        "energy": 17.5623
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-row-5",
+      "kind": "chrome",
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.368,
+        "w": 0.9051,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 40,
+        "y": 714,
+        "w": 734,
+        "h": 82
+      },
+      "aspect": 8.9512,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9427
+        },
+        {
+          "hex": "#f88708",
+          "coverage": 0.0229
+        },
+        {
+          "hex": "#b9bbc1",
+          "coverage": 0.0161
+        },
+        {
+          "hex": "#818287",
+          "coverage": 0.0119
+        },
+        {
+          "hex": "#46484c",
+          "coverage": 0.0063
+        }
+      ],
+      "detail": {
+        "energy": 21.9296
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-headline-5",
+      "kind": "text",
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0666,
+        "y": 0.383,
+        "w": 0.2651,
+        "h": 0.018
+      },
+      "px": {
+        "x": 54,
+        "y": 743,
+        "w": 215,
+        "h": 35
+      },
+      "aspect": 6.1429,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8505
+        },
+        {
+          "hex": "#c8c9cc",
+          "coverage": 0.0486
+        },
+        {
+          "hex": "#96989c",
+          "coverage": 0.0415
+        },
+        {
+          "hex": "#0d0e10",
+          "coverage": 0.0297
+        },
+        {
+          "hex": "#63676e",
+          "coverage": 0.0297
+        }
+      ],
+      "detail": {
+        "energy": 41.0483
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-image-5",
+      "kind": "image",
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.3391,
+        "y": 0.3747,
+        "w": 0.0592,
+        "h": 0.0278
+      },
+      "px": {
+        "x": 275,
+        "y": 727,
+        "w": 48,
+        "h": 54
+      },
+      "aspect": 0.8889,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.7537
+        },
+        {
+          "hex": "#b4181f",
+          "coverage": 0.1801
+        },
+        {
+          "hex": "#f38f0d",
+          "coverage": 0.0257
+        },
+        {
+          "hex": "#f1c8ca",
+          "coverage": 0.0257
+        },
+        {
+          "hex": "#c44848",
+          "coverage": 0.0147
+        }
+      ],
+      "detail": {
+        "energy": 7.0215
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\offer-image-5.png",
+      "text": null
+    },
+    {
+      "id": "offer-conditions-5",
+      "kind": "text",
+      "note": "Merchant and eligibility copy; factual conditions preserved.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4069,
+        "y": 0.3763,
+        "w": 0.201,
+        "h": 0.0247
+      },
+      "px": {
+        "x": 330,
+        "y": 730,
+        "w": 163,
+        "h": 48
+      },
+      "aspect": 3.3958,
+      "palette": [
+        {
+          "hex": "#f6f6f7",
+          "coverage": 0.8795
+        },
+        {
+          "hex": "#b0b4bc",
+          "coverage": 0.0909
+        },
+        {
+          "hex": "#73727a",
+          "coverage": 0.0148
+        },
+        {
+          "hex": "#424444",
+          "coverage": 0.0091
+        },
+        {
+          "hex": "#120e18",
+          "coverage": 0.0057
+        }
+      ],
+      "detail": {
+        "energy": 18.6239
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-action-5",
+      "kind": "control",
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6178,
+        "y": 0.3763,
+        "w": 0.2269,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 501,
+        "y": 730,
+        "w": 184,
+        "h": 49
+      },
+      "aspect": 3.7551,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.7976
+        },
+        {
+          "hex": "#f88809",
+          "coverage": 0.1483
+        },
+        {
+          "hex": "#7e8183",
+          "coverage": 0.0255
+        },
+        {
+          "hex": "#c4c5c9",
+          "coverage": 0.0147
+        },
+        {
+          "hex": "#3e3f46",
+          "coverage": 0.0138
+        }
+      ],
+      "detail": {
+        "energy": 21.063
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-row-6",
+      "kind": "chrome",
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.4144,
+        "w": 0.9051,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 40,
+        "y": 804,
+        "w": 734,
+        "h": 82
+      },
+      "aspect": 8.9512,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9513
+        },
+        {
+          "hex": "#f88808",
+          "coverage": 0.0185
+        },
+        {
+          "hex": "#b8b9bb",
+          "coverage": 0.0122
+        },
+        {
+          "hex": "#94969e",
+          "coverage": 0.0106
+        },
+        {
+          "hex": "#69696e",
+          "coverage": 0.0073
+        }
+      ],
+      "detail": {
+        "energy": 21.3628
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-headline-6",
+      "kind": "text",
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0666,
+        "y": 0.4294,
+        "w": 0.2651,
+        "h": 0.018
+      },
+      "px": {
+        "x": 54,
+        "y": 833,
+        "w": 215,
+        "h": 35
+      },
+      "aspect": 6.1429,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8494
+        },
+        {
+          "hex": "#101011",
+          "coverage": 0.0579
+        },
+        {
+          "hex": "#a8abae",
+          "coverage": 0.0371
+        },
+        {
+          "hex": "#63646a",
+          "coverage": 0.0359
+        },
+        {
+          "hex": "#3e3f44",
+          "coverage": 0.0197
+        }
+      ],
+      "detail": {
+        "energy": 41.3723
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-image-6",
+      "kind": "image",
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.3391,
+        "y": 0.4211,
+        "w": 0.0592,
+        "h": 0.0278
+      },
+      "px": {
+        "x": 275,
+        "y": 817,
+        "w": 48,
+        "h": 54
+      },
+      "aspect": 0.8889,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.8229
+        },
+        {
+          "hex": "#19a7f1",
+          "coverage": 0.1215
+        },
+        {
+          "hex": "#7ccff6",
+          "coverage": 0.0313
+        },
+        {
+          "hex": "#088cf4",
+          "coverage": 0.0139
+        },
+        {
+          "hex": "#b8e8f8",
+          "coverage": 0.0104
+        }
+      ],
+      "detail": {
+        "energy": 6.9382
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\offer-image-6.png",
+      "text": null
+    },
+    {
+      "id": "offer-conditions-6",
+      "kind": "text",
+      "note": "Merchant and eligibility copy; factual conditions preserved.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4069,
+        "y": 0.4227,
+        "w": 0.201,
+        "h": 0.0247
+      },
+      "px": {
+        "x": 330,
+        "y": 820,
+        "w": 163,
+        "h": 48
+      },
+      "aspect": 3.3958,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8746
+        },
+        {
+          "hex": "#a1a4af",
+          "coverage": 0.0627
+        },
+        {
+          "hex": "#c8cad0",
+          "coverage": 0.0353
+        },
+        {
+          "hex": "#595b5f",
+          "coverage": 0.0239
+        },
+        {
+          "hex": "#182823",
+          "coverage": 0.0034
+        }
+      ],
+      "detail": {
+        "energy": 24.5469
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "offer-action-6",
+      "kind": "control",
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6178,
+        "y": 0.4227,
+        "w": 0.2269,
+        "h": 0.0253
+      },
+      "px": {
+        "x": 501,
+        "y": 820,
+        "w": 184,
+        "h": 49
+      },
+      "aspect": 3.7551,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.7527
+        },
+        {
+          "hex": "#f88508",
+          "coverage": 0.147
+        },
+        {
+          "hex": "#f8e5c5",
+          "coverage": 0.0506
+        },
+        {
+          "hex": "#bbbec1",
+          "coverage": 0.0282
+        },
+        {
+          "hex": "#818181",
+          "coverage": 0.0214
+        }
+      ],
+      "detail": {
+        "energy": 19.8536
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deals-heading",
+      "kind": "text",
+      "note": "Product deal section heading and description.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.4732,
+        "w": 0.6165,
+        "h": 0.0196
+      },
+      "px": {
+        "x": 40,
+        "y": 918,
+        "w": 500,
+        "h": 38
+      },
+      "aspect": 13.1579,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8796
+        },
+        {
+          "hex": "#0e0e10",
+          "coverage": 0.0542
+        },
+        {
+          "hex": "#c2c4c7",
+          "coverage": 0.028
+        },
+        {
+          "hex": "#9d9ca1",
+          "coverage": 0.0261
+        },
+        {
+          "hex": "#76787f",
+          "coverage": 0.0121
+        }
+      ],
+      "detail": {
+        "energy": 49.7889
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-image-1",
+      "kind": "image",
+      "note": "Reference product photography replaced by matching actual inventory product image.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0641,
+        "y": 0.5062,
+        "w": 0.1467,
+        "h": 0.0454
+      },
+      "px": {
+        "x": 52,
+        "y": 982,
+        "w": 119,
+        "h": 88
+      },
+      "aspect": 1.3523,
+      "palette": [
+        {
+          "hex": "#f6f6f6",
+          "coverage": 0.6804
+        },
+        {
+          "hex": "#b9c4cf",
+          "coverage": 0.2175
+        },
+        {
+          "hex": "#9197a0",
+          "coverage": 0.0616
+        },
+        {
+          "hex": "#f83a3e",
+          "coverage": 0.0337
+        },
+        {
+          "hex": "#687274",
+          "coverage": 0.0067
+        }
+      ],
+      "detail": {
+        "energy": 7.2707
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\deal-image-1.png",
+      "text": null
+    },
+    {
+      "id": "deal-copy-1",
+      "kind": "text",
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0629,
+        "y": 0.5572,
+        "w": 0.148,
+        "h": 0.033
+      },
+      "px": {
+        "x": 51,
+        "y": 1081,
+        "w": 120,
+        "h": 64
+      },
+      "aspect": 1.875,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8533
+        },
+        {
+          "hex": "#b9babf",
+          "coverage": 0.0566
+        },
+        {
+          "hex": "#505051",
+          "coverage": 0.0393
+        },
+        {
+          "hex": "#83858a",
+          "coverage": 0.0335
+        },
+        {
+          "hex": "#181a1a",
+          "coverage": 0.0173
+        }
+      ],
+      "detail": {
+        "energy": 24.4357
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-action-1",
+      "kind": "control",
+      "note": "Orange View Deal button; dark text maintains readable contrast.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0629,
+        "y": 0.5928,
+        "w": 0.1455,
+        "h": 0.0139
+      },
+      "px": {
+        "x": 51,
+        "y": 1150,
+        "w": 118,
+        "h": 27
+      },
+      "aspect": 4.3704,
+      "palette": [
+        {
+          "hex": "#f88809",
+          "coverage": 0.8118
+        },
+        {
+          "hex": "#f8f8f6",
+          "coverage": 0.1124
+        },
+        {
+          "hex": "#f8ad55",
+          "coverage": 0.0449
+        },
+        {
+          "hex": "#f8c585",
+          "coverage": 0.0169
+        },
+        {
+          "hex": "#f8e5c8",
+          "coverage": 0.014
+        }
+      ],
+      "detail": {
+        "energy": 13.7696
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-image-2",
+      "kind": "image",
+      "note": "Reference product photography replaced by matching actual inventory product image.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2491,
+        "y": 0.5062,
+        "w": 0.1467,
+        "h": 0.0454
+      },
+      "px": {
+        "x": 202,
+        "y": 982,
+        "w": 119,
+        "h": 88
+      },
+      "aspect": 1.3523,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.5935
+        },
+        {
+          "hex": "#131313",
+          "coverage": 0.2963
+        },
+        {
+          "hex": "#3d3d3d",
+          "coverage": 0.0534
+        },
+        {
+          "hex": "#f8393e",
+          "coverage": 0.0345
+        },
+        {
+          "hex": "#7e7e7e",
+          "coverage": 0.0224
+        }
+      ],
+      "detail": {
+        "energy": 13.9753
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\deal-image-2.png",
+      "text": null
+    },
+    {
+      "id": "deal-copy-2",
+      "kind": "text",
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2478,
+        "y": 0.5572,
+        "w": 0.148,
+        "h": 0.033
+      },
+      "px": {
+        "x": 201,
+        "y": 1081,
+        "w": 120,
+        "h": 64
+      },
+      "aspect": 1.875,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8798
+        },
+        {
+          "hex": "#bbbbc0",
+          "coverage": 0.0416
+        },
+        {
+          "hex": "#65666a",
+          "coverage": 0.0324
+        },
+        {
+          "hex": "#909296",
+          "coverage": 0.0243
+        },
+        {
+          "hex": "#393b3f",
+          "coverage": 0.022
+        }
+      ],
+      "detail": {
+        "energy": 21.6959
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-action-2",
+      "kind": "control",
+      "note": "Orange View Deal button; dark text maintains readable contrast.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2478,
+        "y": 0.5928,
+        "w": 0.1455,
+        "h": 0.0139
+      },
+      "px": {
+        "x": 201,
+        "y": 1150,
+        "w": 118,
+        "h": 27
+      },
+      "aspect": 4.3704,
+      "palette": [
+        {
+          "hex": "#f88909",
+          "coverage": 0.8128
+        },
+        {
+          "hex": "#f8f8f6",
+          "coverage": 0.1145
+        },
+        {
+          "hex": "#f8ad5b",
+          "coverage": 0.0419
+        },
+        {
+          "hex": "#f8d498",
+          "coverage": 0.0251
+        },
+        {
+          "hex": "#f86808",
+          "coverage": 0.0056
+        }
+      ],
+      "detail": {
+        "energy": 13.5212
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-image-3",
+      "kind": "image",
+      "note": "Reference product photography replaced by matching actual inventory product image.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4328,
+        "y": 0.5062,
+        "w": 0.1467,
+        "h": 0.0454
+      },
+      "px": {
+        "x": 351,
+        "y": 982,
+        "w": 119,
+        "h": 88
+      },
+      "aspect": 1.3523,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.7095
+        },
+        {
+          "hex": "#383a3c",
+          "coverage": 0.1986
+        },
+        {
+          "hex": "#161b1e",
+          "coverage": 0.0364
+        },
+        {
+          "hex": "#f83d40",
+          "coverage": 0.0295
+        },
+        {
+          "hex": "#61666a",
+          "coverage": 0.026
+        }
+      ],
+      "detail": {
+        "energy": 11.4816
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\deal-image-3.png",
+      "text": null
+    },
+    {
+      "id": "deal-copy-3",
+      "kind": "text",
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4316,
+        "y": 0.5572,
+        "w": 0.148,
+        "h": 0.033
+      },
+      "px": {
+        "x": 350,
+        "y": 1081,
+        "w": 120,
+        "h": 64
+      },
+      "aspect": 1.875,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.831
+        },
+        {
+          "hex": "#c0c2c3",
+          "coverage": 0.0701
+        },
+        {
+          "hex": "#5d5d61",
+          "coverage": 0.0483
+        },
+        {
+          "hex": "#919199",
+          "coverage": 0.031
+        },
+        {
+          "hex": "#2d2d34",
+          "coverage": 0.0195
+        }
+      ],
+      "detail": {
+        "energy": 26.4256
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-action-3",
+      "kind": "control",
+      "note": "Orange View Deal button; dark text maintains readable contrast.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4316,
+        "y": 0.5928,
+        "w": 0.1455,
+        "h": 0.0139
+      },
+      "px": {
+        "x": 350,
+        "y": 1150,
+        "w": 118,
+        "h": 27
+      },
+      "aspect": 4.3704,
+      "palette": [
+        {
+          "hex": "#f88809",
+          "coverage": 0.8067
+        },
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.1289
+        },
+        {
+          "hex": "#f8e9cc",
+          "coverage": 0.0364
+        },
+        {
+          "hex": "#f8c896",
+          "coverage": 0.0224
+        },
+        {
+          "hex": "#f8a048",
+          "coverage": 0.0056
+        }
+      ],
+      "detail": {
+        "energy": 14.1679
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-image-4",
+      "kind": "image",
+      "note": "Reference product photography replaced by matching actual inventory product image.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6178,
+        "y": 0.5062,
+        "w": 0.1467,
+        "h": 0.0454
+      },
+      "px": {
+        "x": 501,
+        "y": 982,
+        "w": 119,
+        "h": 88
+      },
+      "aspect": 1.3523,
+      "palette": [
+        {
+          "hex": "#f2f2f3",
+          "coverage": 0.8749
+        },
+        {
+          "hex": "#c7c6d1",
+          "coverage": 0.0655
+        },
+        {
+          "hex": "#f84346",
+          "coverage": 0.0315
+        },
+        {
+          "hex": "#212323",
+          "coverage": 0.0153
+        },
+        {
+          "hex": "#929294",
+          "coverage": 0.0128
+        }
+      ],
+      "detail": {
+        "energy": 8.6724
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\deal-image-4.png",
+      "text": null
+    },
+    {
+      "id": "deal-copy-4",
+      "kind": "text",
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6165,
+        "y": 0.5572,
+        "w": 0.148,
+        "h": 0.033
+      },
+      "px": {
+        "x": 500,
+        "y": 1081,
+        "w": 120,
+        "h": 64
+      },
+      "aspect": 1.875,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8888
+        },
+        {
+          "hex": "#b6b7bc",
+          "coverage": 0.0539
+        },
+        {
+          "hex": "#6f6f73",
+          "coverage": 0.0321
+        },
+        {
+          "hex": "#373a41",
+          "coverage": 0.0218
+        },
+        {
+          "hex": "#0d0d0d",
+          "coverage": 0.0034
+        }
+      ],
+      "detail": {
+        "energy": 20.6963
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-action-4",
+      "kind": "control",
+      "note": "Orange View Deal button; dark text maintains readable contrast.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6165,
+        "y": 0.5928,
+        "w": 0.1455,
+        "h": 0.0139
+      },
+      "px": {
+        "x": 500,
+        "y": 1150,
+        "w": 118,
+        "h": 27
+      },
+      "aspect": 4.3704,
+      "palette": [
+        {
+          "hex": "#f88909",
+          "coverage": 0.8034
+        },
+        {
+          "hex": "#f8f6f3",
+          "coverage": 0.1376
+        },
+        {
+          "hex": "#f8ce94",
+          "coverage": 0.0225
+        },
+        {
+          "hex": "#f8f1cf",
+          "coverage": 0.0197
+        },
+        {
+          "hex": "#f8b048",
+          "coverage": 0.0169
+        }
+      ],
+      "detail": {
+        "energy": 14.024
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-image-5",
+      "kind": "image",
+      "note": "Reference product photography replaced by matching actual inventory product image.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.8015,
+        "y": 0.5062,
+        "w": 0.1467,
+        "h": 0.0454
+      },
+      "px": {
+        "x": 650,
+        "y": 982,
+        "w": 119,
+        "h": 88
+      },
+      "aspect": 1.3523,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.6063
+        },
+        {
+          "hex": "#0e0e0c",
+          "coverage": 0.1812
+        },
+        {
+          "hex": "#3a3a3b",
+          "coverage": 0.1141
+        },
+        {
+          "hex": "#616262",
+          "coverage": 0.0598
+        },
+        {
+          "hex": "#888888",
+          "coverage": 0.0386
+        }
+      ],
+      "detail": {
+        "energy": 11.8206
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\deal-image-5.png",
+      "text": null
+    },
+    {
+      "id": "deal-copy-5",
+      "kind": "text",
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.8002,
+        "y": 0.5572,
+        "w": 0.148,
+        "h": 0.033
+      },
+      "px": {
+        "x": 649,
+        "y": 1081,
+        "w": 120,
+        "h": 64
+      },
+      "aspect": 1.875,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9086
+        },
+        {
+          "hex": "#919398",
+          "coverage": 0.0324
+        },
+        {
+          "hex": "#cacacd",
+          "coverage": 0.0324
+        },
+        {
+          "hex": "#434545",
+          "coverage": 0.0162
+        },
+        {
+          "hex": "#111314",
+          "coverage": 0.0104
+        }
+      ],
+      "detail": {
+        "energy": 17.8111
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "deal-action-5",
+      "kind": "control",
+      "note": "Orange View Deal button; dark text maintains readable contrast.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.8002,
+        "y": 0.5928,
+        "w": 0.1455,
+        "h": 0.0139
+      },
+      "px": {
+        "x": 649,
+        "y": 1150,
+        "w": 118,
+        "h": 27
+      },
+      "aspect": 4.3704,
+      "palette": [
+        {
+          "hex": "#f8890a",
+          "coverage": 0.813
+        },
+        {
+          "hex": "#f8f8f6",
+          "coverage": 0.1303
+        },
+        {
+          "hex": "#f8c37c",
+          "coverage": 0.0255
+        },
+        {
+          "hex": "#f8ddad",
+          "coverage": 0.017
+        },
+        {
+          "hex": "#f8f2d5",
+          "coverage": 0.0142
+        }
+      ],
+      "detail": {
+        "energy": 14.2045
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "categories-heading",
+      "kind": "text",
+      "note": "Shop by Category heading and description.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.6294,
+        "w": 0.6165,
+        "h": 0.0196
+      },
+      "px": {
+        "x": 40,
+        "y": 1221,
+        "w": 500,
+        "h": 38
+      },
+      "aspect": 13.1579,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8864
+        },
+        {
+          "hex": "#c8c8cb",
+          "coverage": 0.0461
+        },
+        {
+          "hex": "#a2a3aa",
+          "coverage": 0.0303
+        },
+        {
+          "hex": "#0e0e0e",
+          "coverage": 0.0275
+        },
+        {
+          "hex": "#767a7f",
+          "coverage": 0.0098
+        }
+      ],
+      "detail": {
+        "energy": 36.8853
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-1",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0777,
+        "y": 0.6608,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 63,
+        "y": 1282,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.7811
+        },
+        {
+          "hex": "#ccc5c3",
+          "coverage": 0.1299
+        },
+        {
+          "hex": "#8c8c8e",
+          "coverage": 0.0334
+        },
+        {
+          "hex": "#29282b",
+          "coverage": 0.0297
+        },
+        {
+          "hex": "#c0a690",
+          "coverage": 0.026
+        }
+      ],
+      "detail": {
+        "energy": 9.4881
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-1.png",
+      "text": null
+    },
+    {
+      "id": "category-label-1",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0617,
+        "y": 0.6887,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 50,
+        "y": 1336,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9089
+        },
+        {
+          "hex": "#adafb4",
+          "coverage": 0.0569
+        },
+        {
+          "hex": "#71787a",
+          "coverage": 0.0159
+        },
+        {
+          "hex": "#4e5255",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#2d3333",
+          "coverage": 0.0068
+        }
+      ],
+      "detail": {
+        "energy": 11.7159
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-2",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2626,
+        "y": 0.6608,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 213,
+        "y": 1282,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.6313
+        },
+        {
+          "hex": "#9c7553",
+          "coverage": 0.1974
+        },
+        {
+          "hex": "#649bb8",
+          "coverage": 0.1099
+        },
+        {
+          "hex": "#1c1617",
+          "coverage": 0.0372
+        },
+        {
+          "hex": "#6f4f3c",
+          "coverage": 0.0242
+        }
+      ],
+      "detail": {
+        "energy": 12.251
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-2.png",
+      "text": null
+    },
+    {
+      "id": "category-label-2",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2466,
+        "y": 0.6887,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 200,
+        "y": 1336,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9091
+        },
+        {
+          "hex": "#afb1b7",
+          "coverage": 0.0682
+        },
+        {
+          "hex": "#484b4e",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#78787e",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 8.4766
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-3",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4464,
+        "y": 0.6608,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 362,
+        "y": 1282,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.6836
+        },
+        {
+          "hex": "#343433",
+          "coverage": 0.1255
+        },
+        {
+          "hex": "#121212",
+          "coverage": 0.1
+        },
+        {
+          "hex": "#6b6a68",
+          "coverage": 0.0618
+        },
+        {
+          "hex": "#9f9f9f",
+          "coverage": 0.0291
+        }
+      ],
+      "detail": {
+        "energy": 12.0944
+      },
+      "medium": "raster",
+      "clipped": [
+        "top"
+      ],
+      "plate": "assets\\plates\\category-image-3.png",
+      "text": null
+    },
+    {
+      "id": "category-label-3",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4303,
+        "y": 0.6887,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 349,
+        "y": 1336,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8864
+        },
+        {
+          "hex": "#b1b3b8",
+          "coverage": 0.0705
+        },
+        {
+          "hex": "#7a7a7a",
+          "coverage": 0.0182
+        },
+        {
+          "hex": "#434345",
+          "coverage": 0.0136
+        },
+        {
+          "hex": "#22222b",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 15.0128
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-4",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6313,
+        "y": 0.6608,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 512,
+        "y": 1282,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f8f7f7",
+          "coverage": 0.8113
+        },
+        {
+          "hex": "#ebb3be",
+          "coverage": 0.0604
+        },
+        {
+          "hex": "#a0a9ab",
+          "coverage": 0.0547
+        },
+        {
+          "hex": "#ceb097",
+          "coverage": 0.0415
+        },
+        {
+          "hex": "#b79390",
+          "coverage": 0.0321
+        }
+      ],
+      "detail": {
+        "energy": 11.2733
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-4.png",
+      "text": null
+    },
+    {
+      "id": "category-label-4",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6153,
+        "y": 0.6887,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 499,
+        "y": 1336,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8437
+        },
+        {
+          "hex": "#ced3d5",
+          "coverage": 0.0483
+        },
+        {
+          "hex": "#797a7c",
+          "coverage": 0.0437
+        },
+        {
+          "hex": "#a9aab2",
+          "coverage": 0.0437
+        },
+        {
+          "hex": "#3c3a43",
+          "coverage": 0.0207
+        }
+      ],
+      "detail": {
+        "energy": 19.6897
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-5",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.815,
+        "y": 0.6608,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 661,
+        "y": 1282,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.6993
+        },
+        {
+          "hex": "#090d13",
+          "coverage": 0.1214
+        },
+        {
+          "hex": "#82b0d7",
+          "coverage": 0.1069
+        },
+        {
+          "hex": "#425570",
+          "coverage": 0.038
+        },
+        {
+          "hex": "#607b8e",
+          "coverage": 0.0344
+        }
+      ],
+      "detail": {
+        "energy": 8.8149
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-5.png",
+      "text": null
+    },
+    {
+      "id": "category-label-5",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.799,
+        "y": 0.6887,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 648,
+        "y": 1336,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8341
+        },
+        {
+          "hex": "#c4c4c8",
+          "coverage": 0.0899
+        },
+        {
+          "hex": "#727174",
+          "coverage": 0.03
+        },
+        {
+          "hex": "#9a9a9b",
+          "coverage": 0.023
+        },
+        {
+          "hex": "#434648",
+          "coverage": 0.023
+        }
+      ],
+      "detail": {
+        "energy": 19.2913
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-6",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0777,
+        "y": 0.7175,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 63,
+        "y": 1392,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.6188
+        },
+        {
+          "hex": "#325a93",
+          "coverage": 0.1563
+        },
+        {
+          "hex": "#6b83aa",
+          "coverage": 0.0899
+        },
+        {
+          "hex": "#356bcb",
+          "coverage": 0.0749
+        },
+        {
+          "hex": "#8e9397",
+          "coverage": 0.06
+        }
+      ],
+      "detail": {
+        "energy": 16.3929
+      },
+      "medium": "raster",
+      "clipped": [
+        "top"
+      ],
+      "plate": "assets\\plates\\category-image-6.png",
+      "text": null
+    },
+    {
+      "id": "category-label-6",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0617,
+        "y": 0.7454,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 50,
+        "y": 1446,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8975
+        },
+        {
+          "hex": "#bfc0c6",
+          "coverage": 0.0615
+        },
+        {
+          "hex": "#828385",
+          "coverage": 0.0228
+        },
+        {
+          "hex": "#484b4d",
+          "coverage": 0.0137
+        },
+        {
+          "hex": "#d0e0d0",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 18.5849
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-7",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2626,
+        "y": 0.7175,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 213,
+        "y": 1392,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.6949
+        },
+        {
+          "hex": "#6888cb",
+          "coverage": 0.0932
+        },
+        {
+          "hex": "#2b569c",
+          "coverage": 0.089
+        },
+        {
+          "hex": "#b1afb4",
+          "coverage": 0.0678
+        },
+        {
+          "hex": "#97a7cf",
+          "coverage": 0.0551
+        }
+      ],
+      "detail": {
+        "energy": 13.8886
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-7.png",
+      "text": null
+    },
+    {
+      "id": "category-label-7",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2466,
+        "y": 0.7454,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 200,
+        "y": 1446,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9068
+        },
+        {
+          "hex": "#b5b9c2",
+          "coverage": 0.0523
+        },
+        {
+          "hex": "#262831",
+          "coverage": 0.0159
+        },
+        {
+          "hex": "#88888d",
+          "coverage": 0.0136
+        },
+        {
+          "hex": "#525255",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 13.2714
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-8",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4464,
+        "y": 0.7175,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 362,
+        "y": 1392,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.7522
+        },
+        {
+          "hex": "#c99f76",
+          "coverage": 0.1658
+        },
+        {
+          "hex": "#9b6a49",
+          "coverage": 0.0428
+        },
+        {
+          "hex": "#b4675b",
+          "coverage": 0.0267
+        },
+        {
+          "hex": "#e6cfb8",
+          "coverage": 0.0125
+        }
+      ],
+      "detail": {
+        "energy": 8.9637
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-8.png",
+      "text": null
+    },
+    {
+      "id": "category-label-8",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.4303,
+        "y": 0.7454,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 349,
+        "y": 1446,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.925
+        },
+        {
+          "hex": "#bbbec9",
+          "coverage": 0.0523
+        },
+        {
+          "hex": "#7e7e8b",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#5e5b65",
+          "coverage": 0.0114
+        }
+      ],
+      "detail": {
+        "energy": 10.3361
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-9",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6313,
+        "y": 0.7175,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 512,
+        "y": 1392,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.7207
+        },
+        {
+          "hex": "#3e3f3e",
+          "coverage": 0.1552
+        },
+        {
+          "hex": "#7e7e7e",
+          "coverage": 0.0586
+        },
+        {
+          "hex": "#141415",
+          "coverage": 0.0448
+        },
+        {
+          "hex": "#c0c1c3",
+          "coverage": 0.0207
+        }
+      ],
+      "detail": {
+        "energy": 14.9933
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-9.png",
+      "text": null
+    },
+    {
+      "id": "category-label-9",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6153,
+        "y": 0.7454,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 499,
+        "y": 1446,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8924
+        },
+        {
+          "hex": "#d1d3d6",
+          "coverage": 0.0389
+        },
+        {
+          "hex": "#b4b7c4",
+          "coverage": 0.0297
+        },
+        {
+          "hex": "#5c5d5f",
+          "coverage": 0.0297
+        },
+        {
+          "hex": "#38343c",
+          "coverage": 0.0092
+        }
+      ],
+      "detail": {
+        "energy": 13.8203
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-image-10",
+      "kind": "image",
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.815,
+        "y": 0.7175,
+        "w": 0.1147,
+        "h": 0.0289
+      },
+      "px": {
+        "x": 661,
+        "y": 1392,
+        "w": 93,
+        "h": 56
+      },
+      "aspect": 1.6607,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8182
+        },
+        {
+          "hex": "#bca086",
+          "coverage": 0.0791
+        },
+        {
+          "hex": "#39444b",
+          "coverage": 0.0356
+        },
+        {
+          "hex": "#846a50",
+          "coverage": 0.0336
+        },
+        {
+          "hex": "#60584f",
+          "coverage": 0.0336
+        }
+      ],
+      "detail": {
+        "energy": 14.117
+      },
+      "medium": "raster",
+      "plate": "assets\\plates\\category-image-10.png",
+      "text": null
+    },
+    {
+      "id": "category-label-10",
+      "kind": "text",
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.799,
+        "y": 0.7454,
+        "w": 0.148,
+        "h": 0.017
+      },
+      "px": {
+        "x": 648,
+        "y": 1446,
+        "w": 120,
+        "h": 33
+      },
+      "aspect": 3.6364,
+      "palette": [
+        {
+          "hex": "#f7f7f8",
+          "coverage": 0.8952
+        },
+        {
+          "hex": "#c1c2c6",
+          "coverage": 0.0661
+        },
+        {
+          "hex": "#6c6e72",
+          "coverage": 0.0182
+        },
+        {
+          "hex": "#3a3d3d",
+          "coverage": 0.0159
+        },
+        {
+          "hex": "#98a0a8",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 15.4759
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "about-heading",
+      "kind": "text",
+      "note": "About merchant heading.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.782,
+        "w": 0.5549,
+        "h": 0.0119
+      },
+      "px": {
+        "x": 40,
+        "y": 1517,
+        "w": 450,
+        "h": 23
+      },
+      "aspect": 19.5652,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9288
+        },
+        {
+          "hex": "#0b0b0c",
+          "coverage": 0.0477
+        },
+        {
+          "hex": "#c2c2c8",
+          "coverage": 0.0092
+        },
+        {
+          "hex": "#454652",
+          "coverage": 0.0084
+        },
+        {
+          "hex": "#6d6d71",
+          "coverage": 0.0059
+        }
+      ],
+      "detail": {
+        "energy": 33.8694
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "about-copy",
+      "kind": "text",
+      "note": "Merchant description replaced with factual campaign copy.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.7959,
+        "w": 0.5684,
+        "h": 0.0284
+      },
+      "px": {
+        "x": 40,
+        "y": 1544,
+        "w": 461,
+        "h": 55
+      },
+      "aspect": 8.3818,
+      "palette": [
+        {
+          "hex": "#f5f6f6",
+          "coverage": 0.8385
+        },
+        {
+          "hex": "#989a9f",
+          "coverage": 0.0792
+        },
+        {
+          "hex": "#c0c3c7",
+          "coverage": 0.0727
+        },
+        {
+          "hex": "#72727e",
+          "coverage": 0.0096
+        }
+      ],
+      "detail": {
+        "energy": 36.5524
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "about-facts",
+      "kind": "chrome",
+      "note": "Three adjacent facts; only actual offer, code and category counts are used.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.6412,
+        "y": 0.7814,
+        "w": 0.3144,
+        "h": 0.0418
+      },
+      "px": {
+        "x": 520,
+        "y": 1516,
+        "w": 255,
+        "h": 81
+      },
+      "aspect": 3.1481,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9624
+        },
+        {
+          "hex": "#b6b8c1",
+          "coverage": 0.0204
+        },
+        {
+          "hex": "#0a0a0e",
+          "coverage": 0.0058
+        },
+        {
+          "hex": "#919399",
+          "coverage": 0.0058
+        },
+        {
+          "hex": "#8cb2f8",
+          "coverage": 0.0058
+        }
+      ],
+      "detail": {
+        "energy": 13.246
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "faq-heading",
+      "kind": "text",
+      "note": "Frequently Asked Questions.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.8381,
+        "w": 0.6165,
+        "h": 0.0134
+      },
+      "px": {
+        "x": 40,
+        "y": 1626,
+        "w": 500,
+        "h": 26
+      },
+      "aspect": 19.2308,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.8977
+        },
+        {
+          "hex": "#0f0f10",
+          "coverage": 0.0538
+        },
+        {
+          "hex": "#444644",
+          "coverage": 0.0175
+        },
+        {
+          "hex": "#999a9b",
+          "coverage": 0.0175
+        },
+        {
+          "hex": "#696971",
+          "coverage": 0.0135
+        }
+      ],
+      "detail": {
+        "energy": 40.3517
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "faq-rows",
+      "kind": "control",
+      "note": "Two-column FAQ disclosures; existing campaign FAQs and schema preserved.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.8526,
+        "w": 0.9063,
+        "h": 0.0521
+      },
+      "px": {
+        "x": 40,
+        "y": 1654,
+        "w": 735,
+        "h": 101
+      },
+      "aspect": 7.2772,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9523
+        },
+        {
+          "hex": "#b8babc",
+          "coverage": 0.0236
+        },
+        {
+          "hex": "#85868a",
+          "coverage": 0.0206
+        },
+        {
+          "hex": "#55555b",
+          "coverage": 0.0034
+        }
+      ],
+      "detail": {
+        "energy": 19.9633
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "site-footer",
+      "kind": "chrome",
+      "note": "Reference footer; existing shared CouponPush footer is retained.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.9196,
+        "w": 0.9063,
+        "h": 0.0804
+      },
+      "px": {
+        "x": 40,
+        "y": 1784,
+        "w": 735,
+        "h": 156
+      },
+      "aspect": 4.7115,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9644
+        },
+        {
+          "hex": "#acafb9",
+          "coverage": 0.0171
+        },
+        {
+          "hex": "#c9cdd3",
+          "coverage": 0.0121
+        },
+        {
+          "hex": "#0b0b0d",
+          "coverage": 0.0043
+        },
+        {
+          "hex": "#8e8e92",
+          "coverage": 0.002
+        }
+      ],
+      "detail": {
+        "energy": 10.9024
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "header-frame",
+      "kind": "chrome",
+      "note": "Complete shared-header and breadcrumb reference chrome.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.0387
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 811,
+        "h": 75
+      },
+      "aspect": 10.8133,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9614
+        },
+        {
+          "hex": "#bdbfc4",
+          "coverage": 0.0216
+        },
+        {
+          "hex": "#828287",
+          "coverage": 0.012
+        },
+        {
+          "hex": "#08080b",
+          "coverage": 0.0036
+        },
+        {
+          "hex": "#515151",
+          "coverage": 0.0013
+        }
+      ],
+      "detail": {
+        "energy": 12.0139
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "hero-frame",
+      "kind": "chrome",
+      "note": "Merchant hero including descriptive copy, mark, CTA and actual-versus-illustrative facts.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.0438,
+        "w": 0.9063,
+        "h": 0.0799
+      },
+      "px": {
+        "x": 40,
+        "y": 85,
+        "w": 735,
+        "h": 155
+      },
+      "aspect": 4.7419,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9126
+        },
+        {
+          "hex": "#0a0a0c",
+          "coverage": 0.0369
+        },
+        {
+          "hex": "#bcbfc4",
+          "coverage": 0.0246
+        },
+        {
+          "hex": "#979aa5",
+          "coverage": 0.0171
+        },
+        {
+          "hex": "#75787c",
+          "coverage": 0.0088
+        }
+      ],
+      "detail": {
+        "energy": 24.2435
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "product-section-frame",
+      "kind": "chrome",
+      "note": "Complete product rail including cards, prices and navigation.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0481,
+        "y": 0.4716,
+        "w": 0.9063,
+        "h": 0.1418
+      },
+      "px": {
+        "x": 39,
+        "y": 915,
+        "w": 735,
+        "h": 275
+      },
+      "aspect": 2.6727,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.835
+        },
+        {
+          "hex": "#f88809",
+          "coverage": 0.0681
+        },
+        {
+          "hex": "#131414",
+          "coverage": 0.0366
+        },
+        {
+          "hex": "#bec2c9",
+          "coverage": 0.0355
+        },
+        {
+          "hex": "#434447",
+          "coverage": 0.0246
+        }
+      ],
+      "detail": {
+        "energy": 32.1122
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "category-section-frame",
+      "kind": "chrome",
+      "note": "Complete category cards and their borders.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.6278,
+        "w": 0.9063,
+        "h": 0.1392
+      },
+      "px": {
+        "x": 40,
+        "y": 1218,
+        "w": 735,
+        "h": 270
+      },
+      "aspect": 2.7222,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9431
+        },
+        {
+          "hex": "#babbc1",
+          "coverage": 0.0193
+        },
+        {
+          "hex": "#3f3f3f",
+          "coverage": 0.0129
+        },
+        {
+          "hex": "#0f0f11",
+          "coverage": 0.0129
+        },
+        {
+          "hex": "#818183",
+          "coverage": 0.0117
+        }
+      ],
+      "detail": {
+        "energy": 23.5209
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "about-section-frame",
+      "kind": "chrome",
+      "note": "About section and fact card chrome.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.7809,
+        "w": 0.9063,
+        "h": 0.0454
+      },
+      "px": {
+        "x": 40,
+        "y": 1515,
+        "w": 735,
+        "h": 88
+      },
+      "aspect": 8.3523,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8948
+        },
+        {
+          "hex": "#b9bbc0",
+          "coverage": 0.0497
+        },
+        {
+          "hex": "#888a90",
+          "coverage": 0.0391
+        },
+        {
+          "hex": "#5a5c61",
+          "coverage": 0.0096
+        },
+        {
+          "hex": "#0a0a0c",
+          "coverage": 0.0069
+        }
+      ],
+      "detail": {
+        "energy": 26.3332
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "faq-section-frame",
+      "kind": "chrome",
+      "note": "FAQ heading and disclosure card borders.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.0493,
+        "y": 0.8371,
+        "w": 0.9063,
+        "h": 0.0701
+      },
+      "px": {
+        "x": 40,
+        "y": 1624,
+        "w": 735,
+        "h": 136
+      },
+      "aspect": 5.4044,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.9541
+        },
+        {
+          "hex": "#b8b9bb",
+          "coverage": 0.0212
+        },
+        {
+          "hex": "#848488",
+          "coverage": 0.0178
+        },
+        {
+          "hex": "#56565c",
+          "coverage": 0.004
+        },
+        {
+          "hex": "#111111",
+          "coverage": 0.0029
+        }
+      ],
+      "detail": {
+        "energy": 20.0845
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    },
+    {
+      "id": "footer-frame",
+      "kind": "chrome",
+      "note": "Complete incumbent-versus-reference footer chrome.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0,
+        "y": 0.9175,
+        "w": 1,
+        "h": 0.0825
+      },
+      "px": {
+        "x": 0,
+        "y": 1780,
+        "w": 811,
+        "h": 160
+      },
+      "aspect": 5.0688,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.9744
+        },
+        {
+          "hex": "#b9bcc5",
+          "coverage": 0.0208
+        },
+        {
+          "hex": "#0b0b0b",
+          "coverage": 0.0029
+        },
+        {
+          "hex": "#9898a2",
+          "coverage": 0.002
+        }
+      ],
+      "detail": {
+        "energy": 10.3093
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null
+    }
+  ]
+}

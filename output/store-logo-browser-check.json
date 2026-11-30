@@ -1,0 +1,19 @@
+{
+  "origin": "https://couponpush.com",
+  "results": [
+    {
+      "width": 1440,
+      "status": 200,
+      "logoOrigin": "api.couponpush.com",
+      "logoLoaded": true,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "logoOrigin": "api.couponpush.com",
+      "logoLoaded": true,
+      "pageErrors": []
+    }
+  ]
+}

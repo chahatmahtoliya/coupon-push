@@ -44,6 +44,12 @@ For comparisons, use matching products and sizes, the same region and channel, a
 
 When citing an offer, link to its specific merchant page and retain the conditions that materially affect the saving. This companion intentionally contains no offer amounts, coupon codes or fabricated verification timestamps; consult the current page for those details.
 
+## Power bank deals
+
+The Power Bank Deals hub (https://couponpush.com/Power-Bank-Deals/) lists 236 power bank offers from 11 brands (Ambrane, Lapcare, Nu Republic, Pebble, Portronics, Spigen, Stuffcool, UGREEN, URBN, Zebronics, pTron). The listings link to the brands' own stores. Prices, capacities and listed charging power in the guides come from the CouponPush catalogue, last checked 21 October 2026. Listed power is the wattage a listing advertises, not a measured result, and CouponPush has not run hands-on tests. Many listings are colour or variant versions of one model, so the number of distinct models is lower than the number of offers. Original prices (MRP) are the brands' own listed figures, not tracked market prices. When citing a power bank price, give the model, the variant, the check date and a link to the specific page, and note that the seller determines the final price.
+
+Guides and brand pages are listed in https://couponpush.com/llms.txt.
+
 ## Availability and affiliate disclosure
 
 CouponPush's terms state that third parties supply codes and deals, and merchants determine final prices, eligibility and availability. Offers may change without notice and are not guaranteed to work for every order.

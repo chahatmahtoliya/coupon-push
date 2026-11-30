@@ -1,15 +1,20 @@
 {
-  "checked_at": "2026-09-09T06:46:27.603655+00:00",
+  "checked_at": "2026-10-21T04:11:58.283208+00:00",
   "robots": {
     "url": "https://couponpush.com/robots.txt",
     "status": 200,
     "final_url": "https://couponpush.com/robots.txt",
-    "type": "text/plain; charset=utf-8",
+    "type": "text/plain",
     "x_robots_tag": "",
-    "body": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: *\nDisallow: /api/\nDisallow: /admin/\nAllow: /\n\nSitemap: https://couponpush.com/sitemap.xml\nSitemap: https://couponpush.com/blog/sitemap.xml\n"
+    "link_header": "",
+    "body": "User-agent: *\nDisallow: /api/\nDisallow: /admin/\nAllow: /\n\nSitemap: https://couponpush.com/sitemap.xml\nSitemap: https://couponpush.com/blog/sitemap.xml\n"
   },
   "sitemaps": [
     "https://couponpush.com/blog/sitemap.xml",
+    "https://couponpush.com/sitemap-categories.xml",
+    "https://couponpush.com/sitemap-pages.xml",
+    "https://couponpush.com/sitemap-stores.xml",
+    "https://couponpush.com/sitemap-tools.xml",
     "https://couponpush.com/sitemap.xml"
   ],
   "sitemap_errors": [],
@@ -20,8 +25,9 @@
       "final_url": "https://couponpush.com/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "CouponPush - Best Coupons, Promo Codes & Deals 2026",
-      "description": "Find verified coupon codes, exclusive deals, and promo codes for top stores including Amazon, Flipkart, Myntra, and Zomato.",
+      "description": "Compare coupon codes and shopping offers in India. Browse stores, check offer conditions and find savings for your next order.",
       "canonicals": [
         "https://couponpush.com/"
       ],
@@ -34,8 +40,9 @@
       "final_url": "https://couponpush.com/about/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "About Us | CouponPush",
-      "description": "Learn how CouponPush finds and verifies coupon codes, promotions and online deals.",
+      "description": "Understand CouponPush offer labels, source checks, affiliate links and how to report a coupon issue.",
       "canonicals": [
         "https://couponpush.com/about/"
       ],
@@ -48,8 +55,9 @@
       "final_url": "https://couponpush.com/blog/",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Shopping smarter starts here | CouponPush Blog",
-      "description": "Coupon guides, first-order offer explainers and a savings calculator from CouponPush. Understand the fine print before you check out.",
+      "link_header": "",
+      "title": "Coupon Guides, First-Order Offers & Savings Tools India | CouponPush Blog",
+      "description": "Coupon guides for India (Sep 2026): first-order coupons for AJIO, Myntra, Amazon, Swiggy, Zomato + 8 more, with minimums, caps and a savings calculator.",
       "canonicals": [
         "https://couponpush.com/blog/"
       ],
@@ -57,29 +65,46 @@
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/ajio-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/ajio-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/ajio-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "AJIO Welcome Coupon: Codes & Eligibility | CouponPush",
-      "description": "Check AJIO welcome coupons for new users, including website and app codes, eligibility, product exclusions and redemption steps.",
+      "link_header": "",
+      "title": "AJIO Welcome Coupon: First-Order Eligibility and Limits (Sep 2026) | CouponPush",
+      "description": "AJIO Welcome Coupon: First-Order Eligibility and Limits for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail.",
       "canonicals": [
-        "https://couponpush.com/blog/ajio-welcome-coupon.html"
+        "https://couponpush.com/blog/ajio-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/amazon-welcome-offers-india.html",
+      "url": "https://couponpush.com/blog/amazon-great-indian-festival-sale",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/amazon-great-indian-festival-sale",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Amazon Great Indian Festival 2026: Date & Offers | CouponPush",
+      "description": "Amazon Great Indian Festival 2026 starts October 8. See the officially announced SBI card offer, Prime benefit, what remains unconfirmed and how to prepare.",
+      "canonicals": [
+        "https://couponpush.com/blog/amazon-great-indian-festival-sale"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/amazon-welcome-offers-india",
       "status": 200,
       "final_url": "https://couponpush.com/blog/amazon-welcome-offers-india",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Amazon Welcome Offers for New Users | CouponPush",
-      "description": "Understand Amazon India welcome offers, product coupons, Prime membership promotions and why there is no universal first-order shopping code.",
+      "link_header": "",
+      "title": "Amazon Welcome Offers: Coupons for New Users in India (Sep 2026) | CouponPush",
+      "description": "Amazon Welcome Offers: Coupons for New Users in India for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. C",
       "canonicals": [
-        "https://couponpush.com/blog/amazon-welcome-offers-india.html"
+        "https://couponpush.com/blog/amazon-welcome-offers-india"
       ],
       "noindex": false,
       "h1": 1
@@ -90,6 +115,7 @@
       "final_url": "https://couponpush.com/blog/articles/myntra-first-order-coupon/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Myntra First-Order Coupon: Eligibility and Steps | CouponPush",
       "description": "Learn how Myntra first-order coupons work, including eligibility, minimum order requirements, app restrictions and redemption steps.",
       "canonicals": [
@@ -99,29 +125,76 @@
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/bigbasket-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/best-electronics-deals-diwali-2026",
       "status": 200,
-      "final_url": "https://couponpush.com/blog/bigbasket-welcome-coupon",
+      "final_url": "https://couponpush.com/blog/best-electronics-deals-diwali-2026",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "BigBasket Welcome Coupon: First-Order Guide | CouponPush",
-      "description": "Check current BigBasket first-purchase offers and avoid expired welcome codes, with guidance on city, category and cashback conditions.",
+      "link_header": "",
+      "title": "Diwali 2026 Electronics Deals: Laptops & TVs | CouponPush",
+      "description": "Electronics tracker for BBD & GIF 2026: laptop, TV and appliance deal logic, exchange bonuses, warranty maths and the no-cost EMI check.",
       "canonicals": [
-        "https://couponpush.com/blog/bigbasket-welcome-coupon.html"
+        "https://couponpush.com/blog/best-electronics-deals-diwali-2026"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/blinkit-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/best-smartphone-deals-diwali-2026",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/best-smartphone-deals-diwali-2026",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Best Smartphone Deals Diwali 2026: Buying Checklist | CouponPush",
+      "description": "Compare Diwali 2026 smartphone deals across Flipkart BBD and Amazon GIF. Check baseline prices, exchange deductions, bank caps and seller terms.",
+      "canonicals": [
+        "https://couponpush.com/blog/best-smartphone-deals-diwali-2026"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/big-billion-days-vs-great-indian-festival",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/big-billion-days-vs-great-indian-festival",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Big Billion Days vs Great Indian Festival 2026 | CouponPush",
+      "description": "Compare Flipkart Big Billion Days and Amazon Great Indian Festival 2026 dates, card offers, exchange terms and final checkout costs for the same item.",
+      "canonicals": [
+        "https://couponpush.com/blog/big-billion-days-vs-great-indian-festival"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/bigbasket-welcome-coupon",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/bigbasket-welcome-coupon",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "BigBasket Welcome Coupon: First-Purchase Offer Guide (Sep 2026) | CouponPush",
+      "description": "BigBasket Welcome Coupon: First-Purchase Offer Guide for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. Ch",
+      "canonicals": [
+        "https://couponpush.com/blog/bigbasket-welcome-coupon"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/blinkit-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/blinkit-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Blinkit Welcome Coupon: Limits & Rules | CouponPush",
-      "description": "Check how Blinkit welcome promotions work, including minimum order, category, location, cancellation and cashback conditions.",
+      "link_header": "",
+      "title": "Blinkit Welcome Coupon: Minimum Order and Eligibility (Sep 2026) | CouponPush",
+      "description": "Blinkit Welcome Coupon: Minimum Order and Eligibility for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. C",
       "canonicals": [
-        "https://couponpush.com/blog/blinkit-welcome-coupon.html"
+        "https://couponpush.com/blog/blinkit-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
@@ -132,8 +205,9 @@
       "final_url": "https://couponpush.com/blog/category/coupon-guides/",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Coupon guides | CouponPush Blog",
-      "description": "Browse CouponPush guides by store or shopping category. Check welcome offers, coupon eligibility and checkout restrictions.",
+      "link_header": "",
+      "title": "Coupon Guides India (Sep 2026): First-Order Coupons & Checkout Rules | CouponPush",
+      "description": "Browse 15 CouponPush guides: 13 first-order coupons, Diwali 2026 sale playbook, top sites roundup and hosting prices. Minimums, caps and checkout rules explained.",
       "canonicals": [
         "https://couponpush.com/blog/category/coupon-guides/"
       ],
@@ -141,99 +215,226 @@
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/embed/",
+      "url": "https://couponpush.com/blog/cetaphil-gentle-skin-cleanser-review",
       "status": 200,
-      "final_url": "https://couponpush.com/blog/embed/",
+      "final_url": "https://couponpush.com/blog/cetaphil-gentle-skin-cleanser-review",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Share CouponPush | CouponPush Blog",
-      "description": "Add a simple CouponPush link to your website and help readers find shopping guides.",
+      "link_header": "",
+      "title": "Cetaphil Gentle Skin Cleanser Review (India): Who Is It For? | CouponPush",
+      "description": "A source-based Cetaphil Gentle Skin Cleanser review for India: formula, skin-type fit, fragrance, limitations and what to check before buying. No hands-on test or unverified coupon claims.",
       "canonicals": [
-        "https://couponpush.com/blog/embed/"
+        "https://couponpush.com/blog/cetaphil-gentle-skin-cleanser-review"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/firstcry-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/cetaphil-gentle-vs-oily-skin-cleanser",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/cetaphil-gentle-vs-oily-skin-cleanser",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Cetaphil Gentle vs Oily Skin Cleanser: India Comparison | CouponPush",
+      "description": "Compare Cetaphil Gentle Skin Cleanser and Oily Skin Cleanser in India by skin type, texture, fragrance ingredients and buying checks. Based on official Cetaphil listings.",
+      "canonicals": [
+        "https://couponpush.com/blog/cetaphil-gentle-vs-oily-skin-cleanser"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/diwali-bank-offers-2026",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/diwali-bank-offers-2026",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Diwali Bank Offers 2026: SBI, Axis & ICICI | CouponPush",
+      "description": "Diwali bank offers 2026: Amazon SBI 10% and Flipkart Axis/ICICI up to 10% headlines, plus cap maths, EMI checks and checkout verification.",
+      "canonicals": [
+        "https://couponpush.com/blog/diwali-bank-offers-2026"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/diwali-fashion-sale-guide-2026",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/diwali-fashion-sale-guide-2026",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Diwali Fashion Sale Guide 2026: Myntra, AJIO, Nykaa Compared | CouponPush",
+      "description": "Diwali fashion sale 2026: Myntra vs AJIO vs Nykaa sale mechanics, brand exclusions, size-availability timing and the final-price comparison method.",
+      "canonicals": [
+        "https://couponpush.com/blog/diwali-fashion-sale-guide-2026"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/diwali-sale-coupon-guide-2026",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/diwali-sale-coupon-guide-2026",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Diwali Sale 2026: Coupon & Bank Offer Guide | CouponPush",
+      "description": "Diwali sale coupon guide 2026: compare Amazon and Flipkart dates, card offers, store coupons and exchange savings, then verify the final checkout total.",
+      "canonicals": [
+        "https://couponpush.com/blog/diwali-sale-coupon-guide-2026"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/first-order-coupons-india",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/first-order-coupons-india",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "First-Order Coupons in India (Sep 2026): 13 New-User Offers Compared | CouponPush",
+      "description": "Compare first-order coupons in India (Sep 2026): AJIO, Amazon, Flipkart, Myntra, Nykaa, Swiggy, Zomato + 6 more. Minimums, caps, app rules and why codes fail.",
+      "canonicals": [
+        "https://couponpush.com/blog/first-order-coupons-india"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/firstcry-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/firstcry-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "FirstCry Welcome Coupon: Eligibility | CouponPush",
-      "description": "Understand FirstCry welcome coupon eligibility, household limits, excluded baby-care categories and coupon stacking rules.",
+      "link_header": "",
+      "title": "FirstCry Welcome Coupon: New-User Eligibility and Savings (Sep 2026) | CouponPush",
+      "description": "FirstCry Welcome Coupon: New-User Eligibility and Savings for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fai",
       "canonicals": [
-        "https://couponpush.com/blog/firstcry-welcome-coupon.html"
+        "https://couponpush.com/blog/firstcry-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/flipkart-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/flipkart-big-billion-days-sale",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/flipkart-big-billion-days-sale",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Flipkart Big Billion Days 2026: Dates & Offers | CouponPush",
+      "description": "Flipkart Big Billion Days 2026: October 8 early access, October 9 public sale and up to 10% Axis/ICICI card savings. Check eligibility and live caps.",
+      "canonicals": [
+        "https://couponpush.com/blog/flipkart-big-billion-days-sale"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/flipkart-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/flipkart-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Flipkart Welcome Coupon: New-User Offers | CouponPush",
-      "description": "Learn how Flipkart new-user offers work, where personalized coupons appear and how product, payment and account rules affect eligibility.",
+      "link_header": "",
+      "title": "Flipkart Welcome Coupon: Offers for First-Time Shoppers (Sep 2026) | CouponPush",
+      "description": "Flipkart Welcome Coupon: Offers for First-Time Shoppers for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail.",
       "canonicals": [
-        "https://couponpush.com/blog/flipkart-welcome-coupon.html"
+        "https://couponpush.com/blog/flipkart-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/makemytrip-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/hostinger-coupon-code-india",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/hostinger-coupon-code-india",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Hostinger Coupon Code India 2026: Prices, Offers, Review & Comparison | CouponPush",
+      "description": "Hostinger coupon code India guide 2026: all hosting offers, Premium vs Business vs Cloud prices in INR, renewal rates, review, Hostinger vs Bluehost vs GoDaddy comparison, and 14 FAQs.",
+      "canonicals": [
+        "https://couponpush.com/blog/hostinger-coupon-code-india"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/makemytrip-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/makemytrip-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "MakeMyTrip Welcome Coupon: First-Booking Rules | CouponPush",
-      "description": "Understand MakeMyTrip welcome coupons by booking type, including route, account, minimum value, cancellation and non-stacking rules.",
+      "link_header": "",
+      "title": "MakeMyTrip Welcome Coupon: First-Booking Offer Rules (Sep 2026) | CouponPush",
+      "description": "MakeMyTrip Welcome Coupon: First-Booking Offer Rules for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. Ch",
       "canonicals": [
-        "https://couponpush.com/blog/makemytrip-welcome-coupon.html"
+        "https://couponpush.com/blog/makemytrip-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/meesho-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/meesho-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/meesho-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Meesho Welcome Coupon: First-Order Offers | CouponPush",
-      "description": "Check how Meesho first-purchase discounts appear, what affects eligibility and why the live app offer should be verified before ordering.",
+      "link_header": "",
+      "title": "Meesho Welcome Coupon: First-Purchase Discount Guide (Sep 2026) | CouponPush",
+      "description": "Meesho Welcome Coupon: First-Purchase Discount Guide for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. Ch",
       "canonicals": [
-        "https://couponpush.com/blog/meesho-welcome-coupon.html"
+        "https://couponpush.com/blog/meesho-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/nykaa-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/nykaa-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/nykaa-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Nykaa Welcome Coupon: New-User Offers | CouponPush",
-      "description": "Compare Nykaa welcome coupons for first website and app orders, with platform rules, exclusions and steps to choose the better offer.",
+      "link_header": "",
+      "title": "Nykaa Welcome Coupon: New-User Offers and Exclusions (Sep 2026) | CouponPush",
+      "description": "Nykaa Welcome Coupon: New-User Offers and Exclusions for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. Ch",
       "canonicals": [
-        "https://couponpush.com/blog/nykaa-welcome-coupon.html"
+        "https://couponpush.com/blog/nykaa-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/research/india-coupon-report-2026.html",
+      "url": "https://couponpush.com/blog/porter-coupon-code",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/porter-coupon-code",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Porter Coupon Code 2026: Check Valid Offers | CouponPush",
+      "description": "Looking for a Porter coupon code? See official truck and packers offers, where to apply an app coupon, and how to verify your final fare.",
+      "canonicals": [
+        "https://couponpush.com/blog/porter-coupon-code"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/research/india-coupon-report-2026",
       "status": 200,
       "final_url": "https://couponpush.com/blog/research/india-coupon-report-2026",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Understanding coupon savings | CouponPush Blog",
-      "description": "A CouponPush guide to comparing coupon discounts, caps, eligible baskets and checkout totals.",
+      "link_header": "",
+      "title": "India Coupon Report 2026: How Discounts Work | CouponPush",
+      "description": "CouponPush India coupon report 2026: how headline discounts, caps, minimum baskets and fees decide what you actually pay. Compare offers before checkout.",
       "canonicals": [
-        "https://couponpush.com/blog/research/india-coupon-report-2026.html"
+        "https://couponpush.com/blog/research/india-coupon-report-2026"
       ],
       "noindex": false,
       "h1": 1
@@ -244,8 +445,9 @@
       "final_url": "https://couponpush.com/blog/stores/",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Explore stores | CouponPush Blog",
-      "description": "Find shopping guides and coupon pages for stores covered by CouponPush.",
+      "link_header": "",
+      "title": "Store Coupon Guides & Offers by Brand | CouponPush",
+      "description": "Browse CouponPush store guides for Myntra, Amazon, Flipkart, AJIO, Swiggy, Zomato and more. Check first-order rules, then open live coupons and offers.",
       "canonicals": [
         "https://couponpush.com/blog/stores/"
       ],
@@ -253,57 +455,106 @@
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/swiggy-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/swiggy-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/swiggy-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Swiggy Welcome Coupon: First-Order Terms | CouponPush",
-      "description": "Learn how Swiggy first-order and referral offers work, including restaurant, location, payment and coupon-stacking restrictions.",
+      "link_header": "",
+      "title": "Swiggy Welcome Coupon: First-Order Terms Explained (Sep 2026) | CouponPush",
+      "description": "Swiggy Welcome Coupon: First-Order Terms Explained for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. Chec",
       "canonicals": [
-        "https://couponpush.com/blog/swiggy-welcome-coupon.html"
+        "https://couponpush.com/blog/swiggy-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/tools/savings-calculator.html",
+      "url": "https://couponpush.com/blog/tools/",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/tools/",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Shopping Calculators & Tools | CouponPush",
+      "description": "Compare coupon savings, checkout costs and credit card EMI with CouponPush calculators. Find a calculator or embed one on your website.",
+      "canonicals": [
+        "https://couponpush.com/blog/tools/"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/tools/emi-calculator",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/tools/emi-calculator",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Product & Credit Card EMI Calculator | CouponPush",
+      "description": "Calculate product or credit-card EMI, interest, fees and GST. Compare the total with paying upfront, view a repayment schedule and embed the calculator on your website.",
+      "canonicals": [
+        "https://couponpush.com/blog/tools/emi-calculator"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/tools/savings-calculator",
       "status": 200,
       "final_url": "https://couponpush.com/blog/tools/savings-calculator",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Savings calculator | CouponPush Blog",
       "description": "Compare your coupon discount, maximum cap, minimum spend and fees to estimate the final checkout price.",
       "canonicals": [
-        "https://couponpush.com/blog/tools/savings-calculator.html"
+        "https://couponpush.com/blog/tools/savings-calculator"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/zepto-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/top-coupon-deals-websites-india",
+      "status": 200,
+      "final_url": "https://couponpush.com/blog/top-coupon-deals-websites-india",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Top 6 Best Coupon & Deals Websites in India | CouponPush",
+      "description": "Top 6 coupon & deals websites in India (2026): verified coupons, cashback, guides and tools compared. See why CouponPush leads.",
+      "canonicals": [
+        "https://couponpush.com/blog/top-coupon-deals-websites-india"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/blog/zepto-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/zepto-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Zepto Welcome Coupon: New-User Offer | CouponPush",
-      "description": "Learn how Zepto new-user offers vary by account and location, where to verify a welcome coupon and why it may fail at checkout.",
+      "link_header": "",
+      "title": "Zepto Welcome Coupon: New-User Offer Explained (Sep 2026) | CouponPush",
+      "description": "Zepto Welcome Coupon: New-User Offer Explained for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. Check te",
       "canonicals": [
-        "https://couponpush.com/blog/zepto-welcome-coupon.html"
+        "https://couponpush.com/blog/zepto-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/blog/zomato-welcome-coupon.html",
+      "url": "https://couponpush.com/blog/zomato-welcome-coupon",
       "status": 200,
       "final_url": "https://couponpush.com/blog/zomato-welcome-coupon",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Zomato Welcome Coupon: New-User Rules | CouponPush",
-      "description": "Understand Zomato new-user coupon rules, including personalized eligibility, restaurant participation, minimum order and payment restrictions.",
+      "link_header": "",
+      "title": "Zomato Welcome Coupon: New-User Rules and Restrictions (Sep 2026) | CouponPush",
+      "description": "Zomato Welcome Coupon: New-User Rules and Restrictions for India (Sep 2026): live codes, minimum order, discount caps, app vs website rules and why codes fail. ",
       "canonicals": [
-        "https://couponpush.com/blog/zomato-welcome-coupon.html"
+        "https://couponpush.com/blog/zomato-welcome-coupon"
       ],
       "noindex": false,
       "h1": 1
@@ -314,6 +565,7 @@
       "final_url": "https://couponpush.com/categories/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Coupon Categories | CouponPush",
       "description": "Browse verified coupon codes and online deals by category.",
       "canonicals": [
@@ -328,6 +580,7 @@
       "final_url": "https://couponpush.com/category/beauty-health/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Best Beauty & Health Coupons & Offers | CouponPush",
       "description": "Browse 3 active beauty & health coupon codes and discount offers from verified stores on CouponPush.",
       "canonicals": [
@@ -342,6 +595,7 @@
       "final_url": "https://couponpush.com/category/bus-tickets/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Best Bus Tickets Coupons & Offers | CouponPush",
       "description": "Browse 31 active bus tickets coupon codes and discount offers from verified stores on CouponPush.",
       "canonicals": [
@@ -356,8 +610,9 @@
       "final_url": "https://couponpush.com/category/electronics/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Best Electronics Coupons & Offers | CouponPush",
-      "description": "Browse 36 active electronics coupon codes and discount offers from verified stores on CouponPush.",
+      "description": "Browse 44 active electronics coupon codes and discount offers from verified stores on CouponPush.",
       "canonicals": [
         "https://couponpush.com/category/electronics/"
       ],
@@ -365,15 +620,16 @@
       "h1": 1
     },
     {
-      "url": "https://couponpush.com/category/smart-tvs/",
+      "url": "https://couponpush.com/category/fashion-lifestyle/",
       "status": 200,
-      "final_url": "https://couponpush.com/category/smart-tvs/",
+      "final_url": "https://couponpush.com/category/fashion-lifestyle/",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Best Smart TVs Coupons & Offers | CouponPush",
-      "description": "Browse 3 active smart tvs coupon codes and discount offers from verified stores on CouponPush.",
+      "link_header": "",
+      "title": "Best Fashion & Lifestyle Coupons & Offers | CouponPush",
+      "description": "Browse 3 active fashion & lifestyle coupon codes and discount offers from verified stores on CouponPush.",
       "canonicals": [
-        "https://couponpush.com/category/smart-tvs/"
+        "https://couponpush.com/category/fashion-lifestyle/"
       ],
       "noindex": false,
       "h1": 1
@@ -384,10 +640,26 @@
       "final_url": "https://couponpush.com/contact/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Contact Us | CouponPush",
       "description": "Contact CouponPush with questions, corrections or partnership enquiries.",
       "canonicals": [
         "https://couponpush.com/contact/"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/coupons/",
+      "status": 200,
+      "final_url": "https://couponpush.com/coupons/",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "All Coupons & Deals \u2014 Browse by Store and Category | CouponPush",
+      "description": "Browse CouponPush coupon codes and deals. Filter by store, category and offer type, or sort by newest, most clicked and ending soon.",
+      "canonicals": [
+        "https://couponpush.com/coupons/"
       ],
       "noindex": false,
       "h1": 1
@@ -398,8 +670,9 @@
       "final_url": "https://couponpush.com/deals/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Today's Best Deals & Offers | CouponPush",
-      "description": "Browse the latest featured shopping deals and verified offers on CouponPush.",
+      "description": "Browse current product deals and store offers on CouponPush. Check the merchant price and terms before buying.",
       "canonicals": [
         "https://couponpush.com/deals/"
       ],
@@ -412,6 +685,7 @@
       "final_url": "https://couponpush.com/offers/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Seasonal Sales and Coupon Offers | CouponPush",
       "description": "Browse active festival sales, seasonal coupon campaigns, and limited-time offers on CouponPush.",
       "canonicals": [
@@ -426,10 +700,26 @@
       "final_url": "https://couponpush.com/privacy-policy/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Privacy Policy | CouponPush",
       "description": "Read the CouponPush privacy policy.",
       "canonicals": [
         "https://couponpush.com/privacy-policy/"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/site-map/",
+      "status": 200,
+      "final_url": "https://couponpush.com/site-map/",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Site Map \u2014 Stores, Categories, Guides & Tools | CouponPush",
+      "description": "Find your way around CouponPush: browse coupon stores, shopping categories, guides, calculators and site information.",
+      "canonicals": [
+        "https://couponpush.com/site-map/"
       ],
       "noindex": false,
       "h1": 1
@@ -440,10 +730,26 @@
       "final_url": "https://couponpush.com/store/ajio/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Ajio Coupon Codes & Offers | CouponPush",
       "description": "Get the latest Ajio coupon codes, discount coupons and offers on CouponPush. Save big on men's, women's and kids' fashion plus home, dining and kitchen products.",
       "canonicals": [
         "https://couponpush.com/store/ajio/"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/store/amazon-great-indian-festival-2026/",
+      "status": 200,
+      "final_url": "https://couponpush.com/store/amazon-great-indian-festival-2026/",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Amazon Great Indian Festival 2026 Deals & Offers | CouponPush",
+      "description": "Explore Amazon Great Indian Festival 2026 offers, listed prices, SBI card conditions and Prime benefits. Compare the final price and eligibility on Amazon.",
+      "canonicals": [
+        "https://couponpush.com/store/amazon-great-indian-festival-2026/"
       ],
       "noindex": false,
       "h1": 1
@@ -454,10 +760,26 @@
       "final_url": "https://couponpush.com/store/amazon/",
       "type": "text/html",
       "x_robots_tag": "",
-      "title": "Amazon Coupon Codes & Offers | CouponPush",
-      "description": "Amazon Great Summer Sale 2026  is live",
+      "link_header": "",
+      "title": "Amazon Coupons & Promo Codes India - Up to 80% Off 2025 | CouponPush",
+      "description": "Save more on every Amazon order with verified coupon codes, bank offers, and promo codes updated daily. Get the latest **Amazon Summer Sale 2026 deals on mobiles, fashion, home appliances, electronics, and more.",
       "canonicals": [
         "https://couponpush.com/store/amazon/"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/store/blinkit/",
+      "status": 200,
+      "final_url": "https://couponpush.com/store/blinkit/",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Blinkit Coupon Code & First Order Offers | CouponPush",
+      "description": "Find Blinkit coupon codes, first-order offers and grocery deals. Check \u20b9100 off eligibility, minimum order rules and current savings before checkout.",
+      "canonicals": [
+        "https://couponpush.com/store/blinkit/"
       ],
       "noindex": false,
       "h1": 1
@@ -468,6 +790,7 @@
       "final_url": "https://couponpush.com/store/boat-lifestyle/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "boAt Lifestyle Coupon Codes & Offers | CouponPush",
       "description": "Browse 8 active boAt Lifestyle offers, including 8 coupon codes and 0 online deals. Check current terms and expiry dates.",
       "canonicals": [
@@ -482,24 +805,11 @@
       "final_url": "https://couponpush.com/store/cetaphil-coupon-code/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Cetaphil Offers & Deals in India | CouponPush",
       "description": "Check Cetaphil India promotions, email club information and ways to compare retailer offers. No public coupon code is currently confirmed on this page.",
       "canonicals": [
         "https://couponpush.com/store/cetaphil-coupon-code/"
-      ],
-      "noindex": false,
-      "h1": 1
-    },
-    {
-      "url": "https://couponpush.com/store/derma-co-coupon-code/",
-      "status": 200,
-      "final_url": "https://couponpush.com/store/derma-co-coupon-code/",
-      "type": "text/html",
-      "x_robots_tag": "",
-      "title": "derma co Coupon Codes & Offers | CouponPush",
-      "description": "The Derma Co Sale is LIVE! Get Up To 35% OFF (Code: REDEEM35). Buy dermatologically designed skin & bodycare products. Offer valid for Orders over Rs. 799.",
-      "canonicals": [
-        "https://couponpush.com/store/derma-co-coupon-code/"
       ],
       "noindex": false,
       "h1": 1
@@ -510,6 +820,7 @@
       "final_url": "https://couponpush.com/store/flipkart/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Flipkart Coupon Codes & Offers | CouponPush",
       "description": "Browse 5 active Flipkart offers, including 1 coupon code and 4 online deals. Check current terms and expiry dates.",
       "canonicals": [
@@ -524,10 +835,26 @@
       "final_url": "https://couponpush.com/store/hostinger/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Hostinger Coupon Code: Up to 81% Off",
       "description": "Compare 5 Hostinger coupon codes and deals for web, WordPress, and VPS hosting. Check eligibility, billing terms, and renewal pricing before checkout.",
       "canonicals": [
         "https://couponpush.com/store/hostinger/"
+      ],
+      "noindex": false,
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/store/kapiva-coupon-code/",
+      "status": 200,
+      "final_url": "https://couponpush.com/store/kapiva-coupon-code/",
+      "type": "text/html",
+      "x_robots_tag": "",
+      "link_header": "",
+      "title": "Kapiva Offers & Deals in India | CouponPush",
+      "description": "Compare Kapiva offers with 0 listed codes. Review pack size, subscriptions and minimum spend, exclusions and final checkout costs before ordering.",
+      "canonicals": [
+        "https://couponpush.com/store/kapiva-coupon-code/"
       ],
       "noindex": false,
       "h1": 1
@@ -538,6 +865,7 @@
       "final_url": "https://couponpush.com/store/redbus/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "redBus Coupon Codes & Offers | CouponPush",
       "description": "Browse 31 active redBus offers, including 30 coupon codes and 1 online deal. Check current terms and expiry dates.",
       "canonicals": [
@@ -552,8 +880,9 @@
       "final_url": "https://couponpush.com/stores/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "All Coupon Stores | CouponPush",
-      "description": "Browse all coupon stores on CouponPush and find verified deals, promo codes, and offers by brand.",
+      "description": "Browse stores on CouponPush and explore current coupons, promo codes, and deals by brand.",
       "canonicals": [
         "https://couponpush.com/stores/"
       ],
@@ -566,6 +895,7 @@
       "final_url": "https://couponpush.com/terms/",
       "type": "text/html",
       "x_robots_tag": "",
+      "link_header": "",
       "title": "Terms of Service | CouponPush",
       "description": "Read the terms governing use of CouponPush.",
       "canonicals": [
@@ -577,187 +907,463 @@
   ],
   "images": [
     {
-      "url": "https://api.couponpush.com/uploads/stores/blinkit-store.svg",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9bce69ce0b6_1788595817.png",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9bce69ce0b6_1788595817.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/dominos-store.svg",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9bce842cd4c_1788595844.png",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9bce842cd4c_1788595844.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69e48e7a17886_1776586362.webp",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9be95a02e04_1788602714.png",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9be95a02e04_1788602714.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69e4ba1f27925_1776597535.jpg",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9bed05e64fa_1788603653.jpg",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9bed05e64fa_1788603653.jpg",
+      "type": "image/jpeg",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69e4ba4b4ff7e_1776597579.png",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9bed186a03f_1788603672.png",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9bed186a03f_1788603672.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69e4ba71bfb09_1776597617.png",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9bed7d2f5dc_1788603773.png",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9bed7d2f5dc_1788603773.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69e4ba9d88080_1776597661.png",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9c4adbe3c84_1788627675.png",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9c4adbe3c84_1788627675.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69e4babb04063_1776597691.webp",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9c4c19b181d_1788627993.webp",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9c4c19b181d_1788627993.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69ece295d7151_1777132181.webp",
-      "status": 404
+      "url": "https://api.couponpush.com/uploads/stores/store_6a9fd4abf4049_1788859563.jpg",
+      "status": 200,
+      "final_url": "https://api.couponpush.com/uploads/stores/store_6a9fd4abf4049_1788859563.jpg",
+      "type": "image/jpeg",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69f3495629f0d_1777551702.webp",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/amazon-mark.svg",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/amazon-mark.svg",
+      "type": "image/svg+xml",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69f3497c6747c_1777551740.webp",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/face-wash.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/face-wash.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69f746d35bb6a_1777813203.webp",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/festival-banner.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/festival-banner.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69fac7d6a2612_1778042838.jpg",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/laptop.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/laptop.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69ff7718e8028_1778349848.png",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/oneplus.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/oneplus.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69ff7723a24bc_1778349859.png",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/serum.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/serum.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_69ff772dccd8c_1778349869.png",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/speaker.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/speaker.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://api.couponpush.com/uploads/stores/store_6a412f82d98ce_1782656898.png",
-      "status": 404
+      "url": "https://couponpush.com/assets/festival-2026/tv.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/tv.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/festival-2026/washer.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/washer.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/festival-2026/watch.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/festival-2026/watch.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-1200.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-1200.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-1800.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-1800.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-480.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-480.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-800.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/3580e7c1fac367ab-800.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-1200.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-1200.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-1774.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-1774.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-480.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-480.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-800.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/36f4b45cb0f41879-800.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/388a348def5fa498-1200.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/388a348def5fa498-1200.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/388a348def5fa498-1774.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/388a348def5fa498-1774.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/388a348def5fa498-480.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/388a348def5fa498-480.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/hero/388a348def5fa498-800.webp",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/hero/388a348def5fa498-800.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://couponpush.com/assets/home-ui/amazon-round.png",
+      "status": 200,
+      "final_url": "https://couponpush.com/assets/home-ui/amazon-round.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
       "url": "https://couponpush.com/assets/home-ui/logo-transparent.png",
       "status": 200,
       "final_url": "https://couponpush.com/assets/home-ui/logo-transparent.png",
       "type": "image/png",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://couponpush.com/assets/home-ui/newsletter-percent.png",
+      "url": "https://couponpush.com/blog/assets/images/cetaphil-cleanser-comparison.png",
       "status": 200,
-      "final_url": "https://couponpush.com/assets/home-ui/newsletter-percent.png",
+      "final_url": "https://couponpush.com/blog/assets/images/cetaphil-cleanser-comparison.png",
       "type": "image/png",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://couponpush.com/assets/home-ui/stores-shopping-creative.webp",
+      "url": "https://couponpush.com/blog/assets/images/cetaphil-gentle-cleanser-review.png",
       "status": 200,
-      "final_url": "https://couponpush.com/assets/home-ui/stores-shopping-creative.webp",
-      "type": "image/webp",
-      "x_robots_tag": ""
+      "final_url": "https://couponpush.com/blog/assets/images/cetaphil-gentle-cleanser-review.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
       "url": "https://couponpush.com/blog/assets/images/couponpush-logo.png",
       "status": 200,
       "final_url": "https://couponpush.com/blog/assets/images/couponpush-logo.png",
       "type": "image/png",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://couponpush.com/blog/assets/images/couponpush-shopping-desk.webp",
+      "url": "https://couponpush.com/placeholder-deal.png",
       "status": 200,
-      "final_url": "https://couponpush.com/blog/assets/images/couponpush-shopping-desk.webp",
-      "type": "image/webp",
-      "x_robots_tag": ""
+      "final_url": "https://couponpush.com/placeholder-deal.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
       "url": "https://couponpush.com/placeholder-store.png",
       "status": 200,
       "final_url": "https://couponpush.com/placeholder-store.png",
       "type": "image/png",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://m.media-amazon.com/images/G/31/Prime_Day/2026/pdp/PD26_Logo._CB563229066_.png",
-      "status": 404
-    },
-    {
-      "url": "https://media.couponpush.com/uploads/coupons/coupon_1769884479_697e4b3fe6395.jpg",
-      "status": 404
-    },
-    {
-      "url": "https://media.couponpush.com/uploads/coupons/coupon_1773771453_69b99abd3261e.webp",
-      "status": 404
+      "url": "https://media.couponpush.com/uploads/coupons/coupon_1777702591_69f596bfba40d.jpg",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/coupons/coupon_1777702591_69f596bfba40d.jpg",
+      "type": "image/jpeg",
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
       "url": "https://media.couponpush.com/uploads/coupons/coupon_1778391224_6a0018b82d243.jpg",
       "status": 200,
       "final_url": "https://media.couponpush.com/uploads/coupons/coupon_1778391224_6a0018b82d243.jpg",
       "type": "image/jpeg",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
       "url": "https://media.couponpush.com/uploads/coupons/coupon_1778391259_6a0018db86bac.jpg",
       "status": 200,
       "final_url": "https://media.couponpush.com/uploads/coupons/coupon_1778391259_6a0018db86bac.jpg",
       "type": "image/jpeg",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
       "url": "https://media.couponpush.com/uploads/coupons/coupon_1778393571_6a0021e3aedf0.jpg",
       "status": 200,
       "final_url": "https://media.couponpush.com/uploads/coupons/coupon_1778393571_6a0021e3aedf0.jpg",
       "type": "image/jpeg",
-      "x_robots_tag": ""
-    },
-    {
-      "url": "https://media.couponpush.com/uploads/deals/deal_695bf1db04cdd_1767633371.webp",
-      "status": 404
-    },
-    {
-      "url": "https://media.couponpush.com/uploads/deals/deal_696693aa1d955_1768330154.webp",
-      "status": 404
-    },
-    {
-      "url": "https://media.couponpush.com/uploads/deals/deal_69830bc52f7c9_1770195909.jpg",
-      "status": 404
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
       "url": "https://media.couponpush.com/uploads/deals/deal_69ff7838dd048_1778350136.png",
       "status": 200,
       "final_url": "https://media.couponpush.com/uploads/deals/deal_69ff7838dd048_1778350136.png",
       "type": "image/png",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://media.couponpush.com/uploads/hero/hero_1778337694_69ff479ef410e.png",
+      "url": "https://media.couponpush.com/uploads/stores/dominos-store.svg",
       "status": 200,
-      "final_url": "https://media.couponpush.com/uploads/hero/hero_1778337694_69ff479ef410e.png",
+      "final_url": "https://media.couponpush.com/uploads/stores/dominos-store.svg",
+      "type": "image/svg+xml",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_69e4ba1f27925_1776597535.jpg",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_69e4ba1f27925_1776597535.jpg",
+      "type": "image/jpeg",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_69e4ba9d88080_1776597661.png",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_69e4ba9d88080_1776597661.png",
       "type": "image/png",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://media.couponpush.com/uploads/hero/hero_1778395358_6a0028deb0a1c.webp",
+      "url": "https://media.couponpush.com/uploads/stores/store_69e4babb04063_1776597691.webp",
       "status": 200,
-      "final_url": "https://media.couponpush.com/uploads/hero/hero_1778395358_6a0028deb0a1c.webp",
+      "final_url": "https://media.couponpush.com/uploads/stores/store_69e4babb04063_1776597691.webp",
       "type": "image/webp",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
     },
     {
-      "url": "https://media.couponpush.com/uploads/hero/hero_1779522607_6a115c2f1531e.png",
+      "url": "https://media.couponpush.com/uploads/stores/store_69f3495629f0d_1777551702.webp",
       "status": 200,
-      "final_url": "https://media.couponpush.com/uploads/hero/hero_1779522607_6a115c2f1531e.png",
+      "final_url": "https://media.couponpush.com/uploads/stores/store_69f3495629f0d_1777551702.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_69ff7718e8028_1778349848.png",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_69ff7718e8028_1778349848.png",
       "type": "image/png",
-      "x_robots_tag": ""
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_69ff7723a24bc_1778349859.png",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_69ff7723a24bc_1778349859.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_6a412f82d98ce_1782656898.png",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_6a412f82d98ce_1782656898.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_6a6a30294f74d_1785344041.webp",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_6a6a30294f74d_1785344041.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_6a6a3066c4767_1785344102.jpg",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_6a6a3066c4767_1785344102.jpg",
+      "type": "image/jpeg",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_6a6a30f387cdf_1785344243.png",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_6a6a30f387cdf_1785344243.png",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://media.couponpush.com/uploads/stores/store_6a6a3146661b1_1785344326.webp",
+      "status": 200,
+      "final_url": "https://media.couponpush.com/uploads/stores/store_6a6a3146661b1_1785344326.webp",
+      "type": "image/webp",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://thedeconstruct.in/cdn/shop/files/Untitled-1GS_50G.webp?v=1780469745&width=1100",
+      "status": 200,
+      "final_url": "https://thedeconstruct.in/cdn/shop/files/Untitled-1GS_50G.webp?v=1780469745&width=1100",
+      "type": "image/jpeg",
+      "x_robots_tag": "",
+      "link_header": ""
+    },
+    {
+      "url": "https://www.dotandkey.com/cdn/shop/files/image_722_a1723890-c0c5-448c-8596-2c1a83fa8230.png?format=webp&quality=80&v=1771587280&width=1440",
+      "status": 200,
+      "final_url": "https://www.dotandkey.com/cdn/shop/files/image_722_a1723890-c0c5-448c-8596-2c1a83fa8230.png?format=webp&quality=80&v=1771587280&width=1440",
+      "type": "image/png",
+      "x_robots_tag": "",
+      "link_header": ""
     }
-  ]
+  ],
+  "metadata_issues": [],
+  "page_issues": [],
+  "image_issues": []
 }

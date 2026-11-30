@@ -1,0 +1,18 @@
+{
+  "retrieved_on": "2026-10-21",
+  "market": "India",
+  "source": "Semrush API",
+  "limitations": "Third-party estimates, not Google Search Console. Underlying data snapshot date not exposed. A missing keyword row does not mean zero searches.",
+  "data": "Keyword;Position;Search Volume;Url;Traffic;Keyword Difficulty\ncetaphil coupon code;70;880;https://couponpush.com/;0;17.00\ncetaphil discount code;75;320;https://couponpush.com/;0;16.00\namazon coupon code for headphones;83;110;https://couponpush.com/store/amazon/;0;27.00\n",
+  "metadata": {
+    "format": "csv",
+    "pagination": {
+      "limit": 30,
+      "sort": "position_asc"
+    },
+    "url": "https://www.semrush.com/analytics/organic/positions/?db=in&display_limit=30&display_sort=position_asc&export_columns=keyword%2Cposition%2Cvolume%2Curl%2Ctraffic%2Ckeyword_difficulty&q=couponpush.com",
+    "usage": {
+      "api_units": 30
+    }
+  }
+}

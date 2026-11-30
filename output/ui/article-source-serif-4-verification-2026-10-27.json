@@ -1,0 +1,154 @@
+[
+  {
+    "width": 1440,
+    "route": "/blog/top-5-power-bank-deals-india",
+    "body": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "paragraph": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "heading": {
+      "family": "\"Clash Display\", Satoshi, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+      "size": "57.6px",
+      "lineHeight": "61.056px"
+    },
+    "header": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "footer": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "overflow": false,
+    "renderedFonts": [
+      {
+        "familyName": "Source Serif 4",
+        "postScriptName": "Source-Serif-4-14pt",
+        "isCustomFont": true,
+        "glyphCount": 302
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/blog/articles/myntra-first-order-coupon/",
+    "body": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "paragraph": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "heading": {
+      "family": "\"Clash Display\", Satoshi, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+      "size": "57.6px",
+      "lineHeight": "61.056px"
+    },
+    "header": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "footer": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "overflow": false,
+    "renderedFonts": [
+      {
+        "familyName": "Source Serif 4",
+        "postScriptName": "Source-Serif-4-14pt",
+        "isCustomFont": true,
+        "glyphCount": 230
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/blog/top-5-power-bank-deals-india",
+    "body": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "paragraph": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "heading": {
+      "family": "\"Clash Display\", Satoshi, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+      "size": "36.8px",
+      "lineHeight": "39.008px"
+    },
+    "header": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "footer": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "overflow": false,
+    "renderedFonts": [
+      {
+        "familyName": "Source Serif 4",
+        "postScriptName": "Source-Serif-4-14pt",
+        "isCustomFont": true,
+        "glyphCount": 298
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/blog/articles/myntra-first-order-coupon/",
+    "body": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "paragraph": {
+      "family": "\"Source Serif 4\", Georgia, serif",
+      "size": "18px",
+      "lineHeight": "30.6px"
+    },
+    "heading": {
+      "family": "\"Clash Display\", Satoshi, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+      "size": "36.8px",
+      "lineHeight": "39.008px"
+    },
+    "header": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "footer": {
+      "family": "Satoshi, sans-serif",
+      "size": "16px",
+      "lineHeight": "25.6px"
+    },
+    "overflow": false,
+    "renderedFonts": [
+      {
+        "familyName": "Source Serif 4",
+        "postScriptName": "Source-Serif-4-14pt",
+        "isCustomFont": true,
+        "glyphCount": 227
+      }
+    ]
+  }
+]

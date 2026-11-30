@@ -1,0 +1,14 @@
+{
+  "passed": 7,
+  "tests": [
+    "Empty and one-character queries show guidance without a request",
+    "Trimmed URL queries, result counts, native GET form and loading state",
+    "Result filters, clear input, code and deal actions preserve offer selection",
+    "Empty result type can recover to all results; no matches has browsing paths",
+    "Network errors provide a working retry and clear stale results",
+    "A late response from the previous query cannot overwrite current results",
+    "Long URL queries are bounded to the form limit"
+  ],
+  "verifiedAt": "2026-10-21T07:20:21.842Z",
+  "note": "React component interaction tests; no browser or viewport rendering was available."
+}

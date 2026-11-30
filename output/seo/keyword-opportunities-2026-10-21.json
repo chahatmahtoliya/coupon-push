@@ -1,0 +1,14 @@
+{
+  "retrieved_on": "2026-10-21",
+  "market": "India",
+  "source": "Semrush API",
+  "limitations": "Third-party estimates, not Google Search Console. Underlying data snapshot date not exposed. A missing keyword row does not mean zero searches.",
+  "data": "Keyword;Search Volume;Keyword Difficulty Index;Intent\ndeconstruct coupon code;1900;16;3\nsnitch coupon code;2900;14;3\nplum coupon code;2400;29;3\npilgrim coupon code;880;16;3\nnewme coupon code;1900;17;3\nporter coupon code;8100;18;3\nabhibus coupon code;33100;40;3\nhostinger coupon code;18100;53;3\nredbus coupon code;33100;37;3\nblinkit coupon code;1900;25;3\nfirst order coupon code;590;30;3\n",
+  "metadata": {
+    "format": "csv",
+    "url": "https://www.semrush.com/analytics/keywordoverview/?db=in&export_columns=keyword%2Cvolume%2Ckeyword_difficulty%2Cintent&q=deconstruct+coupon+code%3Bsnitch+coupon+code%3Bfoxtale+coupon+code%3Bhyphen+coupon+code%3Bplum+coupon+code%3Bpilgrim+coupon+code%3Bnewme+coupon+code%3Bporter+coupon+code%3Babhibus+coupon+code%3Bhostinger+coupon+code%3Bredbus+coupon+code%3Bblinkit+coupon+code%3Bfirst+order+coupon+code",
+    "usage": {
+      "api_units": 140
+    }
+  }
+}

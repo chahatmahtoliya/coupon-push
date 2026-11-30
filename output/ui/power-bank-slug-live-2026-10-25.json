@@ -1,0 +1,43 @@
+{
+  "status": "live_verified",
+  "commit": "693fce08800b51ebb3cb2bd213c2b5bedd287f18",
+  "verified_at": "2026-10-25T09:23:54.900115+00:00",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "impact_verification_in_head": true
+    },
+    {
+      "path": "/Power-Bank-Deals/",
+      "status": 200,
+      "canonical": "https://couponpush.com/Power-Bank-Deals/",
+      "keyword": "Power Bank Deals"
+    },
+    {
+      "path": "/category/power-banks/",
+      "status": 301,
+      "location": "https://couponpush.com/Power-Bank-Deals/"
+    },
+    {
+      "path": "/power-bank-deals/",
+      "status": 301,
+      "location": "https://couponpush.com/Power-Bank-Deals/"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "new_url_in_sitemap": true
+    },
+    {
+      "path": "/categories/",
+      "status": 200,
+      "new_internal_links": true
+    },
+    {
+      "path": "/blog/top-5-power-bank-deals-india",
+      "status": 200,
+      "new_internal_links": true
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "php_render_checks": [
+    {
+      "page": "partners",
+      "scenario": "empty catalog",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "page": "coupons",
+      "scenario": "empty catalog",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "page": "bulk-import",
+      "scenario": "empty catalog",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "page": "stores",
+      "scenario": "empty catalog",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "page": "bulk-import-stores",
+      "scenario": "empty catalog",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "page": "partners",
+      "scenario": "includes/partners.php",
+      "status": 503,
+      "pass": true
+    },
+    {
+      "page": "coupons",
+      "scenario": "includes/festival-store-fields.php",
+      "status": 503,
+      "pass": true
+    },
+    {
+      "page": "bulk-import",
+      "scenario": "admin/includes/coupon-import.php",
+      "status": 503,
+      "pass": true
+    },
+    {
+      "page": "coupons",
+      "scenario": "exception",
+      "status": 500,
+      "pass": true
+    }
+  ],
+  "csv_validation": "1697 rows passed PHP import validation",
+  "limitations": [
+    "Rendered using an isolated fixture with an empty SQLite catalog; production database and authenticated live pages were not accessed.",
+    "No connected browser was available for visual desktop/mobile verification."
+  ],
+  "navigation_checks": "passed",
+  "css_parse": "passed",
+  "javascript_syntax": "passed",
+  "php_syntax": "all admin PHP files passed",
+  "visual_inspection": "unavailable: no connected browser",
+  "deployed": false
+}

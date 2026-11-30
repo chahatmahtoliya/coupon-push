@@ -77,7 +77,7 @@ function normalizeAssetUrl(value: string): string {
             const url = new URL(value);
             // The hero API resolves newly uploaded files on its own host.
             // Do not redirect these to the separate legacy media storage.
-            if (url.hostname === 'api.couponpush.com' && (url.pathname.startsWith('/uploads/hero/') || url.pathname.startsWith('/uploads/partners/'))) {
+            if (url.hostname === 'api.couponpush.com' && (url.pathname.startsWith('/uploads/hero/') || url.pathname.startsWith('/uploads/partners/') || url.pathname.startsWith('/uploads/stores/'))) {
                 return value;
             }
             if (['couponpush.com', 'www.couponpush.com', 'api.couponpush.com'].includes(url.hostname)
@@ -172,6 +172,8 @@ export const couponsApi = {
     getByIdFresh: (id: number) => fetchApi<Coupon>(`/coupon.php?id=${id}`, true),
     getFeatured: (limit = 8) => fetchApi<Coupon[]>(`/coupons.php?featured=1&limit=${limit}`),
     getFeaturedFresh: (limit = 8) => fetchApi<Coupon[]>(`/coupons.php?featured=1&limit=${limit}`, true),
+    // Default API order: featured first, then most clicked. Used for the homepage deal pool.
+    getPopularFresh: (limit = 500) => fetchApi<Coupon[]>(`/coupons.php?limit=${limit}`, true),
     getLatest: (limit = 12) => fetchApi<Coupon[]>(`/coupons.php?latest=1&limit=${limit}`),
     getLatestFresh: (limit = 12) => fetchApi<Coupon[]>(`/coupons.php?latest=1&limit=${limit}`, true),
     getByStore: (storeId: number) => fetchApi<Coupon[]>(`/coupons.php?store_id=${storeId}`),
@@ -180,9 +182,9 @@ export const couponsApi = {
     getByStoreSlugFresh: (slug: string, limit = 12, latest = false) =>
         fetchApi<Coupon[]>(`/coupons.php?store_slug=${encodeURIComponent(slug)}&limit=${limit}${latest ? '&latest=1' : ''}`, true),
     getByCategory: (categorySlug: string) =>
-        fetchApi<Coupon[]>(`/coupons.php?category=${encodeURIComponent(categorySlug)}`),
-    getByCategoryFresh: (categorySlug: string, limit?: number) =>
-        fetchApi<Coupon[]>(`/coupons.php?category=${encodeURIComponent(categorySlug)}${limit ? `&limit=${limit}` : ''}`, true),
+        fetchApi<Coupon[]>(`/coupons.php?category=${encodeURIComponent(categorySlug)}&limit=500`),
+    getByCategoryFresh: (categorySlug: string, limit = 500) =>
+        fetchApi<Coupon[]>(`/coupons.php?category=${encodeURIComponent(categorySlug)}&limit=${limit}`, true),
 };
 
 export const categoriesApi = {

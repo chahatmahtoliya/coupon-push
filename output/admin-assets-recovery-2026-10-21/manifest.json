@@ -1,0 +1,142 @@
+{
+  "revision": "05952fed8480e7fd317a6687158935d5329ec4b6",
+  "source": "Committed repository snapshot, with configured Search Console PHP page from the working tree",
+  "not_a_hosting_backup": true,
+  "archives": {
+    "admin-contents.zip": {
+      "extract_inside": "admin/",
+      "files": [
+        {
+          "path": "bulk-import.php",
+          "bytes": 19503,
+          "sha256": "32a1af3b3303bca4c85ca877ae6d4e8a6d451e287c81f3eca1402c382e1d7009"
+        },
+        {
+          "path": "categories.php",
+          "bytes": 9875,
+          "sha256": "10cbc34c47197d4892e1f00cf68dceabb739e07a5475b5326dadd1df73cd38c5"
+        },
+        {
+          "path": "coupons.php",
+          "bytes": 22337,
+          "sha256": "c6a089b2802750c600a1895518b6cd0aa45244ee1e61462c39ada9523f2c8a2d"
+        },
+        {
+          "path": "deals.php",
+          "bytes": 14397,
+          "sha256": "a20f9d24743aed05576450c2b1d4337183e51132404b63db81dcd750f37c9fc0"
+        },
+        {
+          "path": "hero-slides.php",
+          "bytes": 10223,
+          "sha256": "67b427fdb9089bd8f5c3ce8ab02ff4da7fc869e5952a968106d57a7eb9fe821a"
+        },
+        {
+          "path": "includes/admin-footer.php",
+          "bytes": 344,
+          "sha256": "e5f402460de09a20ed59d2e7122703386e442ea027e75f3cd6516155630c79be"
+        },
+        {
+          "path": "includes/admin-header.php",
+          "bytes": 14136,
+          "sha256": "a1ee8619abd873b354abeee883b95e15f7d958d9026280c8edd5892cd0e19daf"
+        },
+        {
+          "path": "index.php",
+          "bytes": 9655,
+          "sha256": "d0806deeccf543d132d9a5ff4db3573a6ce853141b9ff2c5a88cf7d04b253b2b"
+        },
+        {
+          "path": "login.php",
+          "bytes": 6504,
+          "sha256": "dfdddb99030b2c8a4646a2ff43976f4a0bd43413d9f0081a72343eebec2f6405"
+        },
+        {
+          "path": "logout.php",
+          "bytes": 211,
+          "sha256": "5ece3c88c8fd754e708c82e8dbdbcbd41f6936b0ecc2274b1ef6ba71e3b8015b"
+        },
+        {
+          "path": "messages.php",
+          "bytes": 5296,
+          "sha256": "46a2c2c468e35f5be94f2ab2f5a55f27e04bcaf95f3b9db851b6e80ac21d76ca"
+        },
+        {
+          "path": "partners.php",
+          "bytes": 12039,
+          "sha256": "5068bc4b63e35f0d4befb83277c907f9b698f23cb069f0ba0ace8090debce5a8"
+        },
+        {
+          "path": "search-console.php",
+          "bytes": 5797,
+          "sha256": "db6eb2fe1702137abb231db480e282bef8eca244180efd390cbf59b7f794e4c5"
+        },
+        {
+          "path": "seasonal-offers.php",
+          "bytes": 17560,
+          "sha256": "adff701f3ee0b646e362559dd1de479f04862ae988bcb469f59022dd9cfa8c76"
+        },
+        {
+          "path": "settings.php",
+          "bytes": 7950,
+          "sha256": "0e4af9caee5e69d5f621279a195bacc89ebe3e83e7708f64a000169ccc42ea79"
+        },
+        {
+          "path": "stores.php",
+          "bytes": 18410,
+          "sha256": "f5b7f118b908082575c7a53803ff37bfbb4d44da45f21fb9a0433f55dc79787e"
+        },
+        {
+          "path": "subscribers.php",
+          "bytes": 2825,
+          "sha256": "f69e03e1d8538bbfca99648f42f8abb99082d09f4fa2897c15b98b1add0f13ad"
+        },
+        {
+          "path": "templates/coupon-import-template.csv",
+          "bytes": 470,
+          "sha256": "5f705fe07264117c9310f9ef0b756a3433e78b80455917f2f45eb87ace0e09d4"
+        }
+      ]
+    },
+    "assets-contents.zip": {
+      "extract_inside": "assets/",
+      "files": [
+        {
+          "path": "css/admin.css",
+          "bytes": 10073,
+          "sha256": "64cce8c36d025e22b68dd9debec8d111cc78668718621383acded339f78cd9ca"
+        },
+        {
+          "path": "css/style.css",
+          "bytes": 66846,
+          "sha256": "06c5346e0983b1ea35efe4352f5d47f005badca9ed2c46bd67d775ec8839c157"
+        },
+        {
+          "path": "images/amzn_p.png",
+          "bytes": 225774,
+          "sha256": "adb7f55f291f79b8e1a313b7410b0bad2480c2a729c2940350d4400e187baa40"
+        },
+        {
+          "path": "images/logo.png",
+          "bytes": 154972,
+          "sha256": "1ed40a428322b8c33dda1b5b2e8e04ca647b0da12bf7eaa4927a6b5e28207759"
+        },
+        {
+          "path": "js/admin.js",
+          "bytes": 3599,
+          "sha256": "d6f03a47334371cbc0f0405658e813c45750370b90b00a88c1ab62ae046af66d"
+        },
+        {
+          "path": "js/main.js",
+          "bytes": 9430,
+          "sha256": "a1364707242b13047bc52c14d5a7e40a0f7052099e4e63ee4a16faa52aa353bf"
+        },
+        {
+          "path": "js/search-console.js",
+          "bytes": 9340,
+          "sha256": "89cf4e85f5028dccd16cdb4b282773e0ad561c4408389c39291549710db643ab"
+        }
+      ]
+    }
+  }
+}

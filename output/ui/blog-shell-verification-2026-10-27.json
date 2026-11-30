@@ -1,0 +1,134 @@
+[
+  {
+    "width": 1440,
+    "route": "/",
+    "headerHeight": 73,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "318.891px 178.594px 242.359px 306.141px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 1440,
+    "route": "/blog/",
+    "headerHeight": 73,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "318.891px 178.594px 242.359px 306.141px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 1440,
+    "route": "/blog/top-5-power-bank-deals-india",
+    "headerHeight": 73,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "318.891px 178.594px 242.359px 306.141px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 1440,
+    "route": "/blog/articles/myntra-first-order-coupon/",
+    "headerHeight": 73,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "318.891px 178.594px 242.359px 306.141px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 900,
+    "route": "/",
+    "headerHeight": 59,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "201.828px 113.016px 153.391px 193.75px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 900,
+    "route": "/blog/",
+    "headerHeight": 59,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "201.828px 113.016px 153.391px 193.75px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 900,
+    "route": "/blog/top-5-power-bank-deals-india",
+    "headerHeight": 59,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "201.828px 113.016px 153.391px 193.75px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 900,
+    "route": "/blog/articles/myntra-first-order-coupon/",
+    "headerHeight": 59,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 140,
+    "footerColumns": "201.828px 113.016px 153.391px 193.75px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "headerHeight": 63,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 128,
+    "footerColumns": "362px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 390,
+    "route": "/blog/",
+    "headerHeight": 63,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 128,
+    "footerColumns": "362px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 390,
+    "route": "/blog/top-5-power-bank-deals-india",
+    "headerHeight": 63,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 128,
+    "footerColumns": "362px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  },
+  {
+    "width": 390,
+    "route": "/blog/articles/myntra-first-order-coupon/",
+    "headerHeight": 63,
+    "headerBackground": "rgb(255, 255, 255)",
+    "logoWidth": 128,
+    "footerColumns": "362px",
+    "footerBackground": "rgb(7, 21, 38)",
+    "overflow": false,
+    "underlinedFooterLinks": 0
+  }
+]

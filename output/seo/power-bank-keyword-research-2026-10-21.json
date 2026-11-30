@@ -1,0 +1,46 @@
+{
+  "retrieved_on": "2026-10-21",
+  "market": "India",
+  "source": "Semrush connected API",
+  "reported_data_month": "2026-09 (phrase_all)",
+  "limitations": [
+    "Third-party keyword estimates, not measured CouponPush demand or a traffic forecast.",
+    "India phrase_organic result returned mostly UK/Ireland URLs despite database=in; do not use its positions as verified India competitors.",
+    "Head-term reported volume greatly exceeds power bank and power bank offers; independently validate geography, trend and query intent before scaling.",
+    "Batch keyword rows do not expose their underlying data month; a missing row is not zero volume.",
+    "Local snapshot inventory is not verified live inventory."
+  ],
+  "all_regions": {
+    "data": "Date;Database;Keyword;Search Volume;Keyword Difficulty Index\n202609;ae;power bank deals;50;15\n202609;al;power bank deals;0;0\n202609;ao;power bank deals;0;0\n202609;ar;power bank deals;0;0\n202609;at;power bank deals;10;0\n202609;au;power bank deals;50;0\n202609;ba;power bank deals;0;0\n202609;bd;power bank deals;210;0\n202609;be;power bank deals;20;0\n202609;br;power bank deals;20;0\n202609;ca;power bank deals;40;0\n202609;co;power bank deals;0;0\n202609;de;power bank deals;20;0\n202609;dk;power bank deals;10;0\n202609;dz;power bank deals;0;0\n202609;eg;power bank deals;10;0\n202609;es;power bank deals;20;0\n202609;fr;power bank deals;30;0\n202609;gr;power bank deals;0;0\n202609;hu;power bank deals;0;0\n202609;ie;power bank deals;10;0\n202609;il;power bank deals;0;0\n202609;in;power bank deals;2240000;26\n202609;it;power bank deals;20;0\n202609;kr;power bank deals;0;0\n202609;lk;power bank deals;10;0\n202609;ma;power bank deals;0;0\n202609;mx;power bank deals;10;0\n202609;my;power bank deals;10;0\n202609;nl;power bank deals;110;29\n202609;np;power bank deals;0;0\n202609;nz;power bank deals;10;0\n202609;pk;power bank deals;50;17\n202609;pl;power bank deals;50;53\n202609;pt;power bank deals;10;0\n202609;qa;power bank deals;10;0\n202609;ro;power bank deals;0;0\n202609;ru;power bank deals;10;0\n202609;se;power bank deals;10;0\n202609;sg;power bank deals;40;22\n202609;th;power bank deals;30;44\n202609;tr;power bank deals;0;0\n202609;tw;power bank deals;10;0\n202609;ua;power bank deals;0;0\n202609;uk;power bank deals;110;41\n202609;us;power bank deals;210;45\n202609;ve;power bank deals;0;0\n202609;vn;power bank deals;10;0\n",
+    "metadata": {
+      "format": "csv",
+      "url": "https://www.semrush.com/analytics/keywordoverview/?export_columns=date%2Cdatabase%2Ckeyword%2Cvolume%2Ckeyword_difficulty&q=power+bank+deals",
+      "usage": {
+        "api_units": 620
+      }
+    }
+  },
+  "india_keyword_batch": {
+    "data": "Keyword;Search Volume;Keyword Difficulty Index;Intent\npower bank deals;2240000;26;\npower bank;246000;38;\npower banks;246000;38;\npower bank offers;480;39;0\npower bank under 1000;2400;37;0\npower bank under 2000;320;37;0\n20000mah power bank;9900;40;\n10000mah power bank;4400;21;1,0\nmagsafe power bank;60500;43;1,0\nfast charging power bank;8100;25;0\nambrane power bank;60500;45;1,3\nanker power bank;27100;32;3\nmi power bank;22200;40;1,3\namazon power bank deals;880;33;1,3\n",
+    "metadata": {
+      "format": "csv",
+      "url": "https://www.semrush.com/analytics/keywordoverview/?db=in&export_columns=keyword%2Cvolume%2Ckeyword_difficulty%2Cintent&q=power+bank+deals%3Bpower+bank%3Bpower+banks%3Bpower+bank+offers%3Bpower+bank+under+1000%3Bpower+bank+under+2000%3B20000mah+power+bank%3B10000mah+power+bank%3Bmagsafe+power+bank%3Bfast+charging+power+bank%3Bambrane+power+bank%3Banker+power+bank%3Bmi+power+bank%3Bamazon+power+bank+deals%3Bflipkart+power+bank+offers",
+      "usage": {
+        "api_units": 140
+      }
+    }
+  },
+  "unreliable_india_serp": {
+    "data": "Position;Domain;Url\n1;www.amazon.co.uk;https://www.amazon.co.uk/power-bank/s?k=power+bank\n2;www.currys.ie;https://www.currys.ie/phones/mobile-phone-accessories/mobile-phone-accessories/powerbanks\n3;www.harveynorman.ie;https://www.harveynorman.ie/collections/power-banks\n4;powerbanks.ie;https://powerbanks.ie/\n5;www.getlocal.ie;https://www.getlocal.ie/browse-category/electronics-accessories/all/ireland?q=portable-power-bank\n6;www.heavins.ie;https://www.heavins.ie/collections/anker\n7;www.did.ie;https://www.did.ie/collections/power-banks\n8;www.expert.ie;https://www.expert.ie/technology/mobile-accessories/powerbanks/\n9;www.youtube.com;https://www.youtube.com/watch?v=HgpSMry1n9Y\n10;www.wired.com;https://www.wired.com/story/power-banks-prime-big-deal-days-2025-1/\n",
+    "metadata": {
+      "format": "csv",
+      "pagination": {
+        "limit": 10
+      },
+      "url": "https://www.semrush.com/analytics/keywordoverview/?db=in&display_limit=10&export_columns=position%2Cdomain%2Curl&q=power+bank+deals",
+      "usage": {
+        "api_units": 100
+      }
+    }
+  }
+}

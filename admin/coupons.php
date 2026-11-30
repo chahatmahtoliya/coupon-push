@@ -6,6 +6,7 @@
 
 $pageTitle = 'Manage Coupons';
 require_once 'includes/admin-header.php';
+require_once dirname(__DIR__) . '/includes/festival-store-fields.php';
 
 $action = $_GET['action'] ?? 'list';
 $id = intval($_GET['id'] ?? 0);
@@ -16,6 +17,8 @@ $categories = db()->fetchAll("SELECT id, name FROM categories WHERE status = 1 O
 
 // Handle form submissions
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if (!verifyCSRFToken($_POST[CSRF_TOKEN_NAME] ?? '')) { setFlash('error', 'Your session token expired. Please try again.'); redirect(SITE_URL . '/admin/coupons.php'); }
+    try { $festivalData = festivalFields($_POST, 'coupons'); } catch (InvalidArgumentException $error) { setFlash('error', $error->getMessage()); redirect(SITE_URL . '/admin/coupons.php'); }
     // Handle image upload
     $uploadedImage = '';
     if (!empty($_FILES['image_file']['name'])) {
@@ -62,12 +65,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'status' => isset($_POST['status']) ? 1 : 0
     ];
 
+    $data = array_merge($data, $festivalData);
+
     if ($action === 'add') {
         $result = db()->insert(
             "INSERT INTO coupons (title, description, code, coupon_type, discount_type, discount_value, 
              original_price, sale_price, store_id, category_id, affiliate_link, image, terms_conditions, 
-             start_date, expiry_date, is_featured, is_verified, is_exclusive, status) 
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+             start_date, expiry_date, is_featured, is_verified, is_exclusive, status, brand, coupon_label, includes_bank_offer, source_url, checked_at, verification_method)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             array_values($data)
         );
 
@@ -82,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             "UPDATE coupons SET title = ?, description = ?, code = ?, coupon_type = ?, 
              discount_type = ?, discount_value = ?, original_price = ?, sale_price = ?,
              store_id = ?, category_id = ?, affiliate_link = ?, image = ?, terms_conditions = ?, 
-             start_date = ?, expiry_date = ?, is_featured = ?, is_verified = ?, is_exclusive = ?, status = ? 
+             start_date = ?, expiry_date = ?, is_featured = ?, is_verified = ?, is_exclusive = ?, status = ?, brand = ?, coupon_label = ?, includes_bank_offer = ?, source_url = ?, checked_at = ?, verification_method = ?
              WHERE id = ?",
             [...array_values($data), $id]
         );
@@ -156,6 +161,9 @@ if ($action === 'edit' && $id > 0) {
                         ORDER BY c.created_at DESC
                     ");
 
+                        if (!$coupons): ?>
+                            <tr><td colspan="9" class="admin-empty-cell"><strong>No coupons yet</strong>Add a coupon or import a CSV to start building your catalog.</td></tr>
+                        <?php endif;
                         foreach ($coupons as $c):
                         ?>
                             <tr>
@@ -223,6 +231,7 @@ if ($action === 'edit' && $id > 0) {
     <div class="card">
         <div class="card-body">
             <form method="POST" action="" enctype="multipart/form-data">
+                <?php echo csrfField(); ?>
                 <div class="row g-4">
                     <div class="col-md-8">
                         <div class="mb-3">
@@ -330,6 +339,7 @@ if ($action === 'edit' && $id > 0) {
                         </div>
 
                         <div class="mb-3">
+                            <?php require __DIR__ . '/includes/festival-coupon-form.php'; ?>
                             <label class="form-label">Terms & Conditions</label>
                             <textarea name="terms_conditions" class="form-control" rows="2"><?php echo sanitize($coupon['terms_conditions'] ?? ''); ?></textarea>
                         </div>

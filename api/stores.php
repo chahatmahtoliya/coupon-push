@@ -51,6 +51,7 @@ try {
             'id' => (int)$store['id'],
             'partner_revision' => isset($store['partner_revision']) ? (int)$store['partner_revision'] : null,
             'name' => $store['name'],
+            'page_template' => $store['page_template'] ?? 'standard',
             'slug' => $store['slug'],
             'logo' => getStoreLogoUrl($store['logo']),
             'website_url' => $store['website_url'],

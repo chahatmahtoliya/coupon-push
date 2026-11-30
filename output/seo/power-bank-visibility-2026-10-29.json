@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-10-29",
+  "page": "https://couponpush.com/Power-Bank-Deals/",
+  "semrush": {
+    "pageKeywords": {
+      "status": "no_data"
+    },
+    "domainPowerBankKeywords": {
+      "status": "no_data"
+    },
+    "backlinks": {
+      "data": "ascore;total;domains_num;follows_num\n2;3057;1397;2806\n",
+      "metadata": {
+        "format": "csv",
+        "url": "https://www.semrush.com/analytics/backlinks/overview/?export_columns=authority_score%2Ctotal%2Cdomains_num%2Cfollows_num&q=couponpush.com&searchType=root_domain",
+        "usage": {
+          "api_units": 240
+        }
+      }
+    },
+    "serp": {
+      "data": "Position;Domain;Url\n1;www.amazon.co.uk;https://www.amazon.co.uk/power-bank/s?k=power+bank\n2;www.currys.ie;https://www.currys.ie/phones/mobile-phone-accessories/mobile-phone-accessories/powerbanks\n3;www.harveynorman.ie;https://www.harveynorman.ie/collections/power-banks\n4;powerbanks.ie;https://powerbanks.ie/\n5;www.getlocal.ie;https://www.getlocal.ie/browse-category/electronics-accessories/all/ireland?q=portable-power-bank\n6;www.heavins.ie;https://www.heavins.ie/collections/anker\n7;www.did.ie;https://www.did.ie/collections/power-banks\n8;www.expert.ie;https://www.expert.ie/technology/mobile-accessories/powerbanks/\n9;www.youtube.com;https://www.youtube.com/watch?v=HgpSMry1n9Y\n10;www.wired.com;https://www.wired.com/story/power-banks-prime-big-deal-days-2025-1/\n",
+      "metadata": {
+        "format": "csv",
+        "pagination": {
+          "limit": 10
+        },
+        "url": "https://www.semrush.com/analytics/keywordoverview/?db=in&display_limit=10&export_columns=position%2Cdomain%2Curl&q=power+bank+deals",
+        "usage": {
+          "api_units": 100
+        }
+      }
+    }
+  },
+  "limitations": [
+    "No current authenticated Search Console URL Inspection or query/page performance available in the reviewed files.",
+    "Semrush organic requests returned no_data; this does not establish Google indexing status.",
+    "Semrush India SERP response contains UK/Ireland domains and repeats the previously flagged response; excluded from India competition conclusions.",
+    "No causal ranking diagnosis or ranking guarantee can be made from technical validity alone."
+  ]
+}

@@ -4,6 +4,7 @@ import { deployedSnapshot } from '@/lib/deployed-snapshot';
 import { hasIndexableCategoryContent, hasIndexableStoreContent } from '@/lib/indexability';
 import { getLatestContentUpdate } from '@/lib/content-dates';
 import { partnersEnabled } from '@/lib/partners-feature';
+import { getCategoryPath } from '@/lib/routes';
 
 export const corePages = [
     { path: '/', title: 'Home' }, { path: '/coupons/', title: 'All coupons' },
@@ -21,7 +22,7 @@ export function getSiteNavigation() {
     })).sort((a, b) => a.title.localeCompare(b.title));
     const categories = (deployedSnapshot.categoriesPage?.initialCategories || []).flatMap(category => {
         const data = deployedSnapshot.categories[category.slug] as { coupons?: Coupon[] } | undefined;
-        return hasIndexableCategoryContent(data) ? [{ path: `/category/${category.slug}/`, title: category.name, lastModified: getLatestContentUpdate(category, ...(data?.coupons || [])) }] : [];
+        return hasIndexableCategoryContent(data) ? [{ path: getCategoryPath(category.slug), title: category.slug === 'power-banks' ? 'Power Bank Deals' : category.name, lastModified: getLatestContentUpdate(category, ...(data?.coupons || [])) }] : [];
     }).sort((a, b) => a.title.localeCompare(b.title));
     return { pages: corePages, stores, categories, blog: blogPages.filter(page => page.section === 'blog'), tools: blogPages.filter(page => page.section === 'tools') };
 }

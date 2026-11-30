@@ -127,7 +127,19 @@
 .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px; margin: 0 0 10px !important; }
 .price strong { color: #14171c; font-size: 20px; font-weight: 800; line-height: 1.25; font-variant-numeric: tabular-nums; }
 .price del { color: #667080; font-size: 12px; }
-.dealCard > .orangeButton { margin-top: auto; }
+.dealCard > .orangeButton {
+    margin-top: auto;
+    min-height: 44px;
+    border-radius: 999px;
+    background: linear-gradient(105deg, #ff8a1c 0%, #f4510b 55%, #e93505 100%);
+    color: #fff;
+    font-weight: 700;
+    box-shadow: 0 5px 12px rgba(233, 65, 8, .18);
+}
+.dealCard > .orangeButton:hover {
+    background: linear-gradient(105deg, #f77b0b 0%, #e94506 55%, #d92b03 100%);
+    color: #fff;
+}
 .productDetails { font-size: 12px; }
 .productDetails summary { justify-content: center; min-height: 28px; font-size: 12px; }
 .railArrow { position: absolute; top: 42%; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #e3e7ed; border-radius: 50%; background: #fff; color: #252c37; font-size: 13px; }
@@ -243,7 +255,7 @@
     .dealCard h3 { font-size: 13px; min-height: 37px; }
     .price strong { font-size: 18px; }
     .price del { font-size: 10px; }
-    .dealCard > .orangeButton { gap: 8px; min-height: 40px; padding-inline: 8px; font-size: 12px; }
+    .dealCard > .orangeButton { gap: 8px; min-height: 44px; padding-inline: 8px; font-size: 12px; }
     .saveButton { top: -8px; right: -8px; width: 40px; height: 40px; }
     .productDetails summary { min-height: 36px; }
     .railArrow { width: 36px; height: 44px; }

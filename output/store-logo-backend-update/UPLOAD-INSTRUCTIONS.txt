@@ -1,0 +1,14 @@
+Upload these files into the existing PHP backend document root for api.couponpush.com, preserving folders:
+
+- admin/stores.php
+- includes/functions.php
+- api/config.php
+
+If using the file manager, extract this archive in the directory containing admin/, includes/ and api/.
+No database migration or configuration replacement is required for this package.
+Do not replace config/database.php or config/constants.php.
+
+Then edit a store in the admin panel, upload a PNG/JPG/GIF/WebP logo and save.
+Confirm the current logo changes and /api/stores.php returns its correct host.
+Upload errors now appear on the form without saving an incomplete update.
+Static HTML uses the catalog from its last frontend build; refresh/rebuild after later catalog changes when needed.

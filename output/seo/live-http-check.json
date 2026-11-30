@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-09-09T05:22:55.461971+00:00",
+  "checked_at": "2026-10-12T05:04:12.237952+00:00",
   "scope": "Ordinary audit HTTP client, not verified Googlebot",
   "results": [
     {
@@ -33,8 +33,8 @@
     },
     {
       "url": "https://couponpush.com/store/cetaphil/",
-      "status": 404,
-      "final_url": "https://couponpush.com/store/cetaphil/",
+      "status": 200,
+      "final_url": "https://couponpush.com/store/cetaphil-coupon-code/",
       "server": "cloudflare"
     },
     {

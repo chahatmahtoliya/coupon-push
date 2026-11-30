@@ -1,0 +1,1072 @@
+{
+  "regions": [
+    {
+      "id": "site-header",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.0,
+        "w": 0.905055487053021,
+        "h": 0.02216494845360825
+      },
+      "snap": false,
+      "note": "Reference header; incumbent CouponPush navigation is retained in this route trial."
+    },
+    {
+      "id": "merchant-mark",
+      "kind": "image",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.049484536082474224,
+        "w": 0.12330456226880394,
+        "h": 0.052061855670103095
+      },
+      "snap": false,
+      "note": "Amazon a and orange smile; sourced vector used in implementation."
+    },
+    {
+      "id": "merchant-title",
+      "kind": "text",
+      "box": {
+        "x": 0.19482120838471023,
+        "y": 0.050515463917525774,
+        "w": 0.31319358816276205,
+        "h": 0.014948453608247423
+      },
+      "snap": false,
+      "note": "Amazon merchant title; implementation uses full festival campaign identity."
+    },
+    {
+      "id": "merchant-description",
+      "kind": "text",
+      "box": {
+        "x": 0.1960542540073983,
+        "y": 0.06804123711340206,
+        "w": 0.436498150431566,
+        "h": 0.03350515463917526
+      },
+      "snap": false,
+      "note": "Merchant subtitle and supporting description; actual campaign text retained."
+    },
+    {
+      "id": "merchant-facts",
+      "kind": "text",
+      "box": {
+        "x": 0.1960542540073983,
+        "y": 0.10670103092783505,
+        "w": 0.468557336621455,
+        "h": 0.01443298969072165
+      },
+      "snap": false,
+      "note": "Illustrative reviews and counts replaced with actual inventory counts and start date."
+    },
+    {
+      "id": "merchant-visit",
+      "kind": "control",
+      "box": {
+        "x": 0.8212083847102343,
+        "y": 0.09020618556701031,
+        "w": 0.1344019728729963,
+        "h": 0.015979381443298968
+      },
+      "snap": false,
+      "note": "Black Visit Amazon button."
+    },
+    {
+      "id": "offer-tabs",
+      "kind": "control",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.1268041237113402,
+        "w": 0.906288532675709,
+        "h": 0.01804123711340206
+      },
+      "snap": false,
+      "note": "Orange-underlined offer navigation; unavailable student offers omitted."
+    },
+    {
+      "id": "coupons-heading",
+      "kind": "text",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.1463917525773196,
+        "w": 0.5363748458692972,
+        "h": 0.03350515463917526
+      },
+      "snap": false,
+      "note": "Top coupon heading with short supporting copy; factual festival heading in build."
+    },
+    {
+      "id": "offer-sort",
+      "kind": "control",
+      "box": {
+        "x": 0.7990135635018496,
+        "y": 0.1592783505154639,
+        "w": 0.15659679408138102,
+        "h": 0.016494845360824743
+      },
+      "snap": false,
+      "note": "Sort select."
+    },
+    {
+      "id": "offer-row-1",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.1824742268041237,
+        "w": 0.905055487053021,
+        "h": 0.042268041237113405
+      },
+      "snap": false,
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows."
+    },
+    {
+      "id": "offer-headline-1",
+      "kind": "text",
+      "box": {
+        "x": 0.06658446362515413,
+        "y": 0.19742268041237113,
+        "w": 0.2651048088779285,
+        "h": 0.01804123711340206
+      },
+      "snap": false,
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text."
+    },
+    {
+      "id": "offer-image-1",
+      "kind": "image",
+      "box": {
+        "x": 0.33908754623921084,
+        "y": 0.18917525773195876,
+        "w": 0.059186189889025895,
+        "h": 0.027835051546391754
+      },
+      "snap": false,
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial."
+    },
+    {
+      "id": "offer-conditions-1",
+      "kind": "text",
+      "box": {
+        "x": 0.406905055487053,
+        "y": 0.19072164948453607,
+        "w": 0.20098643649815043,
+        "h": 0.024742268041237112
+      },
+      "snap": false,
+      "note": "Merchant and eligibility copy; factual conditions preserved."
+    },
+    {
+      "id": "offer-action-1",
+      "kind": "control",
+      "box": {
+        "x": 0.6177558569667078,
+        "y": 0.19072164948453607,
+        "w": 0.22688039457459927,
+        "h": 0.025257731958762887
+      },
+      "snap": false,
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon."
+    },
+    {
+      "id": "offer-row-2",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.2288659793814433,
+        "w": 0.905055487053021,
+        "h": 0.042268041237113405
+      },
+      "snap": false,
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows."
+    },
+    {
+      "id": "offer-headline-2",
+      "kind": "text",
+      "box": {
+        "x": 0.06658446362515413,
+        "y": 0.24381443298969072,
+        "w": 0.2651048088779285,
+        "h": 0.01804123711340206
+      },
+      "snap": false,
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text."
+    },
+    {
+      "id": "offer-image-2",
+      "kind": "image",
+      "box": {
+        "x": 0.33908754623921084,
+        "y": 0.23556701030927835,
+        "w": 0.059186189889025895,
+        "h": 0.027835051546391754
+      },
+      "snap": false,
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial."
+    },
+    {
+      "id": "offer-conditions-2",
+      "kind": "text",
+      "box": {
+        "x": 0.406905055487053,
+        "y": 0.23711340206185566,
+        "w": 0.20098643649815043,
+        "h": 0.024742268041237112
+      },
+      "snap": false,
+      "note": "Merchant and eligibility copy; factual conditions preserved."
+    },
+    {
+      "id": "offer-action-2",
+      "kind": "control",
+      "box": {
+        "x": 0.6177558569667078,
+        "y": 0.23711340206185566,
+        "w": 0.22688039457459927,
+        "h": 0.025257731958762887
+      },
+      "snap": false,
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon."
+    },
+    {
+      "id": "offer-row-3",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.2752577319587629,
+        "w": 0.905055487053021,
+        "h": 0.042268041237113405
+      },
+      "snap": false,
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows."
+    },
+    {
+      "id": "offer-headline-3",
+      "kind": "text",
+      "box": {
+        "x": 0.06658446362515413,
+        "y": 0.29020618556701033,
+        "w": 0.2651048088779285,
+        "h": 0.01804123711340206
+      },
+      "snap": false,
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text."
+    },
+    {
+      "id": "offer-image-3",
+      "kind": "image",
+      "box": {
+        "x": 0.33908754623921084,
+        "y": 0.28195876288659794,
+        "w": 0.059186189889025895,
+        "h": 0.027835051546391754
+      },
+      "snap": false,
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial."
+    },
+    {
+      "id": "offer-conditions-3",
+      "kind": "text",
+      "box": {
+        "x": 0.406905055487053,
+        "y": 0.28350515463917525,
+        "w": 0.20098643649815043,
+        "h": 0.024742268041237112
+      },
+      "snap": false,
+      "note": "Merchant and eligibility copy; factual conditions preserved."
+    },
+    {
+      "id": "offer-action-3",
+      "kind": "control",
+      "box": {
+        "x": 0.6177558569667078,
+        "y": 0.28350515463917525,
+        "w": 0.22688039457459927,
+        "h": 0.025257731958762887
+      },
+      "snap": false,
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon."
+    },
+    {
+      "id": "offer-row-4",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.3216494845360825,
+        "w": 0.905055487053021,
+        "h": 0.042268041237113405
+      },
+      "snap": false,
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows."
+    },
+    {
+      "id": "offer-headline-4",
+      "kind": "text",
+      "box": {
+        "x": 0.06658446362515413,
+        "y": 0.3365979381443299,
+        "w": 0.2651048088779285,
+        "h": 0.01804123711340206
+      },
+      "snap": false,
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text."
+    },
+    {
+      "id": "offer-image-4",
+      "kind": "image",
+      "box": {
+        "x": 0.33908754623921084,
+        "y": 0.3283505154639175,
+        "w": 0.059186189889025895,
+        "h": 0.027835051546391754
+      },
+      "snap": false,
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial."
+    },
+    {
+      "id": "offer-conditions-4",
+      "kind": "text",
+      "box": {
+        "x": 0.406905055487053,
+        "y": 0.32989690721649484,
+        "w": 0.20098643649815043,
+        "h": 0.024742268041237112
+      },
+      "snap": false,
+      "note": "Merchant and eligibility copy; factual conditions preserved."
+    },
+    {
+      "id": "offer-action-4",
+      "kind": "control",
+      "box": {
+        "x": 0.6177558569667078,
+        "y": 0.32989690721649484,
+        "w": 0.22688039457459927,
+        "h": 0.025257731958762887
+      },
+      "snap": false,
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon."
+    },
+    {
+      "id": "offer-row-5",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.3680412371134021,
+        "w": 0.905055487053021,
+        "h": 0.042268041237113405
+      },
+      "snap": false,
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows."
+    },
+    {
+      "id": "offer-headline-5",
+      "kind": "text",
+      "box": {
+        "x": 0.06658446362515413,
+        "y": 0.3829896907216495,
+        "w": 0.2651048088779285,
+        "h": 0.01804123711340206
+      },
+      "snap": false,
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text."
+    },
+    {
+      "id": "offer-image-5",
+      "kind": "image",
+      "box": {
+        "x": 0.33908754623921084,
+        "y": 0.3747422680412371,
+        "w": 0.059186189889025895,
+        "h": 0.027835051546391754
+      },
+      "snap": false,
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial."
+    },
+    {
+      "id": "offer-conditions-5",
+      "kind": "text",
+      "box": {
+        "x": 0.406905055487053,
+        "y": 0.37628865979381443,
+        "w": 0.20098643649815043,
+        "h": 0.024742268041237112
+      },
+      "snap": false,
+      "note": "Merchant and eligibility copy; factual conditions preserved."
+    },
+    {
+      "id": "offer-action-5",
+      "kind": "control",
+      "box": {
+        "x": 0.6177558569667078,
+        "y": 0.37628865979381443,
+        "w": 0.22688039457459927,
+        "h": 0.025257731958762887
+      },
+      "snap": false,
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon."
+    },
+    {
+      "id": "offer-row-6",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.4144329896907217,
+        "w": 0.905055487053021,
+        "h": 0.042268041237113405
+      },
+      "snap": false,
+      "note": "Horizontal offer card. Implementation has four real coupon/payment rows instead of six illustrative rows."
+    },
+    {
+      "id": "offer-headline-6",
+      "kind": "text",
+      "box": {
+        "x": 0.06658446362515413,
+        "y": 0.42938144329896905,
+        "w": 0.2651048088779285,
+        "h": 0.01804123711340206
+      },
+      "snap": false,
+      "note": "Discount headline and offer subtitle. Actual festival terms replace illustrative text."
+    },
+    {
+      "id": "offer-image-6",
+      "kind": "image",
+      "box": {
+        "x": 0.33908754623921084,
+        "y": 0.4211340206185567,
+        "w": 0.059186189889025895,
+        "h": 0.027835051546391754
+      },
+      "snap": false,
+      "note": "Product/payment image from reference; actual products/payment symbols used in trial."
+    },
+    {
+      "id": "offer-conditions-6",
+      "kind": "text",
+      "box": {
+        "x": 0.406905055487053,
+        "y": 0.422680412371134,
+        "w": 0.20098643649815043,
+        "h": 0.024742268041237112
+      },
+      "snap": false,
+      "note": "Merchant and eligibility copy; factual conditions preserved."
+    },
+    {
+      "id": "offer-action-6",
+      "kind": "control",
+      "box": {
+        "x": 0.6177558569667078,
+        "y": 0.422680412371134,
+        "w": 0.22688039457459927,
+        "h": 0.025257731958762887
+      },
+      "snap": false,
+      "note": "Coupon and copy action. Real codes copy when present; no-code offers open Amazon."
+    },
+    {
+      "id": "deals-heading",
+      "kind": "text",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.4731958762886598,
+        "w": 0.6165228113440198,
+        "h": 0.01958762886597938
+      },
+      "snap": false,
+      "note": "Product deal section heading and description."
+    },
+    {
+      "id": "deal-image-1",
+      "kind": "image",
+      "box": {
+        "x": 0.06411837237977805,
+        "y": 0.5061855670103093,
+        "w": 0.1467324290998767,
+        "h": 0.04536082474226804
+      },
+      "snap": false,
+      "note": "Reference product photography replaced by matching actual inventory product image."
+    },
+    {
+      "id": "deal-copy-1",
+      "kind": "text",
+      "box": {
+        "x": 0.06288532675709001,
+        "y": 0.5572164948453608,
+        "w": 0.14796547472256474,
+        "h": 0.032989690721649485
+      },
+      "snap": false,
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced."
+    },
+    {
+      "id": "deal-action-1",
+      "kind": "control",
+      "box": {
+        "x": 0.06288532675709001,
+        "y": 0.5927835051546392,
+        "w": 0.14549938347718866,
+        "h": 0.013917525773195877
+      },
+      "snap": false,
+      "note": "Orange View Deal button; dark text maintains readable contrast."
+    },
+    {
+      "id": "deal-image-2",
+      "kind": "image",
+      "box": {
+        "x": 0.24907521578298397,
+        "y": 0.5061855670103093,
+        "w": 0.1467324290998767,
+        "h": 0.04536082474226804
+      },
+      "snap": false,
+      "note": "Reference product photography replaced by matching actual inventory product image."
+    },
+    {
+      "id": "deal-copy-2",
+      "kind": "text",
+      "box": {
+        "x": 0.24784217016029594,
+        "y": 0.5572164948453608,
+        "w": 0.14796547472256474,
+        "h": 0.032989690721649485
+      },
+      "snap": false,
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced."
+    },
+    {
+      "id": "deal-action-2",
+      "kind": "control",
+      "box": {
+        "x": 0.24784217016029594,
+        "y": 0.5927835051546392,
+        "w": 0.14549938347718866,
+        "h": 0.013917525773195877
+      },
+      "snap": false,
+      "note": "Orange View Deal button; dark text maintains readable contrast."
+    },
+    {
+      "id": "deal-image-3",
+      "kind": "image",
+      "box": {
+        "x": 0.43279901356350187,
+        "y": 0.5061855670103093,
+        "w": 0.1467324290998767,
+        "h": 0.04536082474226804
+      },
+      "snap": false,
+      "note": "Reference product photography replaced by matching actual inventory product image."
+    },
+    {
+      "id": "deal-copy-3",
+      "kind": "text",
+      "box": {
+        "x": 0.4315659679408138,
+        "y": 0.5572164948453608,
+        "w": 0.14796547472256474,
+        "h": 0.032989690721649485
+      },
+      "snap": false,
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced."
+    },
+    {
+      "id": "deal-action-3",
+      "kind": "control",
+      "box": {
+        "x": 0.4315659679408138,
+        "y": 0.5927835051546392,
+        "w": 0.14549938347718866,
+        "h": 0.013917525773195877
+      },
+      "snap": false,
+      "note": "Orange View Deal button; dark text maintains readable contrast."
+    },
+    {
+      "id": "deal-image-4",
+      "kind": "image",
+      "box": {
+        "x": 0.6177558569667078,
+        "y": 0.5061855670103093,
+        "w": 0.1467324290998767,
+        "h": 0.04536082474226804
+      },
+      "snap": false,
+      "note": "Reference product photography replaced by matching actual inventory product image."
+    },
+    {
+      "id": "deal-copy-4",
+      "kind": "text",
+      "box": {
+        "x": 0.6165228113440198,
+        "y": 0.5572164948453608,
+        "w": 0.14796547472256474,
+        "h": 0.032989690721649485
+      },
+      "snap": false,
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced."
+    },
+    {
+      "id": "deal-action-4",
+      "kind": "control",
+      "box": {
+        "x": 0.6165228113440198,
+        "y": 0.5927835051546392,
+        "w": 0.14549938347718866,
+        "h": 0.013917525773195877
+      },
+      "snap": false,
+      "note": "Orange View Deal button; dark text maintains readable contrast."
+    },
+    {
+      "id": "deal-image-5",
+      "kind": "image",
+      "box": {
+        "x": 0.8014796547472256,
+        "y": 0.5061855670103093,
+        "w": 0.1467324290998767,
+        "h": 0.04536082474226804
+      },
+      "snap": false,
+      "note": "Reference product photography replaced by matching actual inventory product image."
+    },
+    {
+      "id": "deal-copy-5",
+      "kind": "text",
+      "box": {
+        "x": 0.8002466091245376,
+        "y": 0.5572164948453608,
+        "w": 0.14796547472256474,
+        "h": 0.032989690721649485
+      },
+      "snap": false,
+      "note": "Product name, rating and price; no unsubstantiated ratings reproduced."
+    },
+    {
+      "id": "deal-action-5",
+      "kind": "control",
+      "box": {
+        "x": 0.8002466091245376,
+        "y": 0.5927835051546392,
+        "w": 0.14549938347718866,
+        "h": 0.013917525773195877
+      },
+      "snap": false,
+      "note": "Orange View Deal button; dark text maintains readable contrast."
+    },
+    {
+      "id": "categories-heading",
+      "kind": "text",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.6293814432989691,
+        "w": 0.6165228113440198,
+        "h": 0.01958762886597938
+      },
+      "snap": false,
+      "note": "Shop by Category heading and description."
+    },
+    {
+      "id": "category-image-1",
+      "kind": "image",
+      "box": {
+        "x": 0.07768187422934648,
+        "y": 0.6608247422680412,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-1",
+      "kind": "text",
+      "box": {
+        "x": 0.06165228113440197,
+        "y": 0.688659793814433,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-2",
+      "kind": "image",
+      "box": {
+        "x": 0.2626387176325524,
+        "y": 0.6608247422680412,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-2",
+      "kind": "text",
+      "box": {
+        "x": 0.2466091245376079,
+        "y": 0.688659793814433,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-3",
+      "kind": "image",
+      "box": {
+        "x": 0.44636251541307026,
+        "y": 0.6608247422680412,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-3",
+      "kind": "text",
+      "box": {
+        "x": 0.43033292231812575,
+        "y": 0.688659793814433,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-4",
+      "kind": "image",
+      "box": {
+        "x": 0.6313193588162762,
+        "y": 0.6608247422680412,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-4",
+      "kind": "text",
+      "box": {
+        "x": 0.6152897657213316,
+        "y": 0.688659793814433,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-5",
+      "kind": "image",
+      "box": {
+        "x": 0.815043156596794,
+        "y": 0.6608247422680412,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-5",
+      "kind": "text",
+      "box": {
+        "x": 0.7990135635018496,
+        "y": 0.688659793814433,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-6",
+      "kind": "image",
+      "box": {
+        "x": 0.07768187422934648,
+        "y": 0.7175257731958763,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-6",
+      "kind": "text",
+      "box": {
+        "x": 0.06165228113440197,
+        "y": 0.7453608247422681,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-7",
+      "kind": "image",
+      "box": {
+        "x": 0.2626387176325524,
+        "y": 0.7175257731958763,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-7",
+      "kind": "text",
+      "box": {
+        "x": 0.2466091245376079,
+        "y": 0.7453608247422681,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-8",
+      "kind": "image",
+      "box": {
+        "x": 0.44636251541307026,
+        "y": 0.7175257731958763,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-8",
+      "kind": "text",
+      "box": {
+        "x": 0.43033292231812575,
+        "y": 0.7453608247422681,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-9",
+      "kind": "image",
+      "box": {
+        "x": 0.6313193588162762,
+        "y": 0.7175257731958763,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-9",
+      "kind": "text",
+      "box": {
+        "x": 0.6152897657213316,
+        "y": 0.7453608247422681,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "category-image-10",
+      "kind": "image",
+      "box": {
+        "x": 0.815043156596794,
+        "y": 0.7175257731958763,
+        "w": 0.11467324290998766,
+        "h": 0.0288659793814433
+      },
+      "snap": false,
+      "note": "Illustrative category photograph; implementation uses real category product imagery and six populated categories."
+    },
+    {
+      "id": "category-label-10",
+      "kind": "text",
+      "box": {
+        "x": 0.7990135635018496,
+        "y": 0.7453608247422681,
+        "w": 0.14796547472256474,
+        "h": 0.017010309278350514
+      },
+      "snap": false,
+      "note": "Category label and inventory count; implementation counts are calculated from actual offers."
+    },
+    {
+      "id": "about-heading",
+      "kind": "text",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.7819587628865979,
+        "w": 0.5548705302096177,
+        "h": 0.011855670103092783
+      },
+      "snap": false,
+      "note": "About merchant heading."
+    },
+    {
+      "id": "about-copy",
+      "kind": "text",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.7958762886597938,
+        "w": 0.5684340320591862,
+        "h": 0.028350515463917526
+      },
+      "snap": false,
+      "note": "Merchant description replaced with factual campaign copy."
+    },
+    {
+      "id": "about-facts",
+      "kind": "chrome",
+      "box": {
+        "x": 0.6411837237977805,
+        "y": 0.7814432989690722,
+        "w": 0.31442663378545005,
+        "h": 0.041752577319587626
+      },
+      "snap": false,
+      "note": "Three adjacent facts; only actual offer, code and category counts are used."
+    },
+    {
+      "id": "faq-heading",
+      "kind": "text",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.8381443298969072,
+        "w": 0.6165228113440198,
+        "h": 0.013402061855670102
+      },
+      "snap": false,
+      "note": "Frequently Asked Questions."
+    },
+    {
+      "id": "faq-rows",
+      "kind": "control",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.8525773195876288,
+        "w": 0.906288532675709,
+        "h": 0.052061855670103095
+      },
+      "snap": false,
+      "note": "Two-column FAQ disclosures; existing campaign FAQs and schema preserved."
+    },
+    {
+      "id": "site-footer",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.9195876288659793,
+        "w": 0.906288532675709,
+        "h": 0.08041237113402062
+      },
+      "snap": false,
+      "note": "Reference footer; existing shared CouponPush footer is retained."
+    },
+    {
+      "id": "header-frame",
+      "kind": "chrome",
+      "box": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 1.0,
+        "h": 0.03865979381443299
+      },
+      "snap": false,
+      "note": "Complete shared-header and breadcrumb reference chrome."
+    },
+    {
+      "id": "hero-frame",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.04381443298969072,
+        "w": 0.906288532675709,
+        "h": 0.07989690721649484
+      },
+      "snap": false,
+      "note": "Merchant hero including descriptive copy, mark, CTA and actual-versus-illustrative facts."
+    },
+    {
+      "id": "product-section-frame",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04808877928483354,
+        "y": 0.47164948453608246,
+        "w": 0.906288532675709,
+        "h": 0.14175257731958762
+      },
+      "snap": false,
+      "note": "Complete product rail including cards, prices and navigation."
+    },
+    {
+      "id": "category-section-frame",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.6278350515463917,
+        "w": 0.906288532675709,
+        "h": 0.13917525773195877
+      },
+      "snap": false,
+      "note": "Complete category cards and their borders."
+    },
+    {
+      "id": "about-section-frame",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.7809278350515464,
+        "w": 0.906288532675709,
+        "h": 0.04536082474226804
+      },
+      "snap": false,
+      "note": "About section and fact card chrome."
+    },
+    {
+      "id": "faq-section-frame",
+      "kind": "chrome",
+      "box": {
+        "x": 0.04932182490752158,
+        "y": 0.8371134020618557,
+        "w": 0.906288532675709,
+        "h": 0.07010309278350516
+      },
+      "snap": false,
+      "note": "FAQ heading and disclosure card borders."
+    },
+    {
+      "id": "footer-frame",
+      "kind": "chrome",
+      "box": {
+        "x": 0.0,
+        "y": 0.9175257731958762,
+        "w": 1.0,
+        "h": 0.08247422680412371
+      },
+      "snap": false,
+      "note": "Complete incumbent-versus-reference footer chrome."
+    }
+  ]
+}

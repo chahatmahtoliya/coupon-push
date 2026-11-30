@@ -1,0 +1,43 @@
+{
+  "commit": "ea88869334ee5e95fae19783787a1612705698fd",
+  "checked_at": "2026-10-15T05:26:18.095366+00:00",
+  "deployment_checks": [
+    {
+      "name": "Workers Builds: coupon-push",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://dash.cloudflare.com/c0a5c88b769e70c3bd3e88c72b1f39c2/workers/services/view/coupon-push/production/builds/0469dbe1-1002-4d41-96e1-85830958da20"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://couponpush.com/store/amazon-great-indian-festival-2026/",
+      "status": 200,
+      "location": null,
+      "robots": [
+        "index, follow"
+      ],
+      "canonical": [
+        "https://couponpush.com/store/amazon-great-indian-festival-2026/"
+      ],
+      "h1": 1
+    },
+    {
+      "url": "https://couponpush.com/stores/view/?slug=amazon-great-indian-festival-2026",
+      "status": 301,
+      "location": "https://couponpush.com/store/amazon-great-indian-festival-2026/",
+      "robots": [],
+      "canonical": [],
+      "h1": 0
+    },
+    {
+      "url": "https://couponpush.com/sitemap-stores.xml",
+      "status": 200,
+      "location": null,
+      "robots": [],
+      "canonical": [],
+      "h1": 0,
+      "festival_in_sitemap": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "dashboard_checks": [
+    {
+      "state": "empty",
+      "http_status": 200,
+      "metrics": 6,
+      "checks": "headings, destinations, unchanged Inter, actual empty/mixed content, expiry labels, escaped fields, no IP display"
+    },
+    {
+      "state": "populated",
+      "http_status": 200,
+      "metrics": 6,
+      "checks": "headings, destinations, unchanged Inter, actual empty/mixed content, expiry labels, escaped fields, no IP display"
+    }
+  ],
+  "existing_data_queries": "unchanged",
+  "font": "Inter retained",
+  "deployed": false,
+  "visual_check": "No connected browser available; generated labeled HTML previews."
+}

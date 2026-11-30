@@ -6,7 +6,7 @@ Update the existing stylesheet for the feature being changed. Avoid adding anoth
 | --- | --- |
 | `style.css` | Shared tokens, fonts, utilities, navigation, footer, and common components |
 | `homepage.css` | Homepage hero, top-store navigation, featured deal images, and shopping guides |
-| `store-hero.css` | Store pages, including hero, typography, filters, coupon layout, related stores |
+| `store-hero.css` | Store pages, including hero, typography, filters, coupon layout, related stores, and the Amazon festival campaign |
 | `category-refresh.css` | Category directory and category results |
 | `seo.css` | Offer evidence, site directory, and related-resource links |
 

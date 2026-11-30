@@ -1,0 +1,160 @@
+{
+  "source_filename": "power-bank-deals-india-2026-10-21.csv",
+  "cleanup_note": "Obsolete exports removed. Standard-template import retained with review records and category SEO handoff.",
+  "source_rows": 1871,
+  "outcomes": {
+    "import": 1697,
+    "review": 174
+  },
+  "files": [
+    {
+      "filename": "power-bank-deals-import.csv",
+      "rows": 1697,
+      "bytes": 1921473
+    },
+    {
+      "filename": "power-bank-deals-review.csv",
+      "rows": 174,
+      "bytes": 296887
+    },
+    {
+      "filename": "power-bank-deals-category-pseo.csv",
+      "rows": 1,
+      "bytes": 2302
+    }
+  ],
+  "stores": {
+    "Flipkart": {
+      "rows": 873,
+      "active": 868,
+      "inactive": 5
+    },
+    "Amazon": {
+      "rows": 325,
+      "active": 0,
+      "inactive": 325
+    },
+    "Ambrane": {
+      "rows": 61,
+      "active": 44,
+      "inactive": 17
+    },
+    "Anker": {
+      "rows": 5,
+      "active": 0,
+      "inactive": 5
+    },
+    "boAt Lifestyle": {
+      "rows": 57,
+      "active": 43,
+      "inactive": 14
+    },
+    "Lapcare": {
+      "rows": 50,
+      "active": 26,
+      "inactive": 24
+    },
+    "Nu Republic": {
+      "rows": 8,
+      "active": 3,
+      "inactive": 5
+    },
+    "Pebble": {
+      "rows": 21,
+      "active": 7,
+      "inactive": 14
+    },
+    "Portronics": {
+      "rows": 58,
+      "active": 29,
+      "inactive": 29
+    },
+    "pTron": {
+      "rows": 80,
+      "active": 28,
+      "inactive": 52
+    },
+    "Spigen": {
+      "rows": 33,
+      "active": 24,
+      "inactive": 9
+    },
+    "Stuffcool": {
+      "rows": 20,
+      "active": 16,
+      "inactive": 4
+    },
+    "UGREEN": {
+      "rows": 23,
+      "active": 16,
+      "inactive": 7
+    },
+    "URBN": {
+      "rows": 38,
+      "active": 32,
+      "inactive": 6
+    },
+    "Zebronics": {
+      "rows": 19,
+      "active": 11,
+      "inactive": 8
+    },
+    "Intex": {
+      "rows": 26,
+      "active": 0,
+      "inactive": 26
+    }
+  },
+  "active_rows": 1147,
+  "inactive_rows": 550,
+  "review_reasons": {
+    "USB cable, not a power bank": 5,
+    "Xiaomi/Redmi reference or unavailable listing without a verified direct-sale price": 10,
+    "Reference/catalog page without a direct selling price; do not create a merchant from this catalog": 154,
+    "Charging case; standalone power-bank classification needs review": 3,
+    "Accessory or portable power station; outside the power-bank category": 2
+  },
+  "limitations": [
+    "Source observations dated 2026-10-21; not a fresh price recheck.",
+    "No product image URLs were provided in the source CSV; image fields remain blank.",
+    "Direct product links are retained without invented affiliate tags.",
+    "Category SEO CSV is content handoff data, not a coupon-import file."
+  ],
+  "checks": {
+    "exact_import_header": true,
+    "row_limit": true,
+    "file_size_limit": true,
+    "retailer_domain_mapping": true,
+    "price_preservation": true,
+    "unique_store_and_title": true,
+    "source_rows_reconciled": true,
+    "no_checkout_claims": true,
+    "existing_boat_store_reused": true,
+    "validation_method": "Real PHP parser and validation plus 1697 INSERTs using the importer SQL in a disposable SQLite legacy schema without festival columns; no production database writes.",
+    "legacy_schema_insert": true
+  },
+  "import_columns": [
+    "title",
+    "description",
+    "code",
+    "coupon_type",
+    "discount_type",
+    "discount_value",
+    "store",
+    "store_url",
+    "category",
+    "start_date",
+    "expiry_date",
+    "original_price",
+    "sale_price",
+    "affiliate_link",
+    "image",
+    "terms_conditions",
+    "is_featured",
+    "is_verified",
+    "is_exclusive",
+    "status"
+  ],
+  "template_url": "https://api.couponpush.com/admin/templates/coupon-import-template.csv",
+  "optional_metadata_storage": "terms_conditions, with source field labels"
+}

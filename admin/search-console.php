@@ -5,7 +5,9 @@
  */
 $pageTitle = 'Search Console';
 require_once 'includes/admin-header.php';
-$googleClientId = trim((string) (getenv('GOOGLE_SEARCH_CONSOLE_CLIENT_ID') ?: ''));
+// OAuth client IDs are public identifiers; keep secrets and tokens out of source.
+// The PHP environment can override this deployment's Google web client.
+$googleClientId = trim((string) (getenv('GOOGLE_SEARCH_CONSOLE_CLIENT_ID') ?: '154357290344-u3cu0t1bqn67g05u7dmej2jemvgbaem1.apps.googleusercontent.com'));
 ?>
 
 <div class="page-header">
@@ -16,7 +18,7 @@ $googleClientId = trim((string) (getenv('GOOGLE_SEARCH_CONSOLE_CLIENT_ID') ?: ''
 <?php if ($googleClientId === ''): ?>
 <div class="alert alert-warning" role="alert">
     Set <code>GOOGLE_SEARCH_CONSOLE_CLIENT_ID</code> on the PHP server to enable this page.
-    See <a href="<?php echo SITE_URL; ?>/admin/search-console.php#setup">setup instructions</a> below.
+    See <a href="#setup">setup instructions</a> below.
 </div>
 <?php else: ?>
 <div id="gsc-app" data-client-id="<?php echo htmlspecialchars($googleClientId, ENT_QUOTES, 'UTF-8'); ?>">
@@ -69,7 +71,7 @@ $googleClientId = trim((string) (getenv('GOOGLE_SEARCH_CONSOLE_CLIENT_ID') ?: ''
 </div>
 <script src="https://apis.google.com/js/api.js" async defer></script>
 <script src="https://accounts.google.com/gsi/client" async defer></script>
-<script src="<?php echo ASSETS_URL; ?>js/search-console.js" defer></script>
+<script src="../assets/js/search-console.js" defer></script>
 <?php endif; ?>
 
 <div id="setup" class="card mt-4">
@@ -78,8 +80,8 @@ $googleClientId = trim((string) (getenv('GOOGLE_SEARCH_CONSOLE_CLIENT_ID') ?: ''
         <ol class="mb-0">
             <li>Enable the Search Console API in your Google Cloud project.</li>
             <li>Configure the OAuth consent screen and create a <strong>Web application</strong> OAuth client.</li>
-            <li>Add this admin page's origin to <strong>Authorized JavaScript origins</strong> (for production: <code>https://couponpush.com</code>).</li>
-            <li>Set the PHP server environment variable <code>GOOGLE_SEARCH_CONSOLE_CLIENT_ID</code> to that client's ID, then reload this page.</li>
+            <li>Add <code>https://api.couponpush.com</code> to <strong>Authorized JavaScript origins</strong> for production. Local previews need their own exact origin, including the port when present. Do not include an admin path.</li>
+            <li>This page includes the configured public client ID. To use a different client, set the PHP server environment variable <code>GOOGLE_SEARCH_CONSOLE_CLIENT_ID</code>, then reload this page.</li>
             <li>Connect a Google account that has access to your Search Console property.</li>
         </ol>
     </div>

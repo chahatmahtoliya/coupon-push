@@ -1,0 +1,27 @@
+﻿slug,url,priority_store,total,date_eligible,expired,scheduled,inactive,review_overdue,missing_review,missing_source,unknown_expiry,expiring_soon,issues
+deconstruct,https://couponpush.com/store/deconstruct/,True,5,0,5,0,0,0,0,0,0,0,empty_inventory
+foxtale,https://couponpush.com/store/foxtale/,True,8,0,8,0,0,0,0,0,0,0,empty_inventory
+newme,https://couponpush.com/store/newme/,True,5,0,5,0,0,0,0,0,0,0,empty_inventory
+pilgrim,https://couponpush.com/store/pilgrim/,True,4,0,4,0,0,0,0,0,0,0,empty_inventory
+plum,https://couponpush.com/store/plum/,True,6,0,6,0,0,0,0,0,0,0,empty_inventory
+snitch,https://couponpush.com/store/snitch/,True,7,0,7,0,0,0,0,0,0,0,empty_inventory
+cetaphil-coupon-code,https://couponpush.com/store/cetaphil-coupon-code/,True,1,1,0,0,0,1,0,0,1,0,review_overdue
+kapiva-coupon-code,https://couponpush.com/store/kapiva-coupon-code/,True,2,2,0,0,0,0,2,2,2,0,missing_or_invalid_review_date; missing_or_invalid_source
+dominos,https://couponpush.com/store/dominos/,False,0,0,0,0,0,0,0,0,0,0,empty_inventory
+dot-key,https://couponpush.com/store/dot-key/,False,9,0,9,0,0,0,0,0,0,0,empty_inventory
+hyphen,https://couponpush.com/store/hyphen/,False,5,0,5,0,0,0,0,0,0,0,empty_inventory
+lenovo,https://couponpush.com/store/lenovo/,False,0,0,0,0,0,0,0,0,0,0,empty_inventory
+minimalist,https://couponpush.com/store/minimalist/,False,7,0,7,0,0,0,0,0,0,0,empty_inventory
+myntra,https://couponpush.com/store/myntra/,False,0,0,0,0,0,0,0,0,0,0,empty_inventory
+swiggy,https://couponpush.com/store/swiggy/,False,0,0,0,0,0,0,0,0,0,0,empty_inventory
+the-derma-co,https://couponpush.com/store/the-derma-co/,False,8,0,8,0,0,0,0,0,0,0,empty_inventory
+zomato,https://couponpush.com/store/zomato/,False,0,0,0,0,0,0,0,0,0,0,empty_inventory
+ajio,https://couponpush.com/store/ajio/,False,1,1,0,0,0,0,1,1,1,0,missing_or_invalid_review_date; missing_or_invalid_source
+amazon,https://couponpush.com/store/amazon/,False,23,23,0,0,0,0,23,23,23,0,missing_or_invalid_review_date; missing_or_invalid_source
+amazon-great-indian-festival-2026,https://couponpush.com/store/amazon-great-indian-festival-2026/,False,8,8,0,0,0,0,8,8,8,0,missing_or_invalid_review_date; missing_or_invalid_source
+blinkit,https://couponpush.com/store/blinkit/,False,3,2,1,0,0,0,2,2,2,0,missing_or_invalid_review_date; missing_or_invalid_source
+boat-lifestyle,https://couponpush.com/store/boat-lifestyle/,False,8,8,0,0,0,0,8,8,0,0,missing_or_invalid_review_date; missing_or_invalid_source
+decathlon-coupon-code,https://couponpush.com/store/decathlon-coupon-code/,False,2,2,0,0,0,0,2,2,2,0,missing_or_invalid_review_date; missing_or_invalid_source
+flipkart,https://couponpush.com/store/flipkart/,False,5,5,0,0,0,0,5,5,5,0,missing_or_invalid_review_date; missing_or_invalid_source
+hostinger,https://couponpush.com/store/hostinger/,False,10,5,5,0,0,0,5,5,5,0,missing_or_invalid_review_date; missing_or_invalid_source
+redbus,https://couponpush.com/store/redbus/,False,31,31,0,0,0,0,31,31,31,0,missing_or_invalid_review_date; missing_or_invalid_source

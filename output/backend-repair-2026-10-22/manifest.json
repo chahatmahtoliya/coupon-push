@@ -1,0 +1,23 @@
+{
+  "domain": "api.couponpush.com",
+  "username": "u417551615",
+  "purpose": "Restore missing dependencies used by existing live admin pages",
+  "deployed": false,
+  "files": [
+    {
+      "path": "includes/festival-store-fields.php",
+      "bytes": 4365,
+      "sha256": "7565F167DCDE4A8875ED0C0A3108775329E333680090AD6112D75E345BFFD4A4"
+    },
+    {
+      "path": "includes/partners.php",
+      "bytes": 40425,
+      "sha256": "46D0BC50A6829EEB920A6A7CCADDABA7996D763C7F5BC7CA1D873ED13FA306D5"
+    },
+    {
+      "path": "includes/partner-mail.php",
+      "bytes": 3551,
+      "sha256": "854A3567612F1FAB06E4E92FF3F483EB46FB643248173F6EFBBDC194F5FCF1AD"
+    }
+  ]
+}

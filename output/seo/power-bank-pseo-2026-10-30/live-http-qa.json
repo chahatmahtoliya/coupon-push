@@ -1,0 +1,59 @@
+{
+  "commit": "f8deb62ed",
+  "deployment": "Workers Builds: coupon-push success",
+  "pages": [
+    {
+      "url": "https://couponpush.com/blog/top-5-power-bank-deals-india",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/10000mah-vs-20000mah-power-bank-deals",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/xiaomi-power-bank-4i-10000mah-review-deals",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/anker-nano-30w-power-bank-review-deals",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/power-bank-deals-under-1000",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/power-bank-deals-under-2000",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/20w-vs-30w-fast-charging-power-bank-deals",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/wireless-vs-wired-power-bank-deals",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/amazon-vs-flipkart-power-bank-deals",
+      "status": 200,
+      "metadata_schema_table": true
+    },
+    {
+      "url": "https://couponpush.com/blog/best-and-worst-power-bank-deals",
+      "status": 200,
+      "metadata_schema_table": true
+    }
+  ],
+  "sitemap_lastmods": 10,
+  "mobile_table_css": true,
+  "errors": []
+}

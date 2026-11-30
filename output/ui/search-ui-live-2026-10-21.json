@@ -1,0 +1,112 @@
+{
+  "commit": "0924d08e49b7be7c03f3caf7b33007fedbec90d2",
+  "deployment": "success",
+  "verifiedAt": "2026-10-21T07:27:13.884Z",
+  "pages": [
+    {
+      "path": "/search/",
+      "status": 200,
+      "checks": {
+        "newHeading": true,
+        "searchForm": true,
+        "noindex": true,
+        "canonical": true
+      }
+    },
+    {
+      "path": "/search/?q=amazon",
+      "status": 200,
+      "checks": {
+        "newHeading": true,
+        "searchForm": true,
+        "noindex": true,
+        "canonical": true
+      }
+    },
+    {
+      "path": "/search/?q=zznotastorezz",
+      "status": 200,
+      "checks": {
+        "newHeading": true,
+        "searchForm": true,
+        "noindex": true,
+        "canonical": true
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "/_next/static/chunks/22k5ib5_4z75i.css",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "5c5c88d6f34ac235b6309d374a7f028a0cdc2f563cd7e57aff741b004bff3a17"
+    },
+    {
+      "path": "/_next/static/chunks/1fm6uwefkfrxz.css",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "a069435078f1b1ce406a55d42e5a37a7e56329f94eea1798ca05d62e411805fb"
+    },
+    {
+      "path": "/_next/static/chunks/1bclnuu3f41_u.css",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "fca007db2803d0981fc310e615eb357f5de073c987a5d418a0ae7e363334baa6"
+    },
+    {
+      "path": "/_next/static/chunks/07nldpx3i6mc_.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "054f88462961d603e42fe8d757a8e1734f845527bf0df5b8f3a70a7972e26e2e"
+    },
+    {
+      "path": "/_next/static/chunks/2i51e627rllld.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "a4590375a64190f57d18b357bf576bf111bd5f02f3c93cad0f65fdf176689f46"
+    },
+    {
+      "path": "/_next/static/chunks/3e4keds9ktjdu.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "7e242e7d64eed143f65ed4e01c9e4cca500c41b6d28215a49e167e1cc2682a34"
+    },
+    {
+      "path": "/_next/static/chunks/3skg0s584i60_.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "c0c80ba32035dd7cbd5bf5e5d7048cf4b971c3ce1bd86c2b363322b4b33aee06"
+    },
+    {
+      "path": "/_next/static/chunks/turbopack-455xs2ztxmyi1.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "d0f49d7f6c9626f9a1d396f42e9b0105740d3a620191e74ae039fa9d053badcd"
+    },
+    {
+      "path": "/_next/static/chunks/3v4ks4g4ln9ik.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "4aac50ec39572b6b6c9bbae4dc44dad538a98dd25c8fe340c4a01f8fe449c0a7"
+    },
+    {
+      "path": "/_next/static/chunks/29ip68kyidhdw.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "89e923c163c59744ddd57341b5e3485a43157b1c9ccf215e0de31440435774a5"
+    },
+    {
+      "path": "/_next/static/chunks/1w02-5_locg_m.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "3c82edc55aaef0963880916f286c583bc9922be16a0423072485e6d1de3adfdf"
+    },
+    {
+      "path": "/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "matchesRelease": true,
+      "sha256": "b7adb11ddb85db50a9826b7545625054378814c9afec4a2d49020a1961eba153"
+    }
+  ],
+  "limitation": "HTTP/export and React interaction checks; browser screenshots unavailable."
+}

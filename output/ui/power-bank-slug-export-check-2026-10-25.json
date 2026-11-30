@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "canonical": "https://couponpush.com/Power-Bank-Deals/",
+  "keyword": "Power Bank Deals",
+  "preserved_faq_count": 13,
+  "removed_html": [
+    "frontend-next/out/category/power-banks/index.html"
+  ],
+  "catalog_changed": false,
+  "old_url_redirect": 301,
+  "impact_home_head_tag": true
+}

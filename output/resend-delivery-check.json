@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-10-14T05:42:59.758141+00:00",
+  "sender": "CouponPush Partners <partners@mail.couponpush.com>",
+  "recipient": "delivered@resend.dev",
+  "emailId": "01a138ed-c8f4-7102-83ed-5c0e005a1f35",
+  "providerEvent": "delivered",
+  "transport": "PHP Resend HTTPS API",
+  "partnerIntegrationTestsPassed": 12,
+  "queueTransportChecksPassed": true,
+  "productionDeployed": false
+}

@@ -1,0 +1,259 @@
+/* Shared offer card: photo first, then title, price row with a saving pill,
+   then the store. The whole card is one link or button; only the store name
+   is a second, separate link layered above it. */
+.card {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #eceef2;
+    border-radius: 14px;
+    background: #fff;
+    font-family: var(--font-primary);
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+    border-color: #dde1e7;
+    box-shadow: 0 10px 24px rgba(20, 23, 31, .08);
+}
+
+.media {
+    position: relative;
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    background: #f4f5f7;
+}
+
+.media img {
+    width: 100%;
+    height: 100%;
+    padding: 10%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    transition: transform .4s cubic-bezier(.2, .7, .2, 1);
+}
+
+.media.logo img {
+    width: 58%;
+    height: 44%;
+    padding: 0;
+}
+
+.letter {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: #fff;
+    color: #6b7380;
+    font-family: var(--font-heading, var(--font-primary));
+    font-size: 26px;
+    font-weight: 700;
+    box-shadow: inset 0 0 0 1px #e6e8ec;
+}
+
+@media (hover: hover) {
+    .card:hover .media img {
+        transform: scale(1.04);
+    }
+}
+
+.rank {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 1;
+    min-width: 28px;
+    padding: 4px 7px;
+    border-radius: 7px;
+    background: #14171f;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    padding: 11px 12px 12px;
+}
+
+.title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    min-height: 2.7em;
+    margin: 0;
+    overflow: hidden;
+    color: #1f2430;
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.priceRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.price {
+    display: flex;
+    min-width: 0;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 6px;
+    font-variant-numeric: tabular-nums;
+}
+
+.price strong {
+    color: #14171f;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+.price del {
+    color: #8a919c;
+    font-size: 12.5px;
+}
+
+.offerText {
+    overflow: hidden;
+    color: #14171f;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.25;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.pill {
+    flex-shrink: 0;
+    padding: 3px 7px;
+    border-radius: 6px;
+    background: #dcf5d3;
+    color: #146c2e;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.25;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.pill.code {
+    background: #fff1e9;
+    color: #b8441a;
+}
+
+.store {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    gap: 6px;
+    max-width: 100%;
+    min-height: 24px;
+    overflow: hidden;
+    color: #5b6472;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.store:hover {
+    color: #14171f;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.store img {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #e6e8ec;
+    border-radius: 50%;
+    background: #fff;
+    object-fit: contain;
+}
+
+/* The main action covers the whole card. */
+.stretch {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    padding: 0;
+    border: 0;
+    border-radius: 14px;
+    background: none;
+    cursor: pointer;
+}
+
+.stretch:focus-visible {
+    outline: 3px solid var(--primary, #ff6b35);
+    outline-offset: -3px;
+}
+
+.store:focus-visible {
+    outline: 3px solid var(--primary, #ff6b35);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+@media (max-width: 620px) {
+    .body {
+        gap: 6px;
+        padding: 9px 10px 10px;
+    }
+
+    .title {
+        font-size: 13px;
+    }
+
+    .price strong {
+        font-size: 15.5px;
+    }
+
+    .price del {
+        font-size: 11.5px;
+    }
+
+    .pill {
+        padding: 2px 6px;
+        font-size: 11px;
+    }
+
+    .offerText {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .media img {
+        transition: none;
+    }
+
+    .card:hover .media img {
+        transform: none;
+    }
+}

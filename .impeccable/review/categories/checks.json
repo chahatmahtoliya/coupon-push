@@ -1,0 +1,43 @@
+{
+  "captures": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "categories": 92,
+      "groups": 7,
+      "overflow": false
+    },
+    {
+      "name": "tablet",
+      "width": 820,
+      "categories": 92,
+      "groups": 7,
+      "overflow": false
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "categories": 92,
+      "groups": 7,
+      "overflow": false
+    }
+  ],
+  "passed": [
+    "92 real categories",
+    "7 shopping groups",
+    "Search and clear",
+    "Group filters",
+    "Offer availability filter",
+    "Keyboard clear action",
+    "Empty search recovery",
+    "Category navigation",
+    "No-offer category state",
+    "API error and retry",
+    "Noindex on live query route",
+    "Offline directory fallback",
+    "No JavaScript errors"
+  ],
+  "limitations": [
+    "API responses controlled for repeatable inventory and error-state checks."
+  ]
+}

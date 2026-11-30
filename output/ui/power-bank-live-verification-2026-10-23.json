@@ -1,0 +1,49 @@
+{
+  "status": "live_verified",
+  "commit": "38c1cddbfead280f509dc9d2ac0b1e8956f50546",
+  "checkedAt": "2026-10-23T10:23:53.715Z",
+  "checks": [
+    {
+      "path": "/category/power-banks/",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "path": "/sitemap-categories.xml",
+      "status": 200,
+      "type": "application/xml"
+    },
+    {
+      "path": "/categories/",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "path": "/assets/images/power-bank-hero.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "path": "/savings/",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "path": "/offers/skincare/",
+      "status": 200,
+      "type": "text/html"
+    }
+  ],
+  "faqCount": 13,
+  "lowestListedPrice": 549,
+  "budgetOffers": 25,
+  "canonical": true,
+  "indexable": true,
+  "categorySitemap": true,
+  "directoryLink": true
+}

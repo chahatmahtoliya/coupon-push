@@ -17,469 +17,273 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=clash-display@500,600,700&display=swap">
-<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/styles.css">
 <link rel="stylesheet" href="assets/brand.css">
-<style>
-/* CouponPush rebrand — fonts + coloring only, layout untouched. */
-:root{
---font-sans:"Satoshi",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
---font-serif:"Clash Display","Satoshi",Georgia,serif;
---text-color:#172033;
---text-muted:#606978;
---text-light:#606978;
---border-color:#e5e7eb;
---card-bg:#fff5ee;
---accent-color:#c2410c;
---accent-text:#ffffff;
---active-underline:#c2410c;
-}
-body.dark{
---bg-color:#172033;
---bg-darker:#172033;
---text-color:#ffffff;
---text-muted:#aeb6b0;
---text-light:#aeb6b0;
---border-color:#373b38;
---card-bg:#232a3a;
---accent-color:#c2410c;
---accent-text:#ffffff;
---active-underline:#c2410c;
-}
-.brand{font-family:var(--font-serif);color:#9a3412;}
-.featured-title,.feed-item-title,.popular-item-title,.stay-inspired-title,.follow-name{font-family:var(--font-serif);letter-spacing:-.025em;}
-.label-micro,.feed-item-tag{color:#c2410c;}
-.follow-person a{display:inline-block;font-size:13px;font-weight:600;padding:6px 16px;border:1px solid currentColor;border-radius:20px;text-decoration:none;}
-.brand img{height:32px;width:auto;display:block;}
-:focus-visible{outline:3px solid #f97316;outline-offset:4px;}
-</style>
 <script src="assets/script.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where can I find first-order coupons in India?","acceptedAnswer":{"@type":"Answer","text":"Start at the CouponPush first-order coupons hub, which compares 13 new-user guides with minimums, caps and app rules."}},{"@type":"Question","name":"Why do coupon codes fail at checkout?","acceptedAnswer":{"@type":"Answer","text":"Usually because of excluded items, a minimum-order miss, a new-account check, a wrong platform (app vs website), or an ended campaign. Each store guide explains the exact checks."}}]}</script>
+<!-- site-assets:start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><link rel="stylesheet" href="assets/site-shell.css"><link rel="stylesheet" href="assets/article-navigation.css"><script src="assets/site-shell.js" defer></script><!-- site-assets:end -->
 </head>
 <body>
 <a class="skip-link" href="/blog/#main">Skip to content</a>
-<header class="site-header">
-<div class="container header-row">
-<a class="brand" href="/blog/" aria-label="CouponPush Blog home"><img src="assets/images/couponpush-logo.png" width="160" height="38" alt="CouponPush"></a>
-<nav class="main-nav" aria-label="Primary navigation">
-<a href="/blog/" class="is-active" aria-current="page">Guides</a>
-<a href="/blog/category/coupon-guides/">Coupon guides</a>
-<a href="/blog/research/india-coupon-report-2026">Research</a>
-<a href="/blog/tools/savings-calculator">Tools</a>
-</nav>
-<div class="header-tools">
-<button class="icon-button" type="button" aria-label="Search guides" data-search-open>
-<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-</button>
-<button class="icon-button" type="button" aria-label="Toggle dark mode" data-theme-toggle>
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 0 1 10.5 4 6.5 6.5 0 1 0 20 13.5Z"/></svg>
-</button>
-<div class="header-cta-group">
-<a class="btn-signin" href="/blog/stores/">Stores</a>
-<a class="btn-subscribe" href="/blog/category/coupon-guides/">Subscribe</a>
-</div>
-<button class="menu-button" type="button" aria-expanded="false" aria-label="Open navigation" data-menu-button><span></span><span></span><span></span></button>
-</div>
-</div>
-<nav class="mobile-nav" aria-label="Mobile navigation" data-mobile-nav>
-<a href="/blog/">Guides</a>
-<a href="/blog/category/coupon-guides/">Coupon guides</a>
-<a href="/blog/research/india-coupon-report-2026">Research</a>
-<a href="/blog/tools/savings-calculator">Tools</a>
-<a href="/blog/stores/">Stores</a>
-</nav>
-</header>
+<!-- site-header:start --><div class="cp-site-chrome"><header class="main-header-v2 cp-header is-homepage "><div class="cp-container cp-header-inner"><a class="header-logo cp-logo" aria-label="CouponPush home" href="/"><img src="assets/images/site-logo.png" alt="CouponPush" class="logo-image" width="140" height="34" decoding="async"></a><div class="header-search-desktop cp-search"><form class="search-form"><label class="visually-hidden" for="site-search">Search stores and coupons</label><input id="site-search" type="search" class="search-input" placeholder="Search for stores, coupons &amp; deals..." value><button type="submit" class="search-btn" aria-label="Submit search"><i class="fas fa-search" aria-hidden="true"></i></button></form></div><nav class="header-nav-desktop cp-nav" aria-label="Primary navigation"><a class="nav-link-v2" href="/stores/">Stores</a><div class="nav-dropdown"><a class="nav-link-v2 dropdown-trigger" href="/categories/">Categories <i class="fas fa-chevron-down" aria-hidden="true"></i></a><div class="dropdown-menu-v2"><a class="dropdown-item-v2" href="/Power-Bank-Deals/"><i class="fas fa-tag" aria-hidden="true"></i> Power Banks</a><a class="dropdown-item-v2" href="/category/beauty-health/"><i class="fas fa-spa" aria-hidden="true"></i> Beauty &amp; Health</a><a class="dropdown-item-v2" href="/category/electronics/"><i class="fas fa-laptop" aria-hidden="true"></i> Electronics</a><a class="dropdown-item-v2" href="/category/bus-tickets/"><i class="fas fa-tag" aria-hidden="true"></i> Bus Tickets</a><a class="dropdown-item-v2" href="/category/fashion-lifestyle/"><i class="fas fa-tshirt" aria-hidden="true"></i> Fashion &amp; Lifestyle</a><a class="dropdown-item-v2" href="/category/grocery/"><i class="fas fa-shopping-basket" aria-hidden="true"></i> Grocery</a></div></div><a class="nav-link-v2" href="/coupons/">Coupons</a><a class="nav-link-v2" href="/deals/">Deals</a><a href="/blog/" class="nav-link-v2">Blog</a></nav><button class="hamburger-btn cp-menu-button " aria-label="Open menu" aria-expanded="false" aria-controls="mobile-navigation-dialog" aria-haspopup="dialog" type="button"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button></div></header><div class="mobile-menu-overlay " aria-hidden="true"></div><aside id="mobile-navigation-dialog" class="mobile-menu-drawer cp-mobile-drawer " role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true" hidden><div class="mobile-menu-header"><a class="mobile-menu-logo" href="/"><img src="assets/images/site-logo.png" alt="CouponPush" class="logo-image-mobile" width="120" height="28"></a><button class="mobile-menu-close" aria-label="Close mobile menu" type="button"><i class="fas fa-times" aria-hidden="true"></i></button></div><div class="mobile-menu-search"><form><input type="search" placeholder="Search for stores, coupons &amp; deals..." aria-label="Search stores and coupons" value><button type="submit" aria-label="Submit search"><i class="fas fa-search" aria-hidden="true"></i></button></form></div><nav class="mobile-menu-nav" aria-label="Mobile navigation links"><a class="mobile-menu-item" style="animation-delay:0.05s" href="/stores/"><i class="fas fa-store" aria-hidden="true"></i><span>Stores</span><i class="fas fa-chevron-right arrow" aria-hidden="true"></i></a><a class="mobile-menu-item" style="animation-delay:0.1s" href="/categories/"><i class="fas fa-border-all" aria-hidden="true"></i><span>Categories</span><i class="fas fa-chevron-right arrow" aria-hidden="true"></i></a><a class="mobile-menu-item" style="animation-delay:0.15000000000000002s" href="/coupons/"><i class="fas fa-tags" aria-hidden="true"></i><span>Coupons</span><i class="fas fa-chevron-right arrow" aria-hidden="true"></i></a><a class="mobile-menu-item" style="animation-delay:0.2s" href="/deals/"><i class="fas fa-bolt" aria-hidden="true"></i><span>Deals</span><i class="fas fa-chevron-right arrow" aria-hidden="true"></i></a><a href="/blog/" class="mobile-menu-item" style="animation-delay:0.2s"><i class="fas fa-book-open" aria-hidden="true"></i><span>Blog</span><i class="fas fa-chevron-right arrow" aria-hidden="true"></i></a></nav></aside></div><!-- site-header:end -->
 <main id="main">
-<section class="featured-section featured-simple" aria-labelledby="featured-title">
-<div class="container featured-simple-inner">
-<h1 class="featured-title" id="featured-title">Coupon guides & first-order offers in India</h1>
-<p class="featured-desc">13 first-order coupon guides with minimums, caps and app rules — plus a savings calculator. Updated 24 Sep 2026. Start with the <a href="/blog/first-order-coupons-india">first-order hub</a> or the <a href="/blog/diwali-sale-coupon-guide-2026">Diwali 2026 guide</a>.</p>
+<section class="hero">
+<div class="container hero-intro">
+<div class="reveal">
+<p class="eyebrow">Updated 24 Sep 2026 · India</p>
+<h1>Coupon guides &amp; <span class="ink-accent">first-order offers</span> in India</h1>
+<p class="hero-copy">18 guides with minimums, caps and app rules — plus a savings calculator. Understand the fine print before you check out.</p>
 </div>
-</section>
-<div class="container main-layout">
-<div class="feed-column">
-<div class="feed-tabs" role="tablist" aria-label="Guide filters">
-<button type="button" class="is-active" data-filter="all" aria-pressed="true">For you</button>
-<button type="button" data-filter="Fashion" aria-pressed="false">Fashion</button>
-<button type="button" data-filter="Shopping" aria-pressed="false">Popular</button>
-<button type="button" data-filter="Food &amp; groceries" aria-pressed="false">Latest</button>
+<div class="hero-search reveal">
+<div class="hero-search-panel">
+<form class="guide-search" role="search" action="category/coupon-guides/index.html" data-search-form>
+<label for="guide-query">Find a shopping guide</label>
+<div class="search-box">
+<input id="guide-query" name="q" type="search" placeholder="Amazon, fashion or groceries" data-guide-query>
+<button class="button" type="submit">Search</button>
 </div>
-<form class="search-form" role="search" action="category/coupon-guides/index.html" data-search-form style="margin:16px 0 4px">
-<label class="sr-only" for="guide-query" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Find a shopping guide</label>
-<input class="stay-inspired-input" id="guide-query" name="q" type="search" placeholder="Try Amazon, fashion or groceries" data-guide-query>
-<button class="stay-inspired-button" type="submit" style="width:auto;padding:10px 18px">Search</button>
 </form>
-<p class="story-meta" data-search-status role="status"></p>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Sale hub · Latest</p>
-<h2 class="feed-item-title"><a href="/blog/flipkart-big-billion-days-sale">Flipkart Big Billion Days Sale 2026: Early Access, Offers & Prep</a></h2>
-<p class="feed-item-desc">October 8 early access, October 9 public sale and up to 10% on eligible Axis/ICICI cards.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#e8f0ff;color:#1d4ed8;font-weight:800;font-size:11px">BB</span>
-<div class="feed-item-meta"><span class="feed-item-time">Sale hub · 8 min read</span></div>
-</div>
-<button class="bookmark" type="button" aria-label="Save BBD guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+<div class="popular-searches">
+<span>Popular:</span>
+<a href="/blog/first-order-coupons-india">First-order coupons</a>
+<a href="/blog/diwali-sale-coupon-guide-2026">Diwali 2026</a>
+<a href="/blog/tools/savings-calculator">Savings calculator</a>
 </div>
 </div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#e8f0ff;color:#1d4ed8;font-weight:800;font-size:28px;border-radius:12px">BB</div>
+</div>
+</div>
+</section>
+<section class="guide-section container" aria-label="Latest guides">
+<div class="guides-layout">
+<div>
+<div class="section-heading">
+<div>
+<p class="eyebrow">The feed</p>
+<h2>Latest guides</h2>
+</div>
+</div>
+<div class="filter-bar" aria-label="Filter guides">
+<button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">For you</button>
+<button class="filter-chip" type="button" data-filter="Fashion" aria-pressed="false">Fashion</button>
+<button class="filter-chip" type="button" data-filter="Shopping" aria-pressed="false">Shopping</button>
+<button class="filter-chip" type="button" data-filter="Food &amp; groceries" aria-pressed="false">Food &amp; groceries</button>
+<button class="filter-chip" type="button" data-filter="Beauty" aria-pressed="false">Beauty</button>
+<button class="filter-chip" type="button" data-filter="Travel" aria-pressed="false">Travel</button>
+<button class="filter-chip" type="button" data-filter="Hosting" aria-pressed="false">Hosting</button>
+</div>
+<p class="search-status" data-search-status role="status"></p>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">BB</div>
+<div>
+<p class="eyebrow">Sale hub <span> · 8 min read</span></p>
+<h3><a href="/blog/flipkart-big-billion-days-sale">Flipkart Big Billion Days Sale 2026: Early Access, Offers &amp; Prep</a></h3>
+<p>October 8 early access, October 9 public sale and up to 10% on eligible Axis/ICICI cards.</p>
+</div>
+<a class="guide-arrow" href="/blog/flipkart-big-billion-days-sale" aria-label="Read the Big Billion Days guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Sale hub · Latest</p>
-<h2 class="feed-item-title"><a href="/blog/amazon-great-indian-festival-sale">Amazon Great Indian Festival Sale 2026: Date, Offers & Prep</a></h2>
-<p class="feed-item-desc">Amazon confirms an October 8 start, SBI card offer and Prime benefit.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#fff5ee;color:#c2410c;font-weight:800;font-size:11px">GI</span>
-<div class="feed-item-meta"><span class="feed-item-time">Sale hub · 7 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">GI</div>
+<div>
+<p class="eyebrow">Sale hub <span> · 7 min read</span></p>
+<h3><a href="/blog/amazon-great-indian-festival-sale">Amazon Great Indian Festival Sale 2026: Date, Offers &amp; Prep</a></h3>
+<p>Amazon confirms an October 8 start, SBI card offer and Prime benefit.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save GIF guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#fff5ee;color:#c2410c;font-weight:800;font-size:28px;border-radius:12px">GI</div>
+<a class="guide-arrow" href="/blog/amazon-great-indian-festival-sale" aria-label="Read the Great Indian Festival guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Coupon guide · Latest</p>
-<h2 class="feed-item-title"><a href="/blog/porter-coupon-code">Porter Coupon Code: How to Check App and Packers Offers</a></h2>
-<p class="feed-item-desc">Official truck coupon steps, city packers offers and how to confirm your final fare.</p>
-<div class="feed-item-footer"><div class="feed-item-author"><span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#eaf5f1;color:#16694f;font-weight:800;font-size:11px">Po</span><div class="feed-item-meta"><span class="feed-item-time">Coupon guide · 4 min read</span></div></div></div>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">Po</div>
+<div>
+<p class="eyebrow">Coupon guide <span> · 4 min read</span></p>
+<h3><a href="/blog/porter-coupon-code">Porter Coupon Code: How to Check App and Packers Offers</a></h3>
+<p>Official truck coupon steps, city packers offers and how to confirm your final fare.</p>
 </div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#eaf5f1;color:#16694f;font-weight:800;font-size:28px;border-radius:12px">Po</div>
+<a class="guide-arrow" href="/blog/porter-coupon-code" aria-label="Read the Porter guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Roundup · Latest</p>
-<h2 class="feed-item-title"><a href="/blog/top-coupon-deals-websites-india">Top 6 best coupon & deals websites in India</a></h2>
-<p class="feed-item-desc">CouponPush, CashKaro, GrabOn and more, compared side by side.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#fff5ee;color:#c2410c;font-weight:800;font-size:11px">T6</span>
-<div class="feed-item-meta"><span class="feed-item-time">Roundup · 10 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">T6</div>
+<div>
+<p class="eyebrow">Roundup <span> · 10 min read</span></p>
+<h3><a href="/blog/top-coupon-deals-websites-india">Top 6 best coupon &amp; deals websites in India</a></h3>
+<p>CouponPush, CashKaro, GrabOn and more, compared side by side.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Top 6 guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#fff5ee;color:#c2410c;font-weight:800;font-size:28px;border-radius:12px">T6</div>
+<a class="guide-arrow" href="/blog/top-coupon-deals-websites-india" aria-label="Read the top coupon websites roundup">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Hosting">
-<div class="feed-item-content">
-<p class="feed-item-tag">Hosting · Latest</p>
-<h2 class="feed-item-title"><a href="/blog/hostinger-coupon-code-india">Hostinger coupon code India: prices, review & comparison</a></h2>
-<p class="feed-item-desc">All offers, INR prices, renewal rates and Bluehost/GoDaddy comparison.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#e8f0ff;color:#1d4ed8;font-weight:800;font-size:11px">Ho</span>
-<div class="feed-item-meta"><span class="feed-item-time">Hosting / Hostinger · 14 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Hosting">
+<div class="store-monogram" aria-hidden="true">Ho</div>
+<div>
+<p class="eyebrow">Hosting <span> · 14 min read</span></p>
+<h3><a href="/blog/hostinger-coupon-code-india">Hostinger coupon code India: prices, review &amp; comparison</a></h3>
+<p>All offers, INR prices, renewal rates and Bluehost/GoDaddy comparison.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Hostinger guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#e8f0ff;color:#1d4ed8;font-weight:800;font-size:28px;border-radius:12px">Ho</div>
+<a class="guide-arrow" href="/blog/hostinger-coupon-code-india" aria-label="Read the Hostinger guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Fashion">
-<div class="feed-item-content">
-<p class="feed-item-tag">Fashion</p>
-<h2 class="feed-item-title"><a href="/blog/articles/myntra-first-order-coupon/">Myntra First-Order Coupon: Eligibility and Steps</a></h2>
-<p class="feed-item-desc">Check account eligibility, minimum spend and app restrictions before you order.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#fff0e5;color:#ad481f;font-weight:800;font-size:11px">My</span>
-<div class="feed-item-meta"><span class="feed-item-time">Fashion / Myntra · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Fashion">
+<div class="store-monogram" aria-hidden="true">My</div>
+<div>
+<p class="eyebrow">Fashion <span> / Myntra · 4 min read</span></p>
+<h3><a href="/blog/articles/myntra-first-order-coupon/">Myntra First-Order Coupon: Eligibility and Steps</a></h3>
+<p>Check account eligibility, minimum spend and app restrictions before you order.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Myntra guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#fff0e5;color:#ad481f;font-weight:800;font-size:28px;border-radius:12px">My</div>
+<a class="guide-arrow" href="/blog/articles/myntra-first-order-coupon/" aria-label="Read the Myntra guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Shopping</p>
-<h2 class="feed-item-title"><a href="/blog/amazon-welcome-offers-india">Amazon Welcome Offers: Coupons for New Users in India</a></h2>
-<p class="feed-item-desc">Understand product coupons, membership promotions and payment offers.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:11px">Am</span>
-<div class="feed-item-meta"><span class="feed-item-time">Shopping / Amazon · 5 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Travel">
+<div class="store-monogram" aria-hidden="true">Ma</div>
+<div>
+<p class="eyebrow">Travel <span> / MakeMyTrip · 5 min read</span></p>
+<h3><a href="/blog/makemytrip-welcome-coupon">MakeMyTrip Welcome Coupon: First-Booking Offer Rules</a></h3>
+<p>Review booking eligibility and payment conditions before checkout.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Amazon guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:28px;border-radius:12px">Am</div>
+<a class="guide-arrow" href="/blog/makemytrip-welcome-coupon" aria-label="Read the MakeMyTrip guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Shopping</p>
-<h2 class="feed-item-title"><a href="/blog/flipkart-welcome-coupon">Flipkart Welcome Coupon: Offers for First-Time Shoppers</a></h2>
-<p class="feed-item-desc">Check which account, product and payment conditions apply.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:11px">Fl</span>
-<div class="feed-item-meta"><span class="feed-item-time">Shopping / Flipkart · 5 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">Am</div>
+<div>
+<p class="eyebrow">Shopping <span> / Amazon · 5 min read</span></p>
+<h3><a href="/blog/amazon-welcome-offers-india">Amazon Welcome Offers: Coupons for New Users in India</a></h3>
+<p>Understand product coupons, membership promotions and payment offers.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Flipkart guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:28px;border-radius:12px">Fl</div>
+<a class="guide-arrow" href="/blog/amazon-welcome-offers-india" aria-label="Read the Amazon welcome offers guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Food & groceries">
-<div class="feed-item-content">
-<p class="feed-item-tag">Food &amp; groceries</p>
-<h2 class="feed-item-title"><a href="/blog/swiggy-welcome-coupon">Swiggy Welcome Coupon: First-Order Terms Explained</a></h2>
-<p class="feed-item-desc">Restaurant, location and payment restrictions to check at checkout.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:11px">Sw</span>
-<div class="feed-item-meta"><span class="feed-item-time">Food &amp; groceries / Swiggy · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">Fl</div>
+<div>
+<p class="eyebrow">Shopping <span> / Flipkart · 5 min read</span></p>
+<h3><a href="/blog/flipkart-welcome-coupon">Flipkart Welcome Coupon: Offers for First-Time Shoppers</a></h3>
+<p>Check which account, product and payment conditions apply.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Swiggy guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:28px;border-radius:12px">Sw</div>
+<a class="guide-arrow" href="/blog/flipkart-welcome-coupon" aria-label="Read the Flipkart welcome coupon guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Travel">
-<div class="feed-item-content">
-<p class="feed-item-tag">Travel</p>
-<h2 class="feed-item-title"><a href="/blog/makemytrip-welcome-coupon">MakeMyTrip Welcome Coupon: First-Booking Offer Rules</a></h2>
-<p class="feed-item-desc">Review booking eligibility and payment conditions before checkout.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#eaf2ff;color:#33588c;font-weight:800;font-size:11px">Ma</span>
-<div class="feed-item-meta"><span class="feed-item-time">Travel / MakeMyTrip · 5 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Fashion">
+<div class="store-monogram" aria-hidden="true">AJ</div>
+<div>
+<p class="eyebrow">Fashion <span> / AJIO · 4 min read</span></p>
+<h3><a href="/blog/ajio-welcome-coupon">AJIO Welcome Coupon: First-Order Eligibility and Limits</a></h3>
+<p>Compare app and website offers, eligible styles and discount caps.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save MakeMyTrip guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#eaf2ff;color:#33588c;font-weight:800;font-size:28px;border-radius:12px">Ma</div>
+<a class="guide-arrow" href="/blog/ajio-welcome-coupon" aria-label="Read the AJIO guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Fashion">
-<div class="feed-item-content">
-<p class="feed-item-tag">Fashion</p>
-<h2 class="feed-item-title"><a href="/blog/ajio-welcome-coupon">AJIO Welcome Coupon: First-Order Eligibility and Limits</a></h2>
-<p class="feed-item-desc">Compare app and website offers, eligible styles and discount caps.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#fff0e5;color:#ad481f;font-weight:800;font-size:11px">AJ</span>
-<div class="feed-item-meta"><span class="feed-item-time">Fashion / AJIO · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Beauty">
+<div class="store-monogram" aria-hidden="true">Ny</div>
+<div>
+<p class="eyebrow">Beauty <span> / Nykaa · 4 min read</span></p>
+<h3><a href="/blog/nykaa-welcome-coupon">Nykaa Welcome Coupon: New-User Offers and Exclusions</a></h3>
+<p>Read the exclusions and compare flat and percentage discounts.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save AJIO guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#fff0e5;color:#ad481f;font-weight:800;font-size:28px;border-radius:12px">AJ</div>
+<a class="guide-arrow" href="/blog/nykaa-welcome-coupon" aria-label="Read the Nykaa guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Beauty">
-<div class="feed-item-content">
-<p class="feed-item-tag">Beauty</p>
-<h2 class="feed-item-title"><a href="/blog/nykaa-welcome-coupon">Nykaa Welcome Coupon: New-User Offers and Exclusions</a></h2>
-<p class="feed-item-desc">Read the exclusions and compare flat and percentage discounts.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#fcecf1;color:#a1325c;font-weight:800;font-size:11px">Ny</span>
-<div class="feed-item-meta"><span class="feed-item-time">Beauty / Nykaa · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Food & groceries">
+<div class="store-monogram" aria-hidden="true">Sw</div>
+<div>
+<p class="eyebrow">Food &amp; groceries <span> / Swiggy · 4 min read</span></p>
+<h3><a href="/blog/swiggy-welcome-coupon">Swiggy Welcome Coupon: First-Order Terms Explained</a></h3>
+<p>Restaurant, location and payment restrictions to check at checkout.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Nykaa guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#fcecf1;color:#a1325c;font-weight:800;font-size:28px;border-radius:12px">Ny</div>
+<a class="guide-arrow" href="/blog/swiggy-welcome-coupon" aria-label="Read the Swiggy guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Food & groceries">
-<div class="feed-item-content">
-<p class="feed-item-tag">Food &amp; groceries</p>
-<h2 class="feed-item-title"><a href="/blog/zomato-welcome-coupon">Zomato Welcome Coupon: New-User Rules and Restrictions</a></h2>
-<p class="feed-item-desc">Understand account eligibility and restaurant-specific conditions.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:11px">Zo</span>
-<div class="feed-item-meta"><span class="feed-item-time">Food &amp; groceries / Zomato · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Food & groceries">
+<div class="store-monogram" aria-hidden="true">Zo</div>
+<div>
+<p class="eyebrow">Food &amp; groceries <span> / Zomato · 4 min read</span></p>
+<h3><a href="/blog/zomato-welcome-coupon">Zomato Welcome Coupon: New-User Rules and Restrictions</a></h3>
+<p>Understand account eligibility and restaurant-specific conditions.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Zomato guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:28px;border-radius:12px">Zo</div>
+<a class="guide-arrow" href="/blog/zomato-welcome-coupon" aria-label="Read the Zomato guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Food & groceries">
-<div class="feed-item-content">
-<p class="feed-item-tag">Food &amp; groceries</p>
-<h2 class="feed-item-title"><a href="/blog/blinkit-welcome-coupon">Blinkit Welcome Coupon: Minimum Order and Eligibility</a></h2>
-<p class="feed-item-desc">Compare the discount with the full basket total before paying.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:11px">Bl</span>
-<div class="feed-item-meta"><span class="feed-item-time">Food &amp; groceries / Blinkit · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Food & groceries">
+<div class="store-monogram" aria-hidden="true">Bl</div>
+<div>
+<p class="eyebrow">Food &amp; groceries <span> / Blinkit · 4 min read</span></p>
+<h3><a href="/blog/blinkit-welcome-coupon">Blinkit Welcome Coupon: Minimum Order and Eligibility</a></h3>
+<p>Compare the discount with the full basket total before paying.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Blinkit guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:28px;border-radius:12px">Bl</div>
+<a class="guide-arrow" href="/blog/blinkit-welcome-coupon" aria-label="Read the Blinkit guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Food & groceries">
-<div class="feed-item-content">
-<p class="feed-item-tag">Food &amp; groceries</p>
-<h2 class="feed-item-title"><a href="/blog/zepto-welcome-coupon">Zepto Welcome Coupon: New-User Offer Explained</a></h2>
-<p class="feed-item-desc">Review location, basket and account conditions in the app.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:11px">Ze</span>
-<div class="feed-item-meta"><span class="feed-item-time">Food &amp; groceries / Zepto · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Food & groceries">
+<div class="store-monogram" aria-hidden="true">Ze</div>
+<div>
+<p class="eyebrow">Food &amp; groceries <span> / Zepto · 4 min read</span></p>
+<h3><a href="/blog/zepto-welcome-coupon">Zepto Welcome Coupon: New-User Offer Explained</a></h3>
+<p>Review location, basket and account conditions in the app.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Zepto guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:28px;border-radius:12px">Ze</div>
+<a class="guide-arrow" href="/blog/zepto-welcome-coupon" aria-label="Read the Zepto guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Food & groceries">
-<div class="feed-item-content">
-<p class="feed-item-tag">Food &amp; groceries</p>
-<h2 class="feed-item-title"><a href="/blog/bigbasket-welcome-coupon">BigBasket Welcome Coupon: First-Purchase Offer Guide</a></h2>
-<p class="feed-item-desc">Check current campaign terms and avoid relying on expired codes.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:11px">Bi</span>
-<div class="feed-item-meta"><span class="feed-item-time">Food &amp; groceries / BigBasket · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Food & groceries">
+<div class="store-monogram" aria-hidden="true">Bi</div>
+<div>
+<p class="eyebrow">Food &amp; groceries <span> / BigBasket · 4 min read</span></p>
+<h3><a href="/blog/bigbasket-welcome-coupon">BigBasket Welcome Coupon: First-Purchase Offer Guide</a></h3>
+<p>Check current campaign terms and avoid relying on expired codes.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save BigBasket guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:28px;border-radius:12px">Bi</div>
+<a class="guide-arrow" href="/blog/bigbasket-welcome-coupon" aria-label="Read the BigBasket guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Shopping</p>
-<h2 class="feed-item-title"><a href="/blog/meesho-welcome-coupon">Meesho Welcome Coupon: First-Purchase Discount Guide</a></h2>
-<p class="feed-item-desc">See how account, catalogue and delivery conditions affect the total.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:11px">Me</span>
-<div class="feed-item-meta"><span class="feed-item-time">Shopping / Meesho · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">Me</div>
+<div>
+<p class="eyebrow">Shopping <span> / Meesho · 4 min read</span></p>
+<h3><a href="/blog/meesho-welcome-coupon">Meesho Welcome Coupon: First-Purchase Discount Guide</a></h3>
+<p>See how account, catalogue and delivery conditions affect the total.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save Meesho guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:28px;border-radius:12px">Me</div>
+<a class="guide-arrow" href="/blog/meesho-welcome-coupon" aria-label="Read the Meesho guide">↗</a>
 </article>
-<article class="feed-item" data-article-topic="Shopping">
-<div class="feed-item-content">
-<p class="feed-item-tag">Shopping</p>
-<h2 class="feed-item-title"><a href="/blog/firstcry-welcome-coupon">FirstCry Welcome Coupon: New-User Eligibility and Savings</a></h2>
-<p class="feed-item-desc">Check category exclusions, household limits and stacking rules.</p>
-<div class="feed-item-footer">
-<div class="feed-item-author">
-<span class="feed-item-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:11px">Fi</span>
-<div class="feed-item-meta"><span class="feed-item-time">Shopping / FirstCry · 4 min read</span></div>
+<article class="guide-row reveal" data-article-topic="Shopping">
+<div class="store-monogram" aria-hidden="true">Fi</div>
+<div>
+<p class="eyebrow">Shopping <span> / FirstCry · 4 min read</span></p>
+<h3><a href="/blog/firstcry-welcome-coupon">FirstCry Welcome Coupon: New-User Eligibility and Savings</a></h3>
+<p>Check category exclusions, household limits and stacking rules.</p>
 </div>
-<button class="bookmark" type="button" aria-label="Save FirstCry guide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-</div>
-</div>
-<div class="feed-item-image-wrapper" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:28px;border-radius:12px">Fi</div>
+<a class="guide-arrow" href="/blog/firstcry-welcome-coupon" aria-label="Read the FirstCry guide">↗</a>
 </article>
-<div class="empty-state" data-empty-state hidden style="padding:28px 0">
-<p class="feed-item-title" role="status">No guides found</p>
-<p class="feed-item-desc">Try another store or choose For you.</p>
-<button class="btn-subscribe" data-search-reset type="button">Clear search and filters</button>
-</div>
-<div class="explore-more-container">
-<a class="explore-more" href="/blog/category/coupon-guides/">Explore all stories <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+<div class="empty-state" data-empty-state hidden>
+<h2>No guides found</h2>
+<p>Try another store or topic, or clear the search.</p>
+<button class="button" data-search-reset type="button">Clear search and filters</button>
 </div>
 </div>
-<aside class="sidebar-column">
-<section class="sidebar-section" aria-labelledby="popular-title">
-<h2 class="sidebar-title" id="popular-title">Popular on couponpush</h2>
+<aside class="guide-sidebar">
+<div class="savings-note reveal">
+<p class="eyebrow">Before you check out</p>
+<h2>Big discount.<br>Better deal?</h2>
+<p>A minimum spend, discount cap or delivery fee can change the answer. Work it out in seconds.</p>
+<a class="button button--light" href="/blog/tools/savings-calculator">Work out your saving <span aria-hidden="true">↗</span></a>
+</div>
+<div class="sidebar-block reveal">
+<h2>Popular on CouponPush</h2>
 <div class="popular-list">
-<div class="popular-item"><span class="popular-number">01</span><div class="popular-item-content"><a class="popular-item-title" href="/blog/articles/myntra-first-order-coupon/">First-order coupons: what new shoppers should know</a><span class="popular-item-meta">Fashion · 4 min read</span></div></div>
-<div class="popular-item"><span class="popular-number">02</span><div class="popular-item-content"><a class="popular-item-title" href="/blog/amazon-welcome-offers-india">A guide to Amazon welcome offers</a><span class="popular-item-meta">Shopping · 5 min read</span></div></div>
-<div class="popular-item"><span class="popular-number">03</span><div class="popular-item-content"><a class="popular-item-title" href="/blog/flipkart-welcome-coupon">Find your way around Flipkart welcome offers</a><span class="popular-item-meta">Shopping · 5 min read</span></div></div>
-<div class="popular-item"><span class="popular-number">04</span><div class="popular-item-content"><a class="popular-item-title" href="/blog/nykaa-welcome-coupon">Before you use a Nykaa welcome coupon</a><span class="popular-item-meta">Beauty · 4 min read</span></div></div>
-<div class="popular-item"><span class="popular-number">05</span><div class="popular-item-content"><a class="popular-item-title" href="/blog/swiggy-welcome-coupon">How Swiggy new-user offers work</a><span class="popular-item-meta">Food &amp; groceries · 4 min read</span></div></div>
+<div class="article-row indexed"><span class="article-number">01</span><div><h3><a href="/blog/articles/myntra-first-order-coupon/">First-order coupons: what new shoppers should know</a></h3><p>Fashion · 4 min read</p></div></div>
+<div class="article-row indexed"><span class="article-number">02</span><div><h3><a href="/blog/amazon-welcome-offers-india">A guide to Amazon welcome offers</a></h3><p>Shopping · 5 min read</p></div></div>
+<div class="article-row indexed"><span class="article-number">03</span><div><h3><a href="/blog/flipkart-welcome-coupon">Find your way around Flipkart welcome offers</a></h3><p>Shopping · 5 min read</p></div></div>
+<div class="article-row indexed"><span class="article-number">04</span><div><h3><a href="/blog/nykaa-welcome-coupon">Before you use a Nykaa welcome coupon</a></h3><p>Beauty · 4 min read</p></div></div>
+<div class="article-row indexed"><span class="article-number">05</span><div><h3><a href="/blog/swiggy-welcome-coupon">How Swiggy new-user offers work</a></h3><p>Food &amp; groceries · 4 min read</p></div></div>
 </div>
-</section>
-<section class="sidebar-section" aria-labelledby="topics-title">
-<h2 class="sidebar-title" id="topics-title">Discover by topic</h2>
-<div class="topic-container">
-<a class="topic-pill" href="/blog/category/coupon-guides/">Shopping</a>
-<a class="topic-pill" href="/blog/category/coupon-guides/">Fashion</a>
-<a class="topic-pill" href="/blog/category/coupon-guides/">Beauty</a>
-<a class="topic-pill" href="/blog/category/coupon-guides/">Food &amp; groceries</a>
-<a class="topic-pill" href="/blog/category/coupon-guides/">Travel</a>
-<a class="topic-pill" href="/blog/tools/savings-calculator">Savings calculator</a>
-<a class="topic-pill" href="/blog/tools/emi-calculator">EMI calculator</a>
 </div>
-</section>
-<section class="sidebar-section" aria-labelledby="inspired-title">
-<div class="stay-inspired-box">
-<h2 class="stay-inspired-title" id="inspired-title">Before you check out</h2>
-<p class="stay-inspired-desc">A minimum spend, discount cap or delivery fee can change the answer. Work out your saving first.</p>
-<a class="stay-inspired-button" href="/blog/tools/savings-calculator" style="display:block;text-align:center;text-decoration:none">Try the calculator</a>
-<p class="stay-inspired-disclaimer">Offer terms can change. Always check before you pay.</p>
+<div class="sidebar-block reveal">
+<h2>Explore by topic</h2>
+<div class="sidebar-links">
+<a href="/blog/category/coupon-guides/">Shopping</a>
+<a href="/blog/category/coupon-guides/">Fashion</a>
+<a href="/blog/category/coupon-guides/">Beauty</a>
+<a href="/blog/category/coupon-guides/">Food &amp; groceries</a>
+<a href="/blog/tools/savings-calculator">Savings calculator</a>
+<a href="/blog/tools/emi-calculator">EMI calculator</a>
 </div>
-</section>
-<section class="sidebar-section" aria-labelledby="stores-title">
-<div class="follow-header">
-<h2 class="sidebar-title" id="stores-title">Explore stores</h2>
-<a class="view-all-link" href="/blog/stores/">View all</a>
 </div>
-<div class="follow-list">
-<div class="follow-item"><div class="follow-author-info"><span class="follow-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#fff0e5;color:#ad481f;font-weight:800;font-size:13px">My</span><div class="follow-meta"><span class="follow-name">Myntra</span><span class="follow-desc">Fashion guide</span></div></div><span class="follow-person"><a href="/blog/articles/myntra-first-order-coupon/">Myntra First-Order Coupon: Eligibility and Steps</a></span></div>
-<div class="follow-item"><div class="follow-author-info"><span class="follow-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#f0f3f7;color:#46546a;font-weight:800;font-size:13px">Am</span><div class="follow-meta"><span class="follow-name">Amazon</span><span class="follow-desc">Shopping guide</span></div></div><span class="follow-person"><a href="/blog/amazon-welcome-offers-india">Amazon Welcome Offers: Coupons for New Users in India</a></span></div>
-<div class="follow-item"><div class="follow-author-info"><span class="follow-avatar" aria-hidden="true" style="display:grid;place-items:center;background:#edf6ed;color:#34623d;font-weight:800;font-size:13px">Sw</span><div class="follow-meta"><span class="follow-name">Swiggy</span><span class="follow-desc">Food guide</span></div></div><span class="follow-person"><a href="/blog/swiggy-welcome-coupon">Swiggy Welcome Coupon: First-Order Terms Explained</a></span></div>
+<div class="sidebar-block reveal">
+<h2>Looking for a code?</h2>
+<p>Store overviews and live coupon listings sit in the CouponPush directory.</p>
+<a class="text-link" href="/stores/">Browse stores →</a>
 </div>
-</section>
 </aside>
 </div>
+</section>
+
+
+
+
+
+
+<section class="container" aria-labelledby="power-bank-guides"><p class="eyebrow">Power bank buying guides</p><h2 id="power-bank-guides">Compare power bank deals before you buy</h2><p>Choose a guide by budget, capacity, format or retailer.</p><ul><li><a href="https://couponpush.com/blog/top-5-power-bank-deals-india">Top 5 Power Banks to Compare for Deals in India</a></li><li><a href="https://couponpush.com/blog/10000mah-vs-20000mah-power-bank-deals">10000 vs 20000 mAh Power Bank: Which One Should You Choose?</a></li><li><a href="https://couponpush.com/blog/xiaomi-power-bank-4i-10000mah-review-deals">Xiaomi Power Bank 4i 10000mAh Review: Deal Buying Guide</a></li><li><a href="https://couponpush.com/blog/anker-nano-30w-power-bank-review-deals">Anker Nano 30W Power Bank Review: Is the Deal Worth It?</a></li><li><a href="https://couponpush.com/blog/power-bank-deals-under-1000">Power Bank Deals Under ₹1000: A Budget Buying Checklist</a></li><li><a href="https://couponpush.com/blog/power-bank-deals-under-2000">Best Power Bank Deals Under ₹2000: What to Prioritise</a></li><li><a href="https://couponpush.com/blog/20w-vs-30w-fast-charging-power-bank-deals">20W vs 30W Power Bank Deals: When Is More Worth Paying For?</a></li><li><a href="https://couponpush.com/blog/wireless-vs-wired-power-bank-deals">Wireless vs Wired Power Bank Deals: Which Offers Better Value?</a></li><li><a href="https://couponpush.com/blog/amazon-vs-flipkart-power-bank-deals">Amazon vs Flipkart Power Bank Deals: Compare the Final Cost</a></li><li><a href="https://couponpush.com/blog/best-and-worst-power-bank-deals">Best and Worst Power Bank Deals: 7 Checks Before Buying</a></li><li><a href="https://couponpush.com/blog/ambrane-power-bank-deals">Ambrane Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/lapcare-power-bank-deals">Lapcare Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/nu-republic-power-bank-deals">Nu Republic Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/pebble-power-bank-deals">Pebble Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/portronics-power-bank-deals">Portronics Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/spigen-power-bank-deals">Spigen Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/stuffcool-power-bank-deals">Stuffcool Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/ugreen-power-bank-deals">UGREEN Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/urbn-power-bank-deals">URBN Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/zebronics-power-bank-deals">Zebronics Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/ptron-power-bank-deals">pTron Power Bank Deals in India: Models, Prices and Guide</a></li><li><a href="https://couponpush.com/blog/5000mah-mini-power-bank-deals-india">5000mAh Mini Power Bank Deals in India: Prices and Who They Suit</a></li><li><a href="https://couponpush.com/blog/best-10000mah-power-bank-deals-india">10000mAh Power Bank Deals in India: Compare Prices by Brand</a></li><li><a href="https://couponpush.com/blog/20000mah-power-bank-deals-india">20000mAh Power Bank Deals in India: Prices, Brands and Output</a></li><li><a href="https://couponpush.com/blog/high-capacity-power-bank-deals-25000mah-and-above">High-Capacity Power Bank Deals: 25000mAh and Above in India</a></li><li><a href="https://couponpush.com/blog/fast-charging-power-bank-deals-22-5w">Fast Charging Power Bank Deals: 22.5W Models in India</a></li><li><a href="https://couponpush.com/blog/65w-laptop-power-bank-deals-india">65W Laptop Power Bank Deals in India: Models and Prices</a></li><li><a href="https://couponpush.com/blog/magnetic-wireless-power-bank-deals-india">Magnetic and Wireless Power Bank Deals in India: Models and Prices</a></li><li><a href="https://couponpush.com/blog/power-bank-with-built-in-cable-deals-india">Power Banks With a Built-In Cable: Deals in India</a></li><li><a href="https://couponpush.com/blog/premium-power-bank-deals-above-3000">Premium Power Bank Deals Above ₹3000 in India: Are They Worth It?</a></li><li><a href="https://couponpush.com/blog/power-bank-brands-compared-india">Power Bank Brands Compared: Prices and Range in India</a></li><li><a href="https://couponpush.com/blog/power-bank-mrp-vs-sale-price-india">Power Bank MRP vs Sale Price: How Big Are the Discounts in India?</a></li><li><a href="https://couponpush.com/blog/how-to-choose-a-power-bank-india">How to Choose a Power Bank in India: Capacity, Ports and Charging Speed</a></li></ul></section>
 </main>
-<footer class="site-footer">
-<div class="container">
-<div class="footer-grid">
-<div class="footer-brand-col">
-<a class="brand" href="/blog/" aria-label="CouponPush Blog home"><img src="assets/images/couponpush-logo.png" width="160" height="38" alt="CouponPush"></a>
-<p>Insights, ideas, and stories that matter. Learn and grow with our community.</p>
-</div>
-<div class="footer-col">
-<strong>Read</strong>
-<a href="/blog/category/coupon-guides/">Stories</a>
-<a href="/blog/stores/">Categories</a>
-<a href="/blog/category/coupon-guides/">Latest posts</a>
-</div>
-<div class="footer-col">
-<strong>About</strong>
-<a href="/blog/research/india-coupon-report-2026">Our method</a>
-<a href="/blog/tools/savings-calculator">Savings calculator</a>
-<a href="/blog/stores/">Contact</a>
-</div>
-</div>
-<div class="footer-bottom">
-<span>Published globally</span>
-<span>© <span data-year>2026</span> couponpush. All rights reserved.</span>
-</div>
-</div>
-</footer>
-<dialog class="search-dialog" data-search-dialog aria-labelledby="search-title">
-<div class="search-dialog-inner">
-<div class="search-dialog-top">
-<h2 id="search-title">Search guides</h2>
-<button class="dialog-close" type="button" aria-label="Close search" data-search-close>×</button>
-</div>
-<form class="search-form" role="search" action="category/coupon-guides/index.html" data-search-form>
-<input id="dialog-query" name="q" type="search" placeholder="Try Amazon, fashion or groceries" data-guide-query-dialog>
-<button type="submit">Search</button>
-</form>
-</div>
-</dialog>
-<script>
-(function(){
-var btn=document.querySelector('[data-menu-button]'),nav=document.querySelector('[data-mobile-nav]');
-if(btn&&nav){btn.addEventListener('click',function(){var open=btn.getAttribute('aria-expanded')!=='true';btn.setAttribute('aria-expanded',String(open));nav.classList.toggle('is-open',open);});}
-var t=document.querySelector('[data-theme-toggle]');
-if(t){t.addEventListener('click',function(){document.body.classList.toggle('dark');});}
-var dlg=document.querySelector('[data-search-dialog]');
-var openers=document.querySelectorAll('[data-search-open]');
-openers.forEach(function(b){b.addEventListener('click',function(){if(dlg&&dlg.showModal)dlg.showModal();});});
-var closer=document.querySelector('[data-search-close]');
-if(closer&&dlg){closer.addEventListener('click',function(){dlg.close();});}
-document.querySelectorAll('.bookmark').forEach(function(b){b.addEventListener('click',function(){var saved=b.classList.toggle('is-saved');b.setAttribute('aria-pressed',String(saved));});});
-var tabs=document.querySelectorAll('.feed-tabs [data-filter]');
-tabs.forEach(function(tab){tab.addEventListener('click',function(){tabs.forEach(function(o){o.classList.toggle('is-active',o===tab);});});});
-})();
-</script>
+<!-- site-footer:start --><div class="cp-site-chrome"><footer class="cp-footer"><div class="cp-container cp-footer-grid"><div class="cp-footer-brand"><a aria-label="CouponPush home" class="cp-footer-logo-link" href="/"><img src="assets/images/site-logo.png" alt="CouponPush" class="cp-footer-logo-image" width="164" height="38"></a><p>Your one-stop destination for the best coupons, deals &amp; offers from top brands. Save more, shop smart!</p><a href="/about/#offer-checks">How we label offers</a></div><div class="cp-footer-col"><h2>Quick Links</h2><a href="/coupons/">All Coupons</a><a href="/stores/">Stores</a><a href="/categories/">Categories</a><a href="/deals/">Product Deals</a><a href="/offers/">Seasonal Offers</a><a href="/blog/">Shopping Guides</a><a href="/blog/tools/">Calculators &amp; Tools</a><a href="/site-map/">Site Map</a></div><div class="cp-footer-col"><h2>Customer Support</h2><a href="/contact/">Help &amp; Contact</a><a href="/about/">About CouponPush</a><a href="/blog/embed/">Publisher Resources</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms &amp; Disclosures</a></div><div class="cp-footer-col cp-footer-updates"><h2>Stay Updated</h2><p>Get the latest deals &amp; offers directly in your inbox.</p><form class="cp-footer-form"><label class="visually-hidden" for="footer-email">Email address</label><input id="footer-email" type="email" placeholder="Enter your email"><button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane" aria-hidden="true"></i></button></form></div></div><div class="cp-container cp-footer-bottom"><p>&#xa9; 2026 CouponPush. All rights reserved.</p><p>Made with <span aria-hidden="true">&#x2764;</span> for smart shoppers</p><div class="cp-payment-row" aria-label="Supported payments"><span>VISA</span><span>MC</span><span>RuPay</span><span>UPI</span></div></div></footer></div><!-- site-footer:end -->
 </body>
 </html>

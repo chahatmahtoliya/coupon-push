@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "deconstruct",
+    "url": "https://couponpush.com/store/deconstruct/",
+    "status": 200,
+    "noindex": true,
+    "canonical": [
+      "https://couponpush.com/store/deconstruct/"
+    ],
+    "title": "Deconstruct Offers & Deals in India | CouponPush",
+    "zero_inventory_text": true
+  },
+  {
+    "slug": "snitch",
+    "url": "https://couponpush.com/store/snitch/",
+    "status": 200,
+    "noindex": true,
+    "canonical": [
+      "https://couponpush.com/store/snitch/"
+    ],
+    "title": "Snitch Offers & Deals in India | CouponPush",
+    "zero_inventory_text": true
+  },
+  {
+    "slug": "pilgrim",
+    "url": "https://couponpush.com/store/pilgrim/",
+    "status": 200,
+    "noindex": true,
+    "canonical": [
+      "https://couponpush.com/store/pilgrim/"
+    ],
+    "title": "Pilgrim Offers & Deals in India | CouponPush",
+    "zero_inventory_text": true
+  },
+  {
+    "slug": "newme",
+    "url": "https://couponpush.com/store/newme/",
+    "status": 200,
+    "noindex": true,
+    "canonical": [
+      "https://couponpush.com/store/newme/"
+    ],
+    "title": "NEWME Offers & Deals in India | CouponPush",
+    "zero_inventory_text": true
+  },
+  {
+    "slug": "foxtale",
+    "url": "https://couponpush.com/store/foxtale/",
+    "status": 200,
+    "noindex": true,
+    "canonical": [
+      "https://couponpush.com/store/foxtale/"
+    ],
+    "title": "Foxtale Offers & Deals in India | CouponPush",
+    "zero_inventory_text": true
+  },
+  {
+    "slug": "plum",
+    "url": "https://couponpush.com/store/plum/",
+    "status": 200,
+    "noindex": true,
+    "canonical": [
+      "https://couponpush.com/store/plum/"
+    ],
+    "title": "Plum Offers & Deals | CouponPush",
+    "zero_inventory_text": true
+  },
+  {
+    "slug": "cetaphil-coupon-code",
+    "url": "https://couponpush.com/store/cetaphil-coupon-code/",
+    "status": 200,
+    "noindex": false,
+    "canonical": [
+      "https://couponpush.com/store/cetaphil-coupon-code/"
+    ],
+    "title": "Cetaphil Offers & Deals in India | CouponPush",
+    "zero_inventory_text": false
+  }
+]

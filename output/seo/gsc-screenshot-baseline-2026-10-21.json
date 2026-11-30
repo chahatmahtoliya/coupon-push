@@ -1,0 +1,34 @@
+{
+  "source": "User-provided screenshot, Screenshot 2026-10-21 105858.png",
+  "recorded_on": "2026-10-21",
+  "source_type": "Search Console metrics displayed in CouponPush admin",
+  "date_range": null,
+  "property": null,
+  "country_filter": null,
+  "limitations": [
+    "Date range, property selector, and filters are cropped out; do not assume a 90-day or India-only window.",
+    "Manually transcribed visible rows only; not an API export.",
+    "Query and page tables are separate aggregates, not query-to-landing-page pairs.",
+    "Page impressions must not be summed and compared with property-level impressions as equivalent measures.",
+    "Missing or anonymized query rows mean the four homepage clicks cannot be assigned to branded searches from this screenshot.",
+    "A further category URL is partly visible and has been omitted rather than reconstructed."
+  ],
+  "totals": {"clicks": 5, "impressions": 110, "ctr_percent": 4.5, "average_position": 5.5},
+  "queries": [
+    {"query": "flipkart coupon code for earbuds", "clicks": 1, "impressions": 1},
+    {"query": "amazon coupon code for headphones", "clicks": 0, "impressions": 1},
+    {"query": "blinkit coupon code", "clicks": 0, "impressions": 2},
+    {"query": "couponpush.com", "clicks": 0, "impressions": 27},
+    {"query": "derma co buy 1 get 1 sale last date", "clicks": 0, "impressions": 1},
+    {"query": "the derma co promo code", "clicks": 0, "impressions": 2}
+  ],
+  "pages": [
+    {"url": "https://couponpush.com/", "clicks": 4, "impressions": 54},
+    {"url": "https://couponpush.com/store/flipkart/", "clicks": 1, "impressions": 18},
+    {"url": "https://couponpush.com/about/", "clicks": 0, "impressions": 47},
+    {"url": "https://couponpush.com/blog/", "clicks": 0, "impressions": 58},
+    {"url": "https://couponpush.com/blog/flipkart-big-billion-days-sale", "clicks": 0, "impressions": 6},
+    {"url": "https://couponpush.com/blog/top-coupon-deals-websites-india", "clicks": 0, "impressions": 17},
+    {"url": "https://couponpush.com/categories/", "clicks": 0, "impressions": 38}
+  ]
+}

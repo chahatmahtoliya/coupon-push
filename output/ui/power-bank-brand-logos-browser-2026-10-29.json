@@ -1,0 +1,61 @@
+{
+  "origin": "https://couponpush.com",
+  "results": [
+    {
+      "width": 1440,
+      "logos": 8,
+      "filterWorks": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "logos": 8,
+      "filterWorks": true,
+      "errors": []
+    },
+    {
+      "store": "ambrane",
+      "logoLoaded": true
+    },
+    {
+      "store": "urbn",
+      "logoLoaded": true
+    },
+    {
+      "store": "portronics",
+      "logoLoaded": true
+    },
+    {
+      "store": "ptron",
+      "logoLoaded": true
+    },
+    {
+      "store": "lapcare",
+      "logoLoaded": true
+    },
+    {
+      "store": "spigen",
+      "logoLoaded": true
+    },
+    {
+      "store": "stuffcool",
+      "logoLoaded": true
+    },
+    {
+      "store": "ugreen",
+      "logoLoaded": true
+    },
+    {
+      "store": "zebronics",
+      "logoLoaded": true
+    },
+    {
+      "store": "pebble",
+      "logoLoaded": true
+    },
+    {
+      "store": "nu-republic",
+      "logoLoaded": true
+    }
+  ]
+}

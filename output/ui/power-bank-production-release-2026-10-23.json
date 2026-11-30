@@ -1,0 +1,88 @@
+{
+  "status": "live_verified",
+  "commit": "38c1cddbfead280f509dc9d2ac0b1e8956f50546",
+  "previousProductionCommit": "06db840e2",
+  "releaseWorkspace": "D:/Cpush/tmp/power-bank-release-20261023",
+  "page": "https://couponpush.com/category/power-banks/",
+  "checks": {
+    "productionBuild": true,
+    "typeScript": true,
+    "canonicalOriginTests": 9,
+    "pseoRegressionTests": 8,
+    "seoAudit": true,
+    "brokenInternalLinks": 0,
+    "noncanonicalLinks": 0,
+    "orphanIndexablePages": 0,
+    "imageErrors": 0,
+    "existingHtmlPagesRemoved": 0,
+    "faqCount": 13,
+    "powerBankOffers": 236
+  },
+  "pushed": true,
+  "productionCommit": "38c1cddbfead280f509dc9d2ac0b1e8956f50546",
+  "releaseSourceScope": "Power bank/category UI, FAQ, metadata and required assets; existing production SEO changes preserved.",
+  "liveVerification": {
+    "status": "live_verified",
+    "commit": "38c1cddbfead280f509dc9d2ac0b1e8956f50546",
+    "checkedAt": "2026-10-23T10:23:53.715Z",
+    "checks": [
+      {
+        "path": "/category/power-banks/",
+        "status": 200,
+        "type": "text/html"
+      },
+      {
+        "path": "/sitemap-categories.xml",
+        "status": 200,
+        "type": "application/xml"
+      },
+      {
+        "path": "/categories/",
+        "status": 200,
+        "type": "text/html"
+      },
+      {
+        "path": "/assets/images/power-bank-hero.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "type": "text/html"
+      },
+      {
+        "path": "/savings/",
+        "status": 200,
+        "type": "text/html"
+      },
+      {
+        "path": "/offers/skincare/",
+        "status": 200,
+        "type": "text/html"
+      }
+    ],
+    "faqCount": 13,
+    "lowestListedPrice": 549,
+    "budgetOffers": 25,
+    "canonical": true,
+    "indexable": true,
+    "categorySitemap": true,
+    "directoryLink": true
+  },
+  "browserVerification": {
+    "legacyCategoryLinkOpensCleanUrl": true,
+    "visibleOffers": 236,
+    "visibleFaqs": 13,
+    "consoleErrors": 0,
+    "heroScreenshot": "D:/Cpush/output/ui/power-bank-production-hero-2026-10-23.png",
+    "faqScreenshot": "D:/Cpush/output/ui/power-bank-production-faq-2026-10-23.png"
+  },
+  "deployment": {
+    "sha": "38c1cddbfead280f509dc9d2ac0b1e8956f50546",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://dash.cloudflare.com/c0a5c88b769e70c3bd3e88c72b1f39c2/workers/services/view/coupon-push/production/builds/816439c3-2f42-45b8-8463-cc4a71d0a6c7",
+    "checkedAt": "2026-10-23T10:23:01.549Z"
+  }
+}

@@ -21,6 +21,7 @@ export function getStorePageDescription(storeName: string, couponCount: number):
  * Generate SEO-optimized title for category pages
  */
 export function getCategoryPageTitle(categoryName: string): string {
+    if (categoryName.toLowerCase() === 'power banks') return 'Power Bank Deals in India: Compare Prices & Brands';
     return `Best ${categoryName} Coupons & Offers`;
 }
 
@@ -28,6 +29,9 @@ export function getCategoryPageTitle(categoryName: string): string {
  * Generate SEO-optimized description for category pages
  */
 export function getCategoryPageDescription(categoryName: string, couponCount: number): string {
+    if (categoryName.toLowerCase() === 'power banks') {
+        return 'Compare power bank deals in India by price, capacity and charging speed. Browse 10,000mAh and 20,000mAh models from Ambrane, pTron, Portronics and more.';
+    }
     if (couponCount <= 0) {
         return `Browse ${categoryName.toLowerCase()} coupon codes and online offers on CouponPush.`;
     }

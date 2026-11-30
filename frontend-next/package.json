@@ -5,9 +5,11 @@
   "scripts": {
     "prebuild": "node scripts/prepare-blog.mjs",
     "prebuild:snapshot": "node scripts/prepare-blog.mjs",
+    "postbuild": "node scripts/sync-blog-shell.mjs --export",
+    "postbuild:snapshot": "node scripts/sync-blog-shell.mjs --export",
     "blog:prepare": "node scripts/prepare-blog.mjs",
     "blog:normalize": "node scripts/normalize-blog-links.mjs",
-    "blog:check": "node scripts/check-blog.mjs",
+    "blog:check": "node scripts/check-blog.mjs && node scripts/check-blog-shell.mjs",
     "blog:preview": "node scripts/preview-blog.mjs",
     "dev": "next dev",
     "build": "node scripts/prepare-catalog.mjs --refresh && node scripts/prepare-redirects.mjs && node scripts/prepare-hero-images.mjs && node --test scripts/test-canonical-origin.mjs && next build && python scripts/check-seo.py && python scripts/check-export-images.py",
@@ -16,6 +18,7 @@
     "seo:check": "python scripts/check-seo.py",
     "seo:images": "python scripts/check-export-images.py",
     "seo:live": "python scripts/audit-live-indexing.py",
+    "seo:freshness": "python scripts/audit-catalog-freshness.py",
     "seo:origin-test": "node --test scripts/test-canonical-origin.mjs",
     "catalog:refresh": "node scripts/prepare-catalog.mjs --refresh",
     "start": "next start",
@@ -40,6 +43,7 @@
     "@types/sanitize-html": "^2.16.1",
     "domutils": "^4.0.2",
     "htmlparser2": "^12.0.0",
+    "postcss": "^8.5.23",
     "typescript": "^5.8.2"
   }
 }

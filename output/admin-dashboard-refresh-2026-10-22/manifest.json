@@ -1,0 +1,103 @@
+{
+  "prepared_on": "2026-10-22",
+  "target": "api.couponpush.com PHP document root",
+  "font": "Existing Inter font retained",
+  "deployed": false,
+  "files": [
+    {
+      "path": "admin/includes/admin-header.php",
+      "bytes": 12664,
+      "sha256": "73ba4cf8ead3e12fff89027583145a07a803aaa92aefa8d16b09cbeb19aa5ced"
+    },
+    {
+      "path": "admin/includes/admin-footer.php",
+      "bytes": 623,
+      "sha256": "30bf64483641fec07ecc38cf8b96649b7d0e390af9607f958385efdea2ef1f89"
+    },
+    {
+      "path": "admin/includes/page-health.php",
+      "bytes": 1961,
+      "sha256": "02b0d715ed63f9bb01874f7325682e857bb5971181b72bdefcea170ee4df1ccb"
+    },
+    {
+      "path": "admin/includes/coupon-import.php",
+      "bytes": 6894,
+      "sha256": "9459f3e588e51ba644ac063524f4c015e620dacfe6985ebd15d1685bcd9b0cb2"
+    },
+    {
+      "path": "admin/includes/store-import.php",
+      "bytes": 6084,
+      "sha256": "80f490b86267f0f949adce22b790fc51bab1b8139c2b9432299a0fbcc18f86b2"
+    },
+    {
+      "path": "admin/includes/festival-coupon-form.php",
+      "bytes": 1541,
+      "sha256": "96254b1e81140bc14f05f84603e8294dd5ff5d82baf7e3fb78e28f90851d418e"
+    },
+    {
+      "path": "admin/includes/festival-store-form.php",
+      "bytes": 1475,
+      "sha256": "829d12973284ff00469c6b44c510e0f5f4108084b46f0a312e16a0ecad32f8a2"
+    },
+    {
+      "path": "admin/partners.php",
+      "bytes": 12039,
+      "sha256": "5068bc4b63e35f0d4befb83277c907f9b698f23cb069f0ba0ace8090debce5a8"
+    },
+    {
+      "path": "admin/coupons.php",
+      "bytes": 23858,
+      "sha256": "5e50618560a5bf6da7d00f9a305abe5cd19e24b8bbfe16510e17f1a3ee519d8f"
+    },
+    {
+      "path": "admin/bulk-import.php",
+      "bytes": 13825,
+      "sha256": "fc742afea38233ca4f12a06b5a55b5ce9d68842f350d9469d56c22582cbba0b2"
+    },
+    {
+      "path": "admin/bulk-import-stores.php",
+      "bytes": 10991,
+      "sha256": "d4f078711ca789d577e88c3a2146036a8d4f7cd499f23fc0b336cc93bbbd9f17"
+    },
+    {
+      "path": "admin/stores.php",
+      "bytes": 20884,
+      "sha256": "82c1b14abcd65e26347b39cd63ca2d23ed5d8a10d44e1120ee4245b7466b2d00"
+    },
+    {
+      "path": "includes/partners.php",
+      "bytes": 40425,
+      "sha256": "46d0bc50a6829eeb920a6a7ccaddaba7996d763c7f5bc7ca1d873ed13fa306d5"
+    },
+    {
+      "path": "includes/partner-mail.php",
+      "bytes": 3551,
+      "sha256": "854a3567612f1fab06e4e92ff3f483eb46fb643248173f6efbbdc194f5fcf1ad"
+    },
+    {
+      "path": "includes/festival-store-fields.php",
+      "bytes": 4365,
+      "sha256": "7565f167dcde4a8875ed0c0a3108775329e333680090ad6112d75e345bffd4a4"
+    },
+    {
+      "path": "assets/css/admin.css",
+      "bytes": 15213,
+      "sha256": "7dd4f478a23951fe794eb785c85e3f2a5181d40fdecec710ad27b9894cde863d"
+    },
+    {
+      "path": "assets/js/admin.js",
+      "bytes": 9863,
+      "sha256": "d6988ff4c6ff9c0a40df561f4d944d9ae2e14bf7783f4be043840fd42335b6e9"
+    },
+    {
+      "path": "admin/index.php",
+      "bytes": 13404,
+      "sha256": "0836ca64267941e330deefb0679d59fbe3902441693ee773cfba2a5c5e19ddaf"
+    },
+    {
+      "path": "assets/css/admin-dashboard.css",
+      "bytes": 12131,
+      "sha256": "3fee78172c29077eb93745689e850a2bff3c782d456cd46d1a0f42515347eb83"
+    }
+  ]
+}

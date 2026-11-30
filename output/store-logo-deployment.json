@@ -1,0 +1,26 @@
+{
+  "commit": "2809b79c",
+  "homepage_status": 200,
+  "live_scripts_match_release": true,
+  "assets": [
+    {
+      "path": "/_next/static/chunks/3077-fa2b00d43bf26709.js",
+      "status": 200,
+      "matches_release": true
+    },
+    {
+      "path": "/_next/static/chunks/8837-2e81b0f90eb7ae2e.js",
+      "status": 200,
+      "matches_release": true
+    }
+  ],
+  "backend_archive_matches_release": true,
+  "checks": [
+    {
+      "name": "Workers Builds: coupon-push",
+      "status": "completed",
+      "conclusion": "success",
+      "details": "https://dash.cloudflare.com/c0a5c88b769e70c3bd3e88c72b1f39c2/workers/services/view/coupon-push/production/builds/15ac4130-5a31-4edf-b708-1ecee4fc2b13"
+    }
+  ]
+}

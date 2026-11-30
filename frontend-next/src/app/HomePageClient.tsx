@@ -3,11 +3,12 @@
 import type { TouchEvent } from 'react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from '@/components/common/SiteLink';
-import type { Coupon, Deal, HeroSlide, SeasonalOffer, Store } from '@/types';
-import { couponsApi, dealsApi, heroSlidesApi, seasonalOffersApi, storesApi, trackClick } from '@/services/api';
+import type { Coupon, HeroSlide, SeasonalOffer, Store } from '@/types';
+import { couponsApi, heroSlidesApi, seasonalOffersApi, storesApi } from '@/services/api';
 import { SeasonalBanner } from '@/components/features/SeasonalBanner';
 import { TopTrendingCarousel } from '@/components/features/TopTrendingCarousel';
 import { MaterialStoreCarousel } from '@/components/features/MaterialStoreCarousel';
+import { CategoryDealFeed, DealBoard, DealRow, toPricedDeals, type PricedDeal } from '@/components/features/HomeDeals';
 import { getCategoryPath, getStorePath } from '@/lib/routes';
 import { festival2026 } from '@/data/amazon-festival-2026';
 import { getHeroImage, heroMainSizes } from '@/lib/hero-images';
@@ -17,7 +18,6 @@ interface HomePageClientProps {
     initialFeaturedCoupons: Coupon[];
     initialLatestCoupons: Coupon[];
     initialFeaturedStores: Store[];
-    initialFeaturedDeals: Deal[];
     initialAmazonCoupons: Coupon[];
     initialFlipkartCoupons: Coupon[];
     initialAjioCoupons: Coupon[];
@@ -35,9 +35,6 @@ const storeSections: Array<{ key: StoreKey; slug: string; fallbackName: string; 
 
 const mediaBase = (process.env.NEXT_PUBLIC_MEDIA_URL || 'https://media.couponpush.com').replace(/\/$/, '');
 
-const DEAL_POOL_SIZE = 40;
-const DEAL_SLOTS = 4;
-const DEAL_ROTATE_MS = 12000;
 
 function seededRandom(seed: number) {
     let t = seed >>> 0;
@@ -81,17 +78,15 @@ function interleaveByStore<T extends StoreTagged>(items: T[], count: number, see
     return picked;
 }
 
-const pickDiverseDeals = (deals: Deal[], count: number, seed: number) => interleaveByStore(deals, count, seed);
-
 // Category carousels on the homepage. Each mixes coupons from several stores in that category.
 const categorySections = [
-    { slug: 'power-banks', title: 'Power bank & charger deals', fetchLimit: 150 },
-    { slug: 'electronics', title: 'Electronics & gadgets offers', fetchLimit: 300 },
-    { slug: 'beauty-health', title: 'Beauty & health coupons', fetchLimit: 80 },
-    { slug: 'bus-tickets', title: 'Bus & travel offers', fetchLimit: 40 },
-    { slug: 'server-and-hosting', title: 'Web hosting & server deals', fetchLimit: 40 },
+    { slug: 'power-banks', title: 'Power bank & charger deals', tab: 'Power banks', fetchLimit: 80 },
+    { slug: 'electronics', title: 'Electronics & gadgets offers', tab: 'Electronics', fetchLimit: 150 },
+    { slug: 'beauty-health', title: 'Beauty & health coupons', tab: 'Beauty & health', fetchLimit: 40 },
+    { slug: 'bus-tickets', title: 'Bus & travel offers', tab: 'Bus & travel', fetchLimit: 40 },
+    { slug: 'server-and-hosting', title: 'Web hosting & server deals', tab: 'Web hosting', fetchLimit: 40 },
 ] as const;
-const CATEGORY_CAROUSEL_SIZE = 12;
+const CATEGORY_CAROUSEL_SIZE = 30;
 const CATEGORY_MIN_COUPONS = 3;
 
 function imageUrl(value?: string | null): string | null {
@@ -150,9 +145,10 @@ function SlideHeroCard({ slide, priority = false, onImageError, onImageLoad }: {
     const hasOverlayContent = Boolean(slide.badge_text || title || description || cta);
     const ariaLabel = [slide.badge_text, slide.heading, slide.subheading].filter(Boolean).join(': ') || 'View featured CouponPush deal';
     return (
-        <a href={target} target={isExternal(target) ? '_blank' : undefined} rel={isExternal(target) ? 'noopener noreferrer' : undefined} className={`cp-hero-main cp-live-hero-card${visual ? ' has-image' : ''}`} style={{ backgroundColor: asset?.backgroundColor }} aria-label={ariaLabel}>
+        <a href={target} target={isExternal(target) ? '_blank' : undefined} rel={isExternal(target) ? 'noopener noreferrer' : undefined} className={`cp-hero-slide${visual ? ' has-image' : ''}`} style={{ backgroundColor: asset?.backgroundColor }} aria-label={ariaLabel}>
+            {visual && asset && <img className="cp-hero-slide-backdrop" src={useOriginal ? visual : asset.src} srcSet={useOriginal ? undefined : asset.srcSet} sizes={heroMainSizes} alt="" aria-hidden="true" loading={priority ? 'eager' : 'lazy'} decoding="async" />}
             {visual && asset && <img ref={checkLoadedImage} src={useOriginal ? visual : asset.src} srcSet={useOriginal ? undefined : asset.srcSet} sizes={heroMainSizes} width={asset.width} height={asset.height} alt={slide.alt_text || ariaLabel} loading={priority ? 'eager' : 'lazy'} decoding="async" fetchPriority={priority ? 'high' : 'auto'} onLoad={() => onImageLoad(visual)} onError={handleImageError} />}
-            {hasOverlayContent && <div className="cp-live-hero-overlay">
+            {hasOverlayContent && <div className="cp-hero-slide-copy">
                 {slide.badge_text && <span>{slide.badge_text}</span>}
                 {title && <h2>{title}</h2>}
                 {description && <p>{description}</p>}
@@ -164,40 +160,145 @@ function SlideHeroCard({ slide, priority = false, onImageError, onImageLoad }: {
 
 type HeroItem = { key: string; kind: 'slide'; slide: HeroSlide };
 
-function HeroItemCard({ item, priority, onImageError, onImageLoad }: { item: HeroItem; priority?: boolean; onImageError: (url: string) => void; onImageLoad: (url: string) => void }) {
-    return <SlideHeroCard slide={item.slide} priority={priority} onImageError={onImageError} onImageLoad={onImageLoad} />;
-}
+const HERO_INTERVAL_MS = 5000;
 
-function HeroCarousel({ items, activeIndex, totalItems, canNavigate, isPaused, isRotationPaused, onNavigate, onTogglePause, onImageError, onImageLoad }: { items: HeroItem[]; activeIndex: number; totalItems: number; canNavigate: boolean; isPaused: boolean; isRotationPaused: boolean; onNavigate: (direction: number) => void; onTogglePause: () => void; onImageError: (url: string) => void; onImageLoad: (url: string) => void }) {
-    const gesture = useRef<{ x: number; y: number } | null>(null);
+// Scroll-snap carousel: native swipe and momentum on touch; buttons and autoplay scroll the
+// same track. A "page" is one snap position, and desktop shows two banners per page.
+function HeroCarousel({ items, onImageError, onImageLoad }: { items: HeroItem[]; onImageError: (url: string) => void; onImageLoad: (url: string) => void }) {
+    const rootRef = useRef<HTMLDivElement>(null);
+    const trackRef = useRef<HTMLDivElement>(null);
+    const [page, setPage] = useState(0);
+    const [pageCount, setPageCount] = useState(items.length);
+    const [userPaused, setUserPaused] = useState(false);
+    const [interacting, setInteracting] = useState(false);
+    const [reducedMotion, setReducedMotion] = useState(false);
+    const [inView, setInView] = useState(true);
+    const [tabVisible, setTabVisible] = useState(true);
+    const [cycle, setCycle] = useState(0);
+    const canNavigate = pageCount > 1;
+    const paused = userPaused || reducedMotion;
+    const running = canNavigate && !paused && !interacting && inView && tabVisible;
+
+    const stepWidth = useCallback(() => {
+        const track = trackRef.current;
+        const first = track?.firstElementChild as HTMLElement | null;
+        if (!track || !first) return 0;
+        return first.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).columnGap) || 0);
+    }, []);
+
+    const measure = useCallback(() => {
+        const track = trackRef.current;
+        const step = stepWidth();
+        if (!track || !step) return;
+        const style = getComputedStyle(track);
+        const visibleWidth = track.clientWidth - (parseFloat(style.paddingLeft) || 0) - (parseFloat(style.paddingRight) || 0);
+        const perView = Math.max(1, Math.floor((visibleWidth + (parseFloat(style.columnGap) || 0) + 1) / step));
+        const pages = Math.max(1, items.length - perView + 1);
+        const atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+        setPageCount(pages);
+        setPage(atEnd ? pages - 1 : Math.min(pages - 1, Math.round(track.scrollLeft / step)));
+    }, [items.length, stepWidth]);
+
+    const goTo = useCallback((target: number) => {
+        const track = trackRef.current;
+        const step = stepWidth();
+        if (!track || !step) return;
+        const next = (target + pageCount) % pageCount;
+        track.scrollTo({ left: next * step, behavior: reducedMotion ? 'auto' : 'smooth' });
+        setPage(next);
+        setCycle((value) => value + 1);
+    }, [pageCount, reducedMotion, stepWidth]);
+
+    useEffect(() => {
+        const track = trackRef.current;
+        if (!track) return;
+        let frame = 0;
+        const onScroll = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(measure); };
+        // Watch the slides too: their width settles after styles and images load.
+        const resize = new ResizeObserver(measure);
+        resize.observe(track);
+        Array.from(track.children).forEach((cell) => resize.observe(cell));
+        track.addEventListener('scroll', onScroll, { passive: true });
+        measure();
+        return () => { cancelAnimationFrame(frame); resize.disconnect(); track.removeEventListener('scroll', onScroll); };
+    }, [measure]);
+
+    useEffect(() => {
+        const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const updateMotion = () => setReducedMotion(motion.matches);
+        const updateTab = () => setTabVisible(document.visibilityState === 'visible');
+        updateMotion();
+        updateTab();
+        motion.addEventListener('change', updateMotion);
+        document.addEventListener('visibilitychange', updateTab);
+        const root = rootRef.current;
+        const observer = root ? new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { threshold: 0.4 }) : null;
+        if (root && observer) observer.observe(root);
+        return () => {
+            motion.removeEventListener('change', updateMotion);
+            document.removeEventListener('visibilitychange', updateTab);
+            observer?.disconnect();
+        };
+    }, []);
+
+    useEffect(() => {
+        if (!running) return;
+        const timer = window.setTimeout(() => goTo(page + 1), HERO_INTERVAL_MS);
+        return () => window.clearTimeout(timer);
+    }, [running, page, cycle, goTo]);
+
     return (
-        <div className="cp-hero-carousel" role="region" aria-roledescription="carousel" aria-label="Featured offers" onKeyDown={(event) => { if (canNavigate && ['ArrowLeft', 'ArrowRight'].includes(event.key)) { event.preventDefault(); onNavigate(event.key === 'ArrowRight' ? 1 : -1); } }}>
-            <div className="cp-hero-motion-stage" onTouchStart={(event) => { const touch = event.touches[0]; gesture.current = touch ? { x: touch.clientX, y: touch.clientY } : null; }} onTouchCancel={() => { gesture.current = null; }} onTouchEnd={(event) => { const start = gesture.current; gesture.current = null; const touch = event.changedTouches[0]; if (!start || !touch || !canNavigate) return; const dx = start.x - touch.clientX; const dy = start.y - touch.clientY; if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) onNavigate(dx > 0 ? 1 : -1); }}>
-            {canNavigate && <>
-                <button type="button" className="cp-hero-arrow cp-hero-arrow-prev" aria-label="Previous featured deals" onClick={() => onNavigate(-1)}><i className="fas fa-chevron-left" aria-hidden="true" /></button>
-                <button type="button" className="cp-hero-arrow cp-hero-arrow-next" aria-label="Next featured deals" onClick={() => onNavigate(1)}><i className="fas fa-chevron-right" aria-hidden="true" /></button>
-            </>}
-                <div className="cp-hero-frame cp-hero-row" role="group" aria-label={`Featured offers starting at ${activeIndex + 1} of ${totalItems}`} aria-live={isRotationPaused ? 'polite' : 'off'}>
-                    {items.map((item, index) => <HeroItemCard key={item.key} item={item} priority={index === 0} onImageError={onImageError} onImageLoad={onImageLoad} />)}
-                </div>
-                {canNavigate && <button type="button" className="cp-hero-pause" aria-label={isPaused ? 'Resume featured deals' : 'Pause featured deals'} aria-pressed={isPaused} onClick={onTogglePause}><i className={`fas ${isPaused ? 'fa-play' : 'fa-pause'}`} aria-hidden="true" /></button>}
+        <div
+            ref={rootRef}
+            className={`cp-hero-carousel${items.length === 1 ? ' is-single' : ''}`}
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Featured offers"
+            onPointerEnter={(event) => { if (event.pointerType === 'mouse') setInteracting(true); }}
+            onPointerLeave={(event) => { if (event.pointerType === 'mouse') setInteracting(false); }}
+            onFocusCapture={() => setInteracting(true)}
+            onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setInteracting(false); }}
+            onTouchStart={() => setInteracting(true)}
+            onTouchEnd={() => { setInteracting(false); setCycle((value) => value + 1); }}
+            onKeyDown={(event) => {
+                if (!canNavigate || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return;
+                event.preventDefault();
+                goTo(page + (event.key === 'ArrowRight' ? 1 : -1));
+            }}
+        >
+            <div ref={trackRef} className="cp-hero-track" aria-live={running ? 'off' : 'polite'}>
+                {items.map((item, index) => (
+                    <div key={item.key} className="cp-hero-cell" role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${items.length}`}>
+                        <SlideHeroCard slide={item.slide} priority={index < 2} onImageError={onImageError} onImageLoad={onImageLoad} />
+                    </div>
+                ))}
             </div>
+            {canNavigate && (
+                <div className="cp-hero-controls">
+                    <div className="cp-hero-pills">
+                        {Array.from({ length: pageCount }, (_, index) => (
+                            <button
+                                key={index}
+                                type="button"
+                                className={`cp-hero-pill${index === page ? ' is-active' : ''}`}
+                                aria-label={`Show featured offers ${index + 1} of ${pageCount}`}
+                                aria-current={index === page ? 'true' : undefined}
+                                onClick={() => goTo(index)}
+                            >
+                                {index === page && <span key={`${page}-${cycle}`} className={running ? 'is-running' : ''} style={{ animationDuration: `${HERO_INTERVAL_MS}ms` }} />}
+                            </button>
+                        ))}
+                    </div>
+                    <div className="cp-hero-buttons">
+                        <button type="button" className="cp-hero-btn cp-hero-btn-pause" aria-label={paused ? 'Play featured offers' : 'Pause featured offers'} aria-pressed={paused} onClick={() => { if (reducedMotion) setReducedMotion(false); else setUserPaused((value) => !value); }}>
+                            <i className={`fas ${paused ? 'fa-play' : 'fa-pause'}`} aria-hidden="true" />
+                        </button>
+                        <button type="button" className="cp-hero-btn cp-hero-btn-step" aria-label="Previous featured offers" onClick={() => goTo(page - 1)}><i className="fas fa-chevron-left" aria-hidden="true" /></button>
+                        <button type="button" className="cp-hero-btn cp-hero-btn-step" aria-label="Next featured offers" onClick={() => goTo(page + 1)}><i className="fas fa-chevron-right" aria-hidden="true" /></button>
+                    </div>
+                </div>
+            )}
         </div>
-    );
-}
-
-function BestDealCard({ deal }: { deal: Deal }) {
-    const visual = imageUrl(deal.image);
-    const [loaded, setLoaded] = useState(false);
-    const [failed, setFailed] = useState(false);
-    useEffect(() => { setLoaded(false); setFailed(false); }, [visual]);
-    const hasImage = Boolean(visual && loaded && !failed);
-    const target = deal.url || getStorePath(deal.store_slug);
-    return (
-        <a href={target} target={isExternal(deal.url || '') ? '_blank' : undefined} rel={isExternal(deal.url || '') ? 'noopener noreferrer' : undefined} className={`cp-deal-image-card cp-real-deal-card${hasImage ? '' : ' cp-real-deal-card-no-image'}`} onClick={() => void trackClick('deal', deal.id)}>
-            {visual && !failed && <img className={loaded ? 'is-loaded' : ''} src={visual} alt="" loading="lazy" decoding="async" onLoad={() => setLoaded(true)} onError={() => setFailed(true)} />}
-            <div className="cp-real-deal-copy"><h3>{deal.title}</h3><p>{deal.description || deal.store_name}</p><span>Shop Now <i className="fas fa-arrow-right" aria-hidden="true" /></span></div>
-        </a>
     );
 }
 
@@ -217,18 +318,12 @@ export default function HomePageClient(props: HomePageClientProps) {
     const [featuredCoupons, setFeaturedCoupons] = useState(props.initialFeaturedCoupons);
     const [latestCoupons, setLatestCoupons] = useState(props.initialLatestCoupons);
     const [stores, setStores] = useState(props.initialFeaturedStores);
-    const [deals, setDeals] = useState(props.initialFeaturedDeals);
-    const [dealSeed, setDealSeed] = useState(0);
+    const [popularCoupons, setPopularCoupons] = useState<Coupon[]>([]);
     const [categoryCoupons, setCategoryCoupons] = useState<Record<string, Coupon[]>>({});
     const [categorySeed, setCategorySeed] = useState(0);
     const [storeCoupons, setStoreCoupons] = useState<Record<StoreKey, Coupon[]>>({ amazon: props.initialAmazonCoupons, flipkart: props.initialFlipkartCoupons, ajio: props.initialAjioCoupons });
     const [heroSlides, setHeroSlides] = useState(props.initialHeroSlides);
     const [seasonalOffers, setSeasonalOffers] = useState(props.initialSeasonalOffers);
-    const [heroIndex, setHeroIndex] = useState(0);
-    const [heroPaused, setHeroPaused] = useState(false);
-    const [heroInteracting, setHeroInteracting] = useState(false);
-    const [heroReducedMotion, setHeroReducedMotion] = useState(false);
-    const [loadedHeroImages, setLoadedHeroImages] = useState(() => new Set<string>());
     const [failedHeroImages, setFailedHeroImages] = useState(() => new Set<string>());
     const storesPerPage = 14;
     const [storePage, setStorePage] = useState(0);
@@ -252,45 +347,74 @@ export default function HomePageClient(props: HomePageClientProps) {
         });
         seasonalOffersApi.getActiveFresh().then((data) => active && setSeasonalOffers(data)).catch((error) => console.error('Failed to refresh seasonal offers:', error));
         Promise.allSettled([
-            couponsApi.getFeaturedFresh(16), storesApi.getAllFresh(), dealsApi.getFeaturedFresh(DEAL_POOL_SIZE),
+            couponsApi.getFeaturedFresh(16), storesApi.getAllFresh(),
             storesApi.getBySlugFresh('amazon'), storesApi.getBySlugFresh('flipkart'), storesApi.getBySlugFresh('ajio'),
-        ]).then(([featured, allStores, featuredDeals, amazon, flipkart, ajio]) => {
+        ]).then(([featured, allStores, amazon, flipkart, ajio]) => {
             if (!active) return;
             if (featured.status === 'fulfilled') setFeaturedCoupons(featured.value);
             if (allStores.status === 'fulfilled') setStores(allStores.value);
-            if (featuredDeals.status === 'fulfilled') setDeals(featuredDeals.value);
             setStoreCoupons(current => ({
                 amazon: amazon.status === 'fulfilled' ? amazon.value.coupons : current.amazon,
                 flipkart: flipkart.status === 'fulfilled' ? flipkart.value.coupons : current.flipkart,
                 ajio: ajio.status === 'fulfilled' ? ajio.value.coupons : current.ajio,
             }));
         });
-        categorySections.forEach(({ slug, fetchLimit }) => {
-            couponsApi.getByCategoryFresh(slug, fetchLimit).then((data) => {
-                if (active) setCategoryCoupons((current) => ({ ...current, [slug]: data }));
-            }).catch((error) => console.error(`Failed to load ${slug} coupons:`, error));
-        });
+        // Deal pool and category strips sit below the fold. Two lanes keep the request burst small,
+        // and each request gets one retry because the API host sheds occasional 500s.
+        const belowFoldQueue: Array<{ label: string; load: () => Promise<Coupon[]>; apply: (data: Coupon[]) => void }> = [
+            { label: 'deal pool', load: () => couponsApi.getPopularFresh(500), apply: setPopularCoupons },
+            ...categorySections.map((section) => ({
+                label: `${section.slug} coupons`,
+                load: () => couponsApi.getByCategoryFresh(section.slug, section.fetchLimit),
+                apply: (data: Coupon[]) => setCategoryCoupons((current) => ({ ...current, [section.slug]: data })),
+            })),
+        ];
+        const loadNextCategory = async (): Promise<void> => {
+            const task = belowFoldQueue.shift();
+            if (!task || !active) return;
+            for (let attempt = 0; attempt < 2 && active; attempt += 1) {
+                try {
+                    const data = await task.load();
+                    if (active) task.apply(data);
+                    break;
+                } catch (error) {
+                    if (attempt === 1) console.error(`Failed to load ${task.label}:`, error);
+                    else await new Promise((resolve) => window.setTimeout(resolve, 800));
+                }
+            }
+            return loadNextCategory();
+        };
+        void Promise.all([loadNextCategory(), loadNextCategory()]);
         return () => { active = false; window.removeEventListener('focus', refreshLatest); };
     }, []);
 
-    // Reshuffle the deal strip on load and every few seconds so one store never fills it.
-    useEffect(() => {
-        setDealSeed(Date.now() % 2147483647 || 1);
-        setCategorySeed((Date.now() % 997) + 1);
-        const timer = window.setInterval(() => {
-            if (document.visibilityState === 'visible') setDealSeed((seed) => (seed * 48271) % 2147483647 || 1);
-        }, DEAL_ROTATE_MS);
-        return () => window.clearInterval(timer);
-    }, []);
+    // Shuffle carousels and deal picks once per page load so repeat visits see different stores.
+    useEffect(() => setCategorySeed((Date.now() % 997) + 1), []);
     const categoryStrips = useMemo(() => categorySections
         .map((section) => ({ ...section, coupons: interleaveByStore(uniqueCoupons(categoryCoupons[section.slug] || []), CATEGORY_CAROUSEL_SIZE, categorySeed) }))
         .filter((section) => section.coupons.length >= CATEGORY_MIN_COUPONS), [categoryCoupons, categorySeed]);
-    const renderCategoryStrip = (index: number) => {
-        const section = categoryStrips[index];
-        if (!section) return null;
-        return <MaterialStoreCarousel key={section.slug} title={section.title} coupons={section.coupons} viewAllUrl={getCategoryPath(section.slug)} />;
-    };
-    const visibleDeals = useMemo(() => pickDiverseDeals(deals, DEAL_SLOTS, dealSeed), [deals, dealSeed]);
+    const feedSections = useMemo(() => categoryStrips.map((section) => ({ slug: section.slug, tab: section.tab, coupons: section.coupons, href: getCategoryPath(section.slug) })), [categoryStrips]);
+    const dealPool = useMemo(() => toPricedDeals([
+        ...popularCoupons, ...Object.values(categoryCoupons).flat(),
+        ...storeCoupons.amazon, ...storeCoupons.flipkart, ...storeCoupons.ajio,
+        ...featuredCoupons, ...latestCoupons,
+    ]), [popularCoupons, categoryCoupons, storeCoupons, featuredCoupons, latestCoupons]);
+    const dealSections = useMemo(() => {
+        // Ignore implausible drops (bad source data) and prefer deals with a product photo.
+        const credible = dealPool.filter((deal) => deal.discountPct >= 5 && deal.discountPct <= 90);
+        const byDiscount = [...credible].sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)) || b.discountPct - a.discountPct);
+        const lead = byDiscount.find((deal) => deal.image) || byDiscount[0];
+        const used = new Set<number>(lead ? [lead.id] : []);
+        const take = (candidates: PricedDeal[], count: number) => {
+            const picked = interleaveByStore(candidates.filter((deal) => !used.has(deal.id)).slice(0, 40), count, categorySeed);
+            picked.forEach((deal) => used.add(deal.id));
+            return picked;
+        };
+        const board = take(byDiscount, 6);
+        const underBudget = take([...credible].filter((deal) => deal.sale_price <= 999).sort((a, b) => b.discountPct - a.discountPct), 12);
+        const bigTicket = take([...credible].filter((deal) => deal.sale_price >= 5000).sort((a, b) => b.saving - a.saving), 12);
+        return { lead, board, underBudget, bigTicket };
+    }, [dealPool, categorySeed]);
 
     const recentlyAddedCoupons = useMemo(() => uniqueCoupons(latestCoupons).sort(compareCouponsByNewest).slice(0, 18), [latestCoupons]);
     const recentlyAddedIds = useMemo(() => new Set(recentlyAddedCoupons.map((coupon) => coupon.id)), [recentlyAddedCoupons]);
@@ -323,39 +447,13 @@ export default function HomePageClient(props: HomePageClientProps) {
 
     const validHeroSlides = useMemo(() => heroSlides.filter((slide) => { const url = imageUrl(slide.image); return url && !failedHeroImages.has(url); }), [failedHeroImages, heroSlides]);
     const heroItems = useMemo<HeroItem[]>(() => validHeroSlides.map((slide) => ({ key: `slide-${slide.id}`, kind: 'slide', slide })), [validHeroSlides]);
-    const visibleHeroItems = useMemo(() => heroItems.length === 0 ? [] : Array.from({ length: Math.min(3, heroItems.length) }, (_, offset) => heroItems[(heroIndex + offset) % heroItems.length]), [heroIndex, heroItems]);
     const storePages = useMemo(() => chunks(stores.filter((store) => Boolean(imageUrl(store.logo))), storesPerPage), [stores, storesPerPage]);
     const maxStorePage = Math.max(0, storePages.length - 1);
 
-    useEffect(() => setHeroIndex(0), [heroItems.length]);
-    const activeHeroUrl = imageUrl(visibleHeroItems[0]?.slide.image);
-    const activeHeroLoaded = Boolean(activeHeroUrl && loadedHeroImages.has(activeHeroUrl));
-    const heroRotationPaused = heroPaused || heroInteracting || heroReducedMotion || !activeHeroLoaded;
-    useEffect(() => {
-        const query = window.matchMedia('(prefers-reduced-motion: reduce)');
-        const update = () => setHeroReducedMotion(query.matches);
-        update(); query.addEventListener('change', update);
-        return () => query.removeEventListener('change', update);
-    }, []);
-    useEffect(() => { if (heroItems.length <= 1 || heroRotationPaused) return; const timer = window.setTimeout(() => setHeroIndex((index) => (index + 1) % heroItems.length), 4500); return () => window.clearTimeout(timer); }, [heroIndex, heroItems.length, heroRotationPaused]);
-    useEffect(() => {
-        if (!activeHeroLoaded || heroItems.length <= 1) return;
-        const nextUrl = imageUrl(heroItems[(heroIndex + 1) % heroItems.length]?.slide.image);
-        if (!nextUrl) return;
-        const timer = window.setTimeout(() => {
-            const asset = getHeroImage(nextUrl);
-            const next = new window.Image();
-            next.decoding = 'async'; next.fetchPriority = 'low';
-            next.sizes = heroMainSizes;
-            if (asset.srcSet) next.srcset = asset.srcSet;
-            next.src = asset.src;
-        }, 800);
-        return () => window.clearTimeout(timer);
-    }, [activeHeroLoaded, heroIndex, heroItems]);
     useEffect(() => setStorePage((page) => Math.min(page, maxStorePage)), [maxStorePage]);
 
     const markHeroFailed = useCallback((url: string) => setFailedHeroImages((current) => current.has(url) ? current : new Set(current).add(url)), []);
-    const markHeroLoaded = useCallback((url: string) => setLoadedHeroImages((current) => current.has(url) ? current : new Set(current).add(url)), []);
+    const markHeroLoaded = useCallback(() => undefined, []);
     const goToStorePage = (page: number) => setStorePage(Math.max(0, Math.min(maxStorePage, page)));
     const handleTouchEnd = (event: TouchEvent<HTMLDivElement>) => {
         const end = event.changedTouches[0]?.clientX || 0;
@@ -368,8 +466,8 @@ export default function HomePageClient(props: HomePageClientProps) {
         <h1 className="visually-hidden">CouponPush - Best Coupons, Promo Codes and Deals</h1>
 
         {/* Hero Banner Carousel */}
-        <section className="cp-hero cp-shell" aria-label="Featured deals" onMouseEnter={() => setHeroInteracting(true)} onMouseLeave={() => setHeroInteracting(false)} onFocusCapture={() => setHeroInteracting(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setHeroInteracting(false); }}>
-            {visibleHeroItems.length > 0 ? <HeroCarousel items={visibleHeroItems} activeIndex={heroIndex} totalItems={heroItems.length} canNavigate={heroItems.length > 1} isPaused={heroPaused || heroReducedMotion} isRotationPaused={heroRotationPaused} onNavigate={(direction) => setHeroIndex((index) => direction > 0 ? (index + 1) % heroItems.length : (index - 1 + heroItems.length) % heroItems.length)} onTogglePause={() => { if (heroReducedMotion) setHeroReducedMotion(false); else setHeroPaused((paused) => !paused); }} onImageError={markHeroFailed} onImageLoad={markHeroLoaded} /> : <section className="cp-container"><p>Find offers from your favourite stores. Compare the terms before you shop.</p><Link href="/stores/">Browse stores and offers</Link></section>}
+        <section className="cp-hero" aria-label="Featured deals">
+            {heroItems.length > 0 ? <HeroCarousel items={heroItems} onImageError={markHeroFailed} onImageLoad={markHeroLoaded} /> : <div className="cp-hero-empty"><p>Find offers from your favourite stores. Compare the terms before you shop.</p><Link href="/stores/">Browse stores and offers</Link></div>}
         </section>
 
         {/* Newly added coupons use the same carousel without trending ranks. */}
@@ -394,9 +492,11 @@ export default function HomePageClient(props: HomePageClientProps) {
             />
         )}
 
+        {/* Best deals today: lead deal plus a store-diverse grid */}
+        {dealSections.lead && dealSections.board.length >= 3 && <DealBoard lead={dealSections.lead} deals={dealSections.board} resolveImage={imageUrl} />}
+
         {/* Category-wise carousels */}
-        {renderCategoryStrip(0)}
-        {renderCategoryStrip(1)}
+        {feedSections.length > 0 && <CategoryDealFeed sections={feedSections} />}
 
         {/* Amazon Promo Codes Carousel */}
         {storeCoupons.amazon.length > 0 && (
@@ -423,6 +523,8 @@ export default function HomePageClient(props: HomePageClientProps) {
             </div> : <EmptyState label="No featured stores returned from the backend." />}
         </section>
 
+        {dealSections.underBudget.length >= 4 && <DealRow id="cp-dl-budget" title="Deals under ₹999" note="Small spends with the biggest percentage off." deals={dealSections.underBudget} viewAllHref="/deals" resolveImage={imageUrl} />}
+
         {/* Seasonal Offers */}
         {seasonalOffers.length > 0 && <SeasonalBanner offer={seasonalOffers[0]} />}
 
@@ -437,15 +539,8 @@ export default function HomePageClient(props: HomePageClientProps) {
             />
         )}
 
-        {renderCategoryStrip(2)}
 
-        {/* Best Deals Today */}
-        {deals.length > 0 && (
-            <section className="cp-section cp-shell cp-best-deals">
-                <div className="cp-section-head cp-section-head-inline"><h2>Best Deals Today</h2><Link href="/deals" className="cp-text-link">View all deals <i className="fas fa-arrow-right" aria-hidden="true" /></Link></div>
-                <div className="cp-deal-strip">{visibleDeals.map((deal) => <BestDealCard key={deal.id} deal={deal} />)}</div>
-            </section>
-        )}
+        {dealSections.bigTicket.length >= 4 && <DealRow id="cp-dl-big" title="Big-ticket deals" note="Phones, TVs and more over ₹5,000, ranked by how much you save." deals={dealSections.bigTicket} viewAllHref="/deals" resolveImage={imageUrl} />}
 
         {/* AJIO Deals Carousel */}
         {storeCoupons.ajio.length > 0 && (
@@ -457,8 +552,6 @@ export default function HomePageClient(props: HomePageClientProps) {
                 storeLogo={storeCoupons.ajio[0]?.store_logo}
             />
         )}
-
-        {categoryStrips.slice(3).map((_, offset) => renderCategoryStrip(3 + offset))}
 
         {/* Shopping guides: crawlable hub linking homepage authority into /blog/. */}
         <section className="cp-section cp-shell" aria-label="CouponPush shopping guides">

@@ -1,0 +1,499 @@
+{
+  "pdf": "c-scrapper\\Great-Indian-Festival-Offer-Collection-b4ce42d1.pdf",
+  "pdf_sha256": "f8cea69a6d328130422c50d2d469bddb820a48ca389922a6689602426645765e",
+  "pdf_entries": 58,
+  "unique_supplied_links": 59,
+  "import_rows": 56,
+  "represented_pdf_entries": 51,
+  "october_entries": 18,
+  "september_entries": 33,
+  "camera_picks_added": 5,
+  "review_only_entries": 7,
+  "old_baseline_rows": 8,
+  "old_duplicates_removed": [],
+  "old_distinct_rows_retained": 8,
+  "merged_rows": 64,
+  "superseded_observations": [
+    {
+      "entry": 28,
+      "old_price": "999.00",
+      "new_price": "949.00",
+      "latest_date": "2026-09-23"
+    },
+    {
+      "entry": 32,
+      "old_price": "370.36",
+      "new_price": "759.00",
+      "latest_date": "2026-09-23"
+    }
+  ],
+  "source_repeat_handling": "Sony WH-1000XM5 kept once with the later supplied link; both URLs retained in notes. Other repeated drops already merged in PDF.",
+  "duplicates_rule": "Same store + normalized exact title or product ASIN. Similar family names are insufficient. Camera picks may intentionally share their collection URL.",
+  "new_rows_status": "0 (inactive historical observations pending review); existing distinct row statuses preserved in merged export.",
+  "not_changed": [
+    "Original baseline CSVs",
+    "Live database",
+    "Website catalog",
+    "Frontend source"
+  ],
+  "lineage": [
+    {
+      "title": "Kitchen & dining sale collection",
+      "pdf_entry": 1,
+      "pdf_page": 2,
+      "links": [
+        "https://link.amazon/B0a4GIwBN"
+      ]
+    },
+    {
+      "title": "Tizum 7-in-1 USB-C hub",
+      "pdf_entry": 2,
+      "pdf_page": 2,
+      "links": [
+        "https://link.amazon/B07IGsP2f"
+      ]
+    },
+    {
+      "title": "Haier Precis Pro 10L 5-star storage geyser",
+      "pdf_entry": 3,
+      "pdf_page": 2,
+      "links": [
+        "https://link.amazon/B02yPtk8d"
+      ]
+    },
+    {
+      "title": "All-in-One PCs & towers sale collection",
+      "pdf_entry": 4,
+      "pdf_page": 2,
+      "links": [
+        "https://link.amazon/B0h8K1LyE"
+      ]
+    },
+    {
+      "title": "LEGO Speed Champions Ferrari SF-24 F1 set, 77242",
+      "pdf_entry": 5,
+      "pdf_page": 2,
+      "links": [
+        "https://link.amazon/B0fwQwgkT"
+      ]
+    },
+    {
+      "title": "Sony 55-inch BRAVIA 2M2 4K Google TV, K-55S25BM2",
+      "pdf_entry": 6,
+      "pdf_page": 2,
+      "links": [
+        "https://link.amazon/B08UASUT2"
+      ]
+    },
+    {
+      "title": "ZEBRONICS Poise rechargeable wireless mouse, gradient purple",
+      "pdf_entry": 7,
+      "pdf_page": 3,
+      "links": [
+        "https://link.amazon/B0gnhTvGZ"
+      ]
+    },
+    {
+      "title": "WHOOP 5.0 fitness wearable, 12-month membership included",
+      "pdf_entry": 8,
+      "pdf_page": 3,
+      "links": [
+        "https://link.amazon/B058GrJjf"
+      ]
+    },
+    {
+      "title": "Huawei Band 11 fitness tracker, metal, black",
+      "pdf_entry": 9,
+      "pdf_page": 3,
+      "links": [
+        "https://link.amazon/B00TmpZsa"
+      ]
+    },
+    {
+      "title": "Acer One 15 AO15-41M-G2, Ryzen 3 7320U, 8GB/256GB",
+      "pdf_entry": 10,
+      "pdf_page": 3,
+      "links": [
+        "https://link.amazon/B0j7Z3Ao0"
+      ]
+    },
+    {
+      "title": "Sony WH-1000XM5 ANC headphones, black",
+      "pdf_entry": 11,
+      "pdf_page": 3,
+      "links": [
+        "https://link.amazon/B03VtsjE9",
+        "https://link.amazon/B00AvVewv"
+      ]
+    },
+    {
+      "title": "Samsung 32-inch M5 FHD smart monitor, LS32FM500EWXXL",
+      "pdf_entry": 12,
+      "pdf_page": 3,
+      "links": [
+        "https://link.amazon/B08HfA1GW"
+      ]
+    },
+    {
+      "title": "Logitech MX Master 3S Bluetooth Edition, graphite",
+      "pdf_entry": 13,
+      "pdf_page": 4,
+      "links": [
+        "https://link.amazon/B09h9HKDg"
+      ]
+    },
+    {
+      "title": "ULTRAHUMAN Ring AIR, matte grey, size 9",
+      "pdf_entry": 14,
+      "pdf_page": 4,
+      "links": [
+        "https://link.amazon/B0f1Kr92Z"
+      ]
+    },
+    {
+      "title": "LG 34WR55QK 34-inch curved UltraWide WQHD monitor",
+      "pdf_entry": 15,
+      "pdf_page": 4,
+      "links": [
+        "https://link.amazon/B0avx2Rhn"
+      ]
+    },
+    {
+      "title": "boAt Hive Dashcam F1, 2026 edition, steel blue",
+      "pdf_entry": 16,
+      "pdf_page": 4,
+      "links": [
+        "https://link.amazon/B0014ZbwS"
+      ]
+    },
+    {
+      "title": "Lenovo Idea Tab with Tab Pen, WiFi + 5G, grey, 6GB/128GB",
+      "pdf_entry": 17,
+      "pdf_page": 4,
+      "links": [
+        "https://link.amazon/B06UKnVCP"
+      ]
+    },
+    {
+      "title": "Havells Monza Pro 25L geyser",
+      "pdf_entry": 18,
+      "pdf_page": 5,
+      "links": [
+        "https://link.amazon/B08vXv7TN"
+      ]
+    },
+    {
+      "title": "Mamaearth Ubtan Nourishing Cold Cream, 200 g",
+      "pdf_entry": 19,
+      "pdf_page": 6,
+      "links": [
+        "https://link.amazon/B01ykRaeU"
+      ]
+    },
+    {
+      "title": "Enigmatic Woodworks 4-tier wooden shoe rack, white",
+      "pdf_entry": 20,
+      "pdf_page": 6,
+      "links": [
+        "https://link.amazon/B0bS8AiJc"
+      ]
+    },
+    {
+      "title": "Razer Kiyo 1080p streaming webcam with ring light",
+      "pdf_entry": 21,
+      "pdf_page": 6,
+      "links": [
+        "https://link.amazon/B08XF7r1y"
+      ]
+    },
+    {
+      "title": "Boldfit quick-dry swimming shorts for men",
+      "pdf_entry": 22,
+      "pdf_page": 6,
+      "links": [
+        "https://link.amazon/B08KQLNez"
+      ]
+    },
+    {
+      "title": "ASUS Vivobook 16, Snapdragon X, 16GB/512GB",
+      "pdf_entry": 23,
+      "pdf_page": 6,
+      "links": [
+        "https://link.amazon/B0aSdpw7K"
+      ]
+    },
+    {
+      "title": "Samsung Galaxy Watch9, 44mm Bluetooth, Graphite",
+      "pdf_entry": 24,
+      "pdf_page": 6,
+      "links": [
+        "https://link.amazon/B0c8tnkg5"
+      ]
+    },
+    {
+      "title": "Larah by Borosil opalware dinner set, 41 pieces",
+      "pdf_entry": 26,
+      "pdf_page": 7,
+      "links": [
+        "https://link.amazon/B00yLuW3O"
+      ]
+    },
+    {
+      "title": "Niyara ceramic casserole set with lids, set of 3",
+      "pdf_entry": 27,
+      "pdf_page": 7,
+      "links": [
+        "https://link.amazon/B0aJgIgUX"
+      ]
+    },
+    {
+      "title": "Bombay Shaving Company 11-in-1 trimmer",
+      "pdf_entry": 28,
+      "pdf_page": 7,
+      "links": [
+        "https://link.amazon/B02eQJqcG"
+      ]
+    },
+    {
+      "title": "JBL Wave Beam 2 ANC earbuds, pink",
+      "pdf_entry": 29,
+      "pdf_page": 7,
+      "links": [
+        "https://link.amazon/B09YuqzOY"
+      ]
+    },
+    {
+      "title": "Safari Xylo 8-wheel trolley, medium 66cm, cyan",
+      "pdf_entry": 30,
+      "pdf_page": 7,
+      "links": [
+        "https://link.amazon/B03cSdGsq"
+      ]
+    },
+    {
+      "title": "Fytika Vita 365 multivitamin, 60 tablets",
+      "pdf_entry": 31,
+      "pdf_page": 7,
+      "links": [
+        "https://link.amazon/B0gdt74OU"
+      ]
+    },
+    {
+      "title": "Amazon Basics suit/coat covers, pack of 5, maroon",
+      "pdf_entry": 32,
+      "pdf_page": 7,
+      "links": [
+        "https://link.amazon/B0gjrRzHI"
+      ]
+    },
+    {
+      "title": "Watch-deals collection",
+      "pdf_entry": 33,
+      "pdf_page": 8,
+      "links": [
+        "https://link.amazon/B0j5MkyET"
+      ]
+    },
+    {
+      "title": "OnePlus Pad 2, 12GB/256GB, Snapdragon 8 Gen 3",
+      "pdf_entry": 34,
+      "pdf_page": 8,
+      "links": [
+        "https://link.amazon/B02HigkV6"
+      ]
+    },
+    {
+      "title": "Samsung 215L 5-star refrigerator",
+      "pdf_entry": 35,
+      "pdf_page": 8,
+      "links": [
+        "https://link.amazon/B0aiJsBSN"
+      ]
+    },
+    {
+      "title": "Gaming-laptop teaser collection",
+      "pdf_entry": 36,
+      "pdf_page": 8,
+      "links": [
+        "https://link.amazon/B09m3fROH"
+      ]
+    },
+    {
+      "title": "Orient Electric Enamour Classic Pro 10L storage geyser",
+      "pdf_entry": 38,
+      "pdf_page": 8,
+      "links": [
+        "https://link.amazon/B0fEGGNeO"
+      ]
+    },
+    {
+      "title": "Solimo airtight storage jars with spoons, 500ml, set of 6",
+      "pdf_entry": 39,
+      "pdf_page": 8,
+      "links": [
+        "https://link.amazon/B08HIzE8e"
+      ]
+    },
+    {
+      "title": "Home-appliance sale collection",
+      "pdf_entry": 40,
+      "pdf_page": 9,
+      "links": [
+        "https://link.amazon/B0cP4kTpQ"
+      ]
+    },
+    {
+      "title": "Crystal 6-piece cookware set",
+      "pdf_entry": 41,
+      "pdf_page": 9,
+      "links": [
+        "https://link.amazon/B00C2f9Wy"
+      ]
+    },
+    {
+      "title": "Park Avenue Allure EDP, 100ml",
+      "pdf_entry": 42,
+      "pdf_page": 9,
+      "links": [
+        "https://link.amazon/B09YwsNQG"
+      ]
+    },
+    {
+      "title": "WHOOP 5.0 One, 12-month membership included",
+      "pdf_entry": 43,
+      "pdf_page": 9,
+      "links": [
+        "https://link.amazon/B0080Jgp8"
+      ]
+    },
+    {
+      "title": "Acer Aspire One 14 laptop",
+      "pdf_entry": 44,
+      "pdf_page": 9,
+      "links": [
+        "https://link.amazon/B0e7vYhgS"
+      ]
+    },
+    {
+      "title": "PowerMax WalkPad-2 walking pad",
+      "pdf_entry": 45,
+      "pdf_page": 9,
+      "links": [
+        "https://link.amazon/B0ct9uCfU"
+      ]
+    },
+    {
+      "title": "Solimo dumbbell pair, 2kg",
+      "pdf_entry": 46,
+      "pdf_page": 10,
+      "links": [
+        "https://link.amazon/B0bJpHQQG"
+      ]
+    },
+    {
+      "title": "Presto bathroom cleaner, 2 × 1L",
+      "pdf_entry": 47,
+      "pdf_page": 10,
+      "links": [
+        "https://link.amazon/B006tDMYc"
+      ]
+    },
+    {
+      "title": "The Derma Co sunscreen, 80g",
+      "pdf_entry": 48,
+      "pdf_page": 10,
+      "links": [
+        "https://link.amazon/B08hLZWus"
+      ]
+    },
+    {
+      "title": "Philips 8100 Series 75-inch 4K QLED Google TV",
+      "pdf_entry": 49,
+      "pdf_page": 10,
+      "links": [
+        "https://link.amazon/B09MJitOr"
+      ]
+    },
+    {
+      "title": "Gesto 9.6-inch rechargeable table fan, ash grey",
+      "pdf_entry": 50,
+      "pdf_page": 10,
+      "links": [
+        "https://link.amazon/B08tcsT1i"
+      ]
+    },
+    {
+      "title": "Cosmic Byte ARES wireless controller for PC, white",
+      "pdf_entry": 51,
+      "pdf_page": 10,
+      "links": [
+        "https://link.amazon/B03YPKEsN"
+      ]
+    },
+    {
+      "title": "Mirrorless-camera collection",
+      "pdf_entry": 52,
+      "pdf_page": 11,
+      "links": [
+        "https://link.amazon/B0129WTIq"
+      ]
+    },
+    {
+      "title": "Sony ZV-E10K + 16-50mm II (white)",
+      "pdf_entry": 52,
+      "pdf_page": 11,
+      "links": [
+        "https://link.amazon/B0129WTIq"
+      ],
+      "collection_destination": true
+    },
+    {
+      "title": "Canon EOS R50 V + 14-30mm PZ (black)",
+      "pdf_entry": 52,
+      "pdf_page": 11,
+      "links": [
+        "https://link.amazon/B0129WTIq"
+      ],
+      "collection_destination": true
+    },
+    {
+      "title": "Canon EOS R10 + 18-150mm (black)",
+      "pdf_entry": 52,
+      "pdf_page": 11,
+      "links": [
+        "https://link.amazon/B0129WTIq"
+      ],
+      "collection_destination": true
+    },
+    {
+      "title": "Sony a6700 + 16-50mm II (black)",
+      "pdf_entry": 52,
+      "pdf_page": 11,
+      "links": [
+        "https://link.amazon/B0129WTIq"
+      ],
+      "collection_destination": true
+    },
+    {
+      "title": "Sony a7 III + 28-70mm OSS II (black)",
+      "pdf_entry": 52,
+      "pdf_page": 11,
+      "links": [
+        "https://link.amazon/B0129WTIq"
+      ],
+      "collection_destination": true
+    },
+    {
+      "title": "Thomas Scott men's cotton baggy jeans, mid blue, size 34",
+      "pdf_entry": 53,
+      "pdf_page": 11,
+      "links": [
+        "https://link.amazon/B0eGnAapC"
+      ]
+    }
+  ],
+  "validation": {
+    "php_importer": "All four inventory CSVs passed readCouponImportCsv + validateCouponImportRows.",
+    "python_checks": "Exact schema, counts, unique keys, price arithmetic, latest observations and bank/coupon separation passed."
+  }
+}

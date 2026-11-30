@@ -1,0 +1,1003 @@
+{
+  "as_of": "2026-10-21",
+  "source": "D:\\Cpush\\frontend-next\\src\\data\\deployed-snapshot.json",
+  "snapshot_captured_at": "2026-09-16T11:11:30.713Z",
+  "store_refreshes": {
+    "amazon-great-indian-festival-2026": {
+      "source": "https://api.couponpush.com/api/store.php?slug=amazon-great-indian-festival-2026",
+      "checkedAt": "2026-10-15",
+      "scope": "Added the active store API inventory without refreshing unrelated stores or promotions."
+    }
+  },
+  "max_review_age_days": 7,
+  "scope": "Local snapshot only; no offer source or checkout revalidation. Unknown expiry is not evidence of freshness.",
+  "summary": {
+    "stores_checked": 26,
+    "empty_stores": 15,
+    "priority_empty_stores": [
+      "deconstruct",
+      "foxtale",
+      "newme",
+      "pilgrim",
+      "plum",
+      "snitch"
+    ],
+    "priority_maintenance_blockers": [
+      "deconstruct",
+      "foxtale",
+      "newme",
+      "pilgrim",
+      "plum",
+      "snitch",
+      "cetaphil-coupon-code",
+      "kapiva-coupon-code"
+    ],
+    "missing_priority_stores": []
+  },
+  "stores": [
+    {
+      "slug": "deconstruct",
+      "url": "https://couponpush.com/store/deconstruct/",
+      "priority_store": true,
+      "total": 5,
+      "date_eligible": 0,
+      "expired": 5,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          380,
+          381,
+          382,
+          406,
+          407
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "foxtale",
+      "url": "https://couponpush.com/store/foxtale/",
+      "priority_store": true,
+      "total": 8,
+      "date_eligible": 0,
+      "expired": 8,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          387,
+          388,
+          389,
+          390,
+          413,
+          414,
+          415,
+          416
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "newme",
+      "url": "https://couponpush.com/store/newme/",
+      "priority_store": true,
+      "total": 5,
+      "date_eligible": 0,
+      "expired": 5,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          394,
+          426,
+          427,
+          428,
+          429
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "pilgrim",
+      "url": "https://couponpush.com/store/pilgrim/",
+      "priority_store": true,
+      "total": 4,
+      "date_eligible": 0,
+      "expired": 4,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          395,
+          396,
+          430,
+          431
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "plum",
+      "url": "https://couponpush.com/store/plum/",
+      "priority_store": true,
+      "total": 6,
+      "date_eligible": 0,
+      "expired": 6,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          397,
+          398,
+          399,
+          432,
+          433,
+          434
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "snitch",
+      "url": "https://couponpush.com/store/snitch/",
+      "priority_store": true,
+      "total": 7,
+      "date_eligible": 0,
+      "expired": 7,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          400,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "cetaphil-coupon-code",
+      "url": "https://couponpush.com/store/cetaphil-coupon-code/",
+      "priority_store": true,
+      "total": 1,
+      "date_eligible": 1,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 1,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 1,
+      "expiring_soon": 0,
+      "issues": [
+        "review_overdue"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [
+          350
+        ],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "kapiva-coupon-code",
+      "url": "https://couponpush.com/store/kapiva-coupon-code/",
+      "priority_store": true,
+      "total": 2,
+      "date_eligible": 2,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 2,
+      "missing_source": 2,
+      "unknown_expiry": 2,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          27,
+          26
+        ],
+        "missing_source": [
+          27,
+          26
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "dominos",
+      "url": "https://couponpush.com/store/dominos/",
+      "priority_store": false,
+      "total": 0,
+      "date_eligible": 0,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "dot-key",
+      "url": "https://couponpush.com/store/dot-key/",
+      "priority_store": false,
+      "total": 9,
+      "date_eligible": 0,
+      "expired": 9,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          383,
+          384,
+          385,
+          386,
+          408,
+          409,
+          410,
+          411,
+          412
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "hyphen",
+      "url": "https://couponpush.com/store/hyphen/",
+      "priority_store": false,
+      "total": 5,
+      "date_eligible": 0,
+      "expired": 5,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          391,
+          392,
+          417,
+          418,
+          419
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "lenovo",
+      "url": "https://couponpush.com/store/lenovo/",
+      "priority_store": false,
+      "total": 0,
+      "date_eligible": 0,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "minimalist",
+      "url": "https://couponpush.com/store/minimalist/",
+      "priority_store": false,
+      "total": 7,
+      "date_eligible": 0,
+      "expired": 7,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          393,
+          420,
+          421,
+          422,
+          423,
+          424,
+          425
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "myntra",
+      "url": "https://couponpush.com/store/myntra/",
+      "priority_store": false,
+      "total": 0,
+      "date_eligible": 0,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "swiggy",
+      "url": "https://couponpush.com/store/swiggy/",
+      "priority_store": false,
+      "total": 0,
+      "date_eligible": 0,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "the-derma-co",
+      "url": "https://couponpush.com/store/the-derma-co/",
+      "priority_store": false,
+      "total": 8,
+      "date_eligible": 0,
+      "expired": 8,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [
+          401,
+          402,
+          441,
+          442,
+          443,
+          444,
+          445,
+          446
+        ],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "zomato",
+      "url": "https://couponpush.com/store/zomato/",
+      "priority_store": false,
+      "total": 0,
+      "date_eligible": 0,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 0,
+      "missing_source": 0,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "empty_inventory"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [],
+        "missing_source": [],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "ajio",
+      "url": "https://couponpush.com/store/ajio/",
+      "priority_store": false,
+      "total": 1,
+      "date_eligible": 1,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 1,
+      "missing_source": 1,
+      "unknown_expiry": 1,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          12
+        ],
+        "missing_source": [
+          12
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "amazon",
+      "url": "https://couponpush.com/store/amazon/",
+      "priority_store": false,
+      "total": 23,
+      "date_eligible": 23,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 23,
+      "missing_source": 23,
+      "unknown_expiry": 23,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          37,
+          22,
+          21
+        ],
+        "missing_source": [
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          37,
+          22,
+          21
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "amazon-great-indian-festival-2026",
+      "url": "https://couponpush.com/store/amazon-great-indian-festival-2026/",
+      "priority_store": false,
+      "total": 8,
+      "date_eligible": 8,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 8,
+      "missing_source": 8,
+      "unknown_expiry": 8,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477
+        ],
+        "missing_source": [
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "blinkit",
+      "url": "https://couponpush.com/store/blinkit/",
+      "priority_store": false,
+      "total": 3,
+      "date_eligible": 2,
+      "expired": 1,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 2,
+      "missing_source": 2,
+      "unknown_expiry": 2,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [
+          448
+        ],
+        "review_overdue": [],
+        "missing_review": [
+          447,
+          449
+        ],
+        "missing_source": [
+          447,
+          449
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "boat-lifestyle",
+      "url": "https://couponpush.com/store/boat-lifestyle/",
+      "priority_store": false,
+      "total": 8,
+      "date_eligible": 8,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 8,
+      "missing_source": 8,
+      "unknown_expiry": 0,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          46,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "missing_source": [
+          46,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "decathlon-coupon-code",
+      "url": "https://couponpush.com/store/decathlon-coupon-code/",
+      "priority_store": false,
+      "total": 2,
+      "date_eligible": 2,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 2,
+      "missing_source": 2,
+      "unknown_expiry": 2,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          35,
+          34
+        ],
+        "missing_source": [
+          35,
+          34
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "flipkart",
+      "url": "https://couponpush.com/store/flipkart/",
+      "priority_store": false,
+      "total": 5,
+      "date_eligible": 5,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 5,
+      "missing_source": 5,
+      "unknown_expiry": 5,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          33,
+          32,
+          19,
+          18,
+          14
+        ],
+        "missing_source": [
+          33,
+          32,
+          19,
+          18,
+          14
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "hostinger",
+      "url": "https://couponpush.com/store/hostinger/",
+      "priority_store": false,
+      "total": 10,
+      "date_eligible": 5,
+      "expired": 5,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 5,
+      "missing_source": 5,
+      "unknown_expiry": 5,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [
+          375,
+          376,
+          377,
+          378,
+          379
+        ],
+        "review_overdue": [],
+        "missing_review": [
+          25,
+          24,
+          23,
+          20,
+          15
+        ],
+        "missing_source": [
+          25,
+          24,
+          23,
+          20,
+          15
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    },
+    {
+      "slug": "redbus",
+      "url": "https://couponpush.com/store/redbus/",
+      "priority_store": false,
+      "total": 31,
+      "date_eligible": 31,
+      "expired": 0,
+      "scheduled": 0,
+      "inactive": 0,
+      "review_overdue": 0,
+      "missing_review": 31,
+      "missing_source": 31,
+      "unknown_expiry": 31,
+      "expiring_soon": 0,
+      "issues": [
+        "missing_or_invalid_review_date",
+        "missing_or_invalid_source"
+      ],
+      "coupon_ids": {
+        "expired": [],
+        "review_overdue": [],
+        "missing_review": [
+          262,
+          263,
+          264,
+          271,
+          291,
+          292,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290
+        ],
+        "missing_source": [
+          262,
+          263,
+          264,
+          271,
+          291,
+          292,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290
+        ],
+        "expiring_soon": [],
+        "invalid_dates": []
+      }
+    }
+  ]
+}
